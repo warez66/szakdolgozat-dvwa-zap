@@ -113,7 +113,7 @@ A `scripts/run_10202.sh` → `scripts/check_10202.py` szintenként, három körb
   - 2 egy elgépelt címé (`http://dvwa/`).
 
   A vizsgálat kérései mind a helyi DVWA-ra mentek.
-- **Képernyőképek:** a `reports/bizonyitek/screenshots/dvwa-burp/` mappában. A fájlok listája és ellenőrzőösszege az `index.csv`-ben és a `SHA256SUMS`-ban.
+- **Képernyőképek:** a `reports/bizonyitek/screenshots/dvwa-burp/` mappában. A fájlok listája, időpontja és ellenőrzőösszege az `index.csv`-ben.
   - A 3., a 4. és az 5. ábra forrása: `xss-stored-low/Képernyőkép 2026-05-28 223516.png`, `sqli-low/Képernyőkép 2026-05-27 120847.png` és `sqli-med/Képernyőkép 2026-05-27 134841.png`.
   - A képek a sikeres kihasználást dokumentálják. A fájlidő nem időmérés, az időt a Burp-napló adja.
 

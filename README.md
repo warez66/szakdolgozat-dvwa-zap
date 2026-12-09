@@ -10,7 +10,7 @@ Ez a dolgozat M3. mellékletében leírt elektronikus mérési csomag. Az alább
 |---|---|---|
 | ZAP-vizsgálat, három kör, Low / Medium / High szint | `reports/runs/run1-3/level-{low,medium,high}/`: `summary.json` (kérésszám, időtartamok), `alerts-raw.json` (riasztások), `ascan-progress.json` (szabályonkénti futásidő), `scan-policy-scanners.json` (a használt szabálylista), `run.log` (napló), a ZAP HTML-, JSON- és MD-riportja | 4.1, 4.2, III., V., VII. táblázat, 4.5.2, M1 |
 | A kézi technikák szkriptes ismétlése, három kör | `reports/runs/run1-3/manual/` és `manual-blind/`: `results.json`, napló, képernyőképek; a CSRF támadó oldalai: `reports/manual/attacker-site/` | 4.3, III. táblázat, M2 |
-| Saját, kézi Burp-teszt (Low, Medium) | `reports/bizonyitek/burp-history-20261122.xml` (225 kérés), `reports/bizonyitek/screenshots/`, a fájlok listája és ellenőrzőösszege (`index.csv`, `SHA256SUMS`) | 3.5, 4.3 |
+| Saját, kézi Burp-teszt (Low, Medium) | `reports/bizonyitek/burp-history-20261122.xml` (225 kérés), `reports/bizonyitek/screenshots/`, a fájlok listája, időpontja és ellenőrzőösszege (`index.csv`) | 3.5, 4.3 |
 | Viszonyítási alap (ground truth), teljes DVWA, 153 eset | `reports/precision/GT_ellenorzes_VEGLEGES.xlsx` (cellánként a döntés és az indoklás), `gt_modul_tipus.csv` (a kiértékelés bemenete), `fn_okok.csv` (a 30 kihagyás csoportja) | 3.6, V. táblázat, 4.5.3, 5.3 |
 | A 10202-es CSRF-szabály két küszöbön | `reports/runs/check-10202.json`, `.log` | 4.5.3 |
 | A `security` süti ellenőrzése futásonként | `reports/runs/security-suti-ellenorzes.txt` (köztük a megismételt Medium futás 676-os sora) | 3.3, 3.8 |
@@ -27,7 +27,6 @@ Ez a dolgozat M3. mellékletében leírt elektronikus mérési csomag. Az alább
 | `reports/MODSZERTAN.md` | a mérés menete, a beállítások, a tervtől való eltérések | 3. fejezet |
 | `reports/SZAMITASOK.md`, `reports/dolgozat_szamai.csv` | a dolgozat minden száma: melyik fájlból, milyen szabállyal, melyik szkripttel készült | 3–7. fejezet |
 | `olvassel.txt`, `readme.txt` | telepítési és futtatási leírás magyarul és angolul | M3 |
-| `dolgozat/Szakdolgozat_Schaff_Peter.pdf` | a beadott szakdolgozat | – |
 | `requirements.txt`, `SHA256SUMS` | a Python-csomagok listája; a csomag minden fájljának ellenőrzőösszege | – |
 
 ## Szkriptek

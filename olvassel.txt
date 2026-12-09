@@ -34,7 +34,6 @@ environment/        a környezet rögzített verziói
 reports/            mérési eredmények, naplók, ZAP-riportok;
                     MODSZERTAN.md (a módszertani napló), SZAMITASOK.md (hogyan számoltuk);
                     dolgozat_szamai.csv (a dolgozat számai gépi listában)
-dolgozat/           a beadott szakdolgozat (PDF)
 
 
 2. Környezet (a mérés idején)

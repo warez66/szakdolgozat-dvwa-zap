@@ -34,7 +34,6 @@ environment/        recorded versions of the environment
 reports/            results, logs, ZAP reports;
                     MODSZERTAN.md (methodology log), SZAMITASOK.md (how each number was computed),
                     dolgozat_szamai.csv (the numbers of the thesis as a list) – in Hungarian
-dolgozat/           the submitted thesis (PDF)
 
 
 2. Environment (at the time of measurement)

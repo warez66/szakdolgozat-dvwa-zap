@@ -18,7 +18,6 @@ zap-launch-pid.txt
 zap-profile/*
 !zap-profile/config.xml
 !zap-profile/add-ons-state.xml
-!zap-profile/log4j2.properties
 !zap-profile/policies/
 
 # --- Python ---
