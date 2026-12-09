@@ -2,7 +2,7 @@
 
 Szakdolgozat – Schaff Péter, Mérnökinformatikus BSc, Nyíregyházi Egyetem, 2027
 
-Ez a tároló a dolgozat M3. mellékletében leírt elektronikus mérési csomag. Csak azok a mérések és fájlok vannak benne, amelyekre a dolgozat épít. Az alábbi táblázatok megmutatják, melyik mérés hol van, mi mit csinál, és a dolgozat melyik részéhez tartozik.
+Ez a dolgozat M3. mellékletében leírt elektronikus mérési csomag. Az alábbi táblázatok megmutatják, melyik mérés hol van, mi mit csinál, és a dolgozat melyik részéhez tartozik.
 
 ## A mérések és adataik
 
@@ -68,6 +68,3 @@ A szkript ideiglenes másolatban újrafuttatja a számító szkripteket, és ki�
 
 - A mérés kizárólag a helyi gépen (127.0.0.1) futó DVWA ellen készült. A szkripteket más rendszer ellen futtatni tilos (dolgozat 3.9).
 - A ZAP API-kulcsa titkos, ezért nincs a csomagban. A szkriptek a gyökérben lévő `zap-api-key.txt` fájlból olvassák, a méréshez saját kulcs kell. A `zap-profile/config.xml`-ben a helyén `REDACTED-ZAP-API-KEY` áll.
-- A ZAP-munkamenetek a méretük miatt (futásonként 90–145 MB) nincsenek a csomagban.
-- A manuális teszt Burp Suite-tal, kézzel készült (Low és Medium szint, 225 kérés). A High szint és a Blind SQLi manuális eredménye a kézi lépéseket megismétlő szkriptből származik.
-- A munka megosztása (dolgozat 3.3): a mérés tervezése, a beállítási döntések, a kézi Burp-teszt, a viszonyítási alap döntései és az eredmények értelmezése a szerző munkája. A szkriptek MI-alapú programozási asszisztens (Anthropic Claude) segítségével készültek.

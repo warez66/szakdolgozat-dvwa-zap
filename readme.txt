@@ -61,12 +61,12 @@ match. The rules of each computation: reports/SZAMITASOK.md.
 
 4. Repeating the measurement
 ----------------------------
-The measurement overwrites reports/, so run it in a separate clone.
+The measurement overwrites reports/, so run it in a separate copy of the package.
 1. Install DVWA from commit 502ac150 under /var/www/html/DVWA with
    backups/original-config.inc.php (database user: dvwa).
 2. Load the database: scripts/db.sh restore (checked against the checksum).
 3. In zap-profile/config.xml replace ZAP_PROFIL_MAPPA with the full path of the
-   cloned zap-profile folder:
+   zap-profile folder:
        sed -i "s#ZAP_PROFIL_MAPPA#$PWD/zap-profile#g" zap-profile/config.xml
 4. Write the ZAP API key into zap-api-key.txt in the project root.
    The key is secret and is not part of the attachment; in zap-profile/config.xml
@@ -93,11 +93,3 @@ Run only one task at a time.
 
 The procedure, the deviations from the plan and which values change on a repeated
 measurement (and why) are described in reports/MODSZERTAN.md.
-
-
-6. Note
--------
-The design of the measurement, the configuration decisions, the manual Burp test, the
-ground-truth decisions and the interpretation of the results are the author's work. The
-measurement scripts were written with the help of an AI programming assistant
-(Anthropic Claude). See section 3.3 of the thesis and the declaration.

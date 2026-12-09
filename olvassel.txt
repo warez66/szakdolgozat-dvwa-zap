@@ -61,11 +61,11 @@ kimenetek egyeznek-e. A számolás szabályai: reports/SZAMITASOK.md.
 
 4. A mérés megismétlése
 -----------------------
-A mérés felülírja a reports/ tartalmát, ezért külön klónban érdemes futtatni.
+A mérés felülírja a reports/ tartalmát, ezért a csomag egy külön másolatában érdemes futtatni.
 1. A DVWA-t a 502ac150 commitból a /var/www/html/DVWA alá kell telepíteni, a
    backups/original-config.inc.php beállítással (adatbázis-felhasználó: dvwa).
 2. Az adatbázis betöltése: scripts/db.sh restore (ellenőrzőösszeggel).
-3. A zap-profile/config.xml-ben a ZAP_PROFIL_MAPPA helyére a klónozott
+3. A zap-profile/config.xml-ben a ZAP_PROFIL_MAPPA helyére a
    zap-profile mappa teljes útvonala kerül:
        sed -i "s#ZAP_PROFIL_MAPPA#$PWD/zap-profile#g" zap-profile/config.xml
 4. A ZAP API-kulcsát a gyökérben egy zap-api-key.txt fájlba kell írni.
@@ -94,11 +94,3 @@ Egyszerre mindig csak egy feladat fusson.
 
 A folyamat leírása, a tervtől való eltérések és az, hogy újraméréskor mely
 értékek változnak és miért: reports/MODSZERTAN.md.
-
-
-6. Megjegyzés
--------------
-A mérés tervezése, a beállítási döntések, a kézi Burp-teszt, a viszonyítási alap
-döntései és az eredmények értelmezése a szerző munkája. A mérést vezérlő
-szkriptek mesterségesintelligencia-alapú programozási asszisztens (Anthropic
-Claude) segítségével készültek. Lásd a dolgozat 3.3 alfejezetét és a nyilatkozatot.
