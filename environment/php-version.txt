@@ -1,0 +1,5 @@
+PHP 8.4.27 (cli) (built: Oct 21 2026 04:47:05) (NTS)
+Copyright (c) The PHP Group
+Built by Debian
+Zend Engine v4.4.27, Copyright (c) Zend Technologies
+    with Zend OPcache v8.4.27, Copyright (c), by Zend Technologies

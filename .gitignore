@@ -1,0 +1,35 @@
+# --- Titkos adat: soha ne kerüljön a repóba ---
+zap-api-key.txt
+.env
+*.pem
+*.key
+
+# --- ZAP-munkamenetek és futásidejű fájlok (egyenként akár 144 MB) ---
+*.session
+*.session.*
+reports/zap-session/
+zap-launch-pid.txt
+*.pid
+
+# --- A ZAP-profil letölthető része; csak az alábbi fájlok kerülnek a repóba ---
+# (a bővítmények verziója: zap-profile/add-ons-state.xml)
+# Figyelem: ha ebből a mappából fut a ZAP, a config.xml-be és a zap.log-ba
+# bekerülhet a saját API-kulcs. Commit előtt: git diff zap-profile/
+zap-profile/*
+!zap-profile/config.xml
+!zap-profile/add-ons-state.xml
+!zap-profile/log4j2.properties
+!zap-profile/policies/
+
+# --- Python ---
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# --- Ideiglenes Office- és rendszerfájlok ---
+~$*
+.~lock.*#
+.DS_Store
+Thumbs.db
+desktop.ini

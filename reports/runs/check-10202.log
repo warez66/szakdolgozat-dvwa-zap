@@ -1,0 +1,90 @@
+2026-11-27T02:30:43Z === 10202-ellenőrzés: 1. kör, low ===
+2026-11-27T02:30:53Z   látható belépés kész (login.php, admin)
+2026-11-27T02:30:58Z   szint beállítva a böngészőben: security=low
+2026-11-27T02:30:59Z   ZAP HTTP munkamenet: Session 1 (jelöltek: ['Session 1'])
+2026-11-27T02:30:59Z   kontextus=DVWA id=2, user admin id=22 (Session 1), Manual Authentication, forced user BE
+2026-11-27T02:30:59Z   Replacer: security=low + CSRF-őr (initiator 2,3,10)
+2026-11-27T02:30:59Z   ellenőrzés: hitelesítve=True, szint=low -> True, sütik: ['PHPSESSID', 'security']
+2026-11-27T02:31:00Z   passzív szkenner sor: 2
+2026-11-27T02:31:10Z   küszöb DEFAULT: 10202 jelzett=False (0 példány), user_token az űrlapban=False
+2026-11-27T02:31:11Z   küszöb LOW: 10202 jelzett=True (1 példány), user_token az űrlapban=False
+2026-11-27T02:31:11Z === 10202-ellenőrzés: 1. kör, medium ===
+2026-11-27T02:31:21Z   látható belépés kész (login.php, admin)
+2026-11-27T02:31:26Z   szint beállítva a böngészőben: security=medium
+2026-11-27T02:31:27Z   ZAP HTTP munkamenet: Session 1 (jelöltek: ['Session 1'])
+2026-11-27T02:31:27Z   kontextus=DVWA id=2, user admin id=51 (Session 1), Manual Authentication, forced user BE
+2026-11-27T02:31:27Z   Replacer: security=medium + CSRF-őr (initiator 2,3,10)
+2026-11-27T02:31:27Z   ellenőrzés: hitelesítve=True, szint=medium -> True, sütik: ['PHPSESSID', 'security']
+2026-11-27T02:31:28Z   küszöb DEFAULT: 10202 jelzett=False (0 példány), user_token az űrlapban=False
+2026-11-27T02:31:29Z   küszöb LOW: 10202 jelzett=True (1 példány), user_token az űrlapban=False
+2026-11-27T02:31:29Z === 10202-ellenőrzés: 1. kör, high ===
+2026-11-27T02:31:39Z   látható belépés kész (login.php, admin)
+2026-11-27T02:31:44Z   szint beállítva a böngészőben: security=high
+2026-11-27T02:31:45Z   ZAP HTTP munkamenet: Session 1 (jelöltek: ['Session 1'])
+2026-11-27T02:31:45Z   kontextus=DVWA id=2, user admin id=80 (Session 1), Manual Authentication, forced user BE
+2026-11-27T02:31:45Z   Replacer: security=high + CSRF-őr (initiator 2,3,10)
+2026-11-27T02:31:45Z   ellenőrzés: hitelesítve=True, szint=high -> True, sütik: ['PHPSESSID', 'security']
+2026-11-27T02:31:46Z   passzív szkenner sor: 2
+2026-11-27T02:31:56Z   küszöb DEFAULT: 10202 jelzett=False (0 példány), user_token az űrlapban=True
+2026-11-27T02:31:57Z   küszöb LOW: 10202 jelzett=False (0 példány), user_token az űrlapban=True
+2026-11-27T02:31:57Z === 10202-ellenőrzés: 2. kör, low ===
+2026-11-27T02:32:06Z   látható belépés kész (login.php, admin)
+2026-11-27T02:32:11Z   szint beállítva a böngészőben: security=low
+2026-11-27T02:32:12Z   ZAP HTTP munkamenet: Session 1 (jelöltek: ['Session 1'])
+2026-11-27T02:32:12Z   kontextus=DVWA id=2, user admin id=109 (Session 1), Manual Authentication, forced user BE
+2026-11-27T02:32:12Z   Replacer: security=low + CSRF-őr (initiator 2,3,10)
+2026-11-27T02:32:12Z   ellenőrzés: hitelesítve=True, szint=low -> True, sütik: ['PHPSESSID', 'security']
+2026-11-27T02:32:13Z   passzív szkenner sor: 2
+2026-11-27T02:32:23Z   küszöb DEFAULT: 10202 jelzett=False (0 példány), user_token az űrlapban=False
+2026-11-27T02:32:24Z   küszöb LOW: 10202 jelzett=True (1 példány), user_token az űrlapban=False
+2026-11-27T02:32:24Z === 10202-ellenőrzés: 2. kör, medium ===
+2026-11-27T02:32:34Z   látható belépés kész (login.php, admin)
+2026-11-27T02:32:39Z   szint beállítva a böngészőben: security=medium
+2026-11-27T02:32:40Z   ZAP HTTP munkamenet: Session 1 (jelöltek: ['Session 1'])
+2026-11-27T02:32:40Z   kontextus=DVWA id=2, user admin id=138 (Session 1), Manual Authentication, forced user BE
+2026-11-27T02:32:40Z   Replacer: security=medium + CSRF-őr (initiator 2,3,10)
+2026-11-27T02:32:40Z   ellenőrzés: hitelesítve=True, szint=medium -> True, sütik: ['PHPSESSID', 'security']
+2026-11-27T02:32:41Z   passzív szkenner sor: 1
+2026-11-27T02:32:51Z   küszöb DEFAULT: 10202 jelzett=False (0 példány), user_token az űrlapban=False
+2026-11-27T02:32:52Z   küszöb LOW: 10202 jelzett=True (1 példány), user_token az űrlapban=False
+2026-11-27T02:32:52Z === 10202-ellenőrzés: 2. kör, high ===
+2026-11-27T02:33:02Z   látható belépés kész (login.php, admin)
+2026-11-27T02:33:07Z   szint beállítva a böngészőben: security=high
+2026-11-27T02:33:07Z   ZAP HTTP munkamenet: Session 1 (jelöltek: ['Session 1'])
+2026-11-27T02:33:08Z   kontextus=DVWA id=2, user admin id=167 (Session 1), Manual Authentication, forced user BE
+2026-11-27T02:33:08Z   Replacer: security=high + CSRF-őr (initiator 2,3,10)
+2026-11-27T02:33:08Z   ellenőrzés: hitelesítve=True, szint=high -> True, sütik: ['PHPSESSID', 'security']
+2026-11-27T02:33:09Z   passzív szkenner sor: 2
+2026-11-27T02:33:19Z   küszöb DEFAULT: 10202 jelzett=False (0 példány), user_token az űrlapban=True
+2026-11-27T02:33:20Z   küszöb LOW: 10202 jelzett=False (0 példány), user_token az űrlapban=True
+2026-11-27T02:33:20Z === 10202-ellenőrzés: 3. kör, low ===
+2026-11-27T02:33:29Z   látható belépés kész (login.php, admin)
+2026-11-27T02:33:34Z   szint beállítva a böngészőben: security=low
+2026-11-27T02:33:35Z   ZAP HTTP munkamenet: Session 1 (jelöltek: ['Session 1'])
+2026-11-27T02:33:35Z   kontextus=DVWA id=2, user admin id=196 (Session 1), Manual Authentication, forced user BE
+2026-11-27T02:33:35Z   Replacer: security=low + CSRF-őr (initiator 2,3,10)
+2026-11-27T02:33:35Z   ellenőrzés: hitelesítve=True, szint=low -> True, sütik: ['PHPSESSID', 'security']
+2026-11-27T02:33:36Z   passzív szkenner sor: 2
+2026-11-27T02:33:46Z   küszöb DEFAULT: 10202 jelzett=False (0 példány), user_token az űrlapban=False
+2026-11-27T02:33:47Z   küszöb LOW: 10202 jelzett=True (1 példány), user_token az űrlapban=False
+2026-11-27T02:33:47Z === 10202-ellenőrzés: 3. kör, medium ===
+2026-11-27T02:33:57Z   látható belépés kész (login.php, admin)
+2026-11-27T02:34:02Z   szint beállítva a böngészőben: security=medium
+2026-11-27T02:34:02Z   ZAP HTTP munkamenet: Session 1 (jelöltek: ['Session 1'])
+2026-11-27T02:34:03Z   kontextus=DVWA id=2, user admin id=225 (Session 1), Manual Authentication, forced user BE
+2026-11-27T02:34:03Z   Replacer: security=medium + CSRF-őr (initiator 2,3,10)
+2026-11-27T02:34:03Z   ellenőrzés: hitelesítve=True, szint=medium -> True, sütik: ['PHPSESSID', 'security']
+2026-11-27T02:34:04Z   passzív szkenner sor: 2
+2026-11-27T02:34:14Z   küszöb DEFAULT: 10202 jelzett=False (0 példány), user_token az űrlapban=False
+2026-11-27T02:34:15Z   küszöb LOW: 10202 jelzett=True (1 példány), user_token az űrlapban=False
+2026-11-27T02:34:15Z === 10202-ellenőrzés: 3. kör, high ===
+2026-11-27T02:34:24Z   látható belépés kész (login.php, admin)
+2026-11-27T02:34:29Z   szint beállítva a böngészőben: security=high
+2026-11-27T02:34:30Z   ZAP HTTP munkamenet: Session 1 (jelöltek: ['Session 1'])
+2026-11-27T02:34:30Z   kontextus=DVWA id=2, user admin id=254 (Session 1), Manual Authentication, forced user BE
+2026-11-27T02:34:30Z   Replacer: security=high + CSRF-őr (initiator 2,3,10)
+2026-11-27T02:34:30Z   ellenőrzés: hitelesítve=True, szint=high -> True, sütik: ['PHPSESSID', 'security']
+2026-11-27T02:34:31Z   passzív szkenner sor: 2
+2026-11-27T02:34:41Z   küszöb DEFAULT: 10202 jelzett=False (0 példány), user_token az űrlapban=True
+2026-11-27T02:34:42Z   küszöb LOW: 10202 jelzett=False (0 példány), user_token az űrlapban=True
+2026-11-27T02:34:42Z 10202-ellenőrzés kész, a küszöb visszaállítva DEFAULT-ra

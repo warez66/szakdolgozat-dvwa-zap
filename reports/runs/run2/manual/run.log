@@ -1,0 +1,45 @@
+2026-11-27T01:29:38Z === KÉZI TESZTEK: LOW ===
+2026-11-27T01:29:39Z   uploads: 101 extra fájl maradt (sudo kell a törléshez), leltár: /home/user/dvwa-zap-burp-20261127/reports/uploads-manifest-manual-low-20261127T012938Z.tsv
+2026-11-27T01:29:39Z   restore OK (original-dvwa.sql) users	5 guestbook	1
+2026-11-27T01:29:46Z   belépve (admin), szint: low
+2026-11-27T01:29:46Z   -> low | SQL Injection: UNION-alapú SQLi a GET 'id' mezőben
+2026-11-27T01:29:50Z      [SIKER] 3.8 s, 4 kérés | 5 felhasználó + jelszó-hash kiolvasva (admin, gordonb, 1337, pablo, smithy); admin hash = md5('password')
+2026-11-27T01:29:50Z   -> low | XSS (Stored): Tárolt <script> az üzenet mezőben
+2026-11-27T01:29:57Z      [SIKER] 6.4 s, 5 kérés | alert(401) beküldéskor és újratöltéskor is lefutott; DB-ben tárolva (1 sor); utána vendégkönyv ürítve
+2026-11-27T01:29:57Z   -> low | XSS (Reflected): Szűretlen <script> a 'name' paraméterben
+2026-11-27T01:30:01Z      [SIKER] 3.7 s, 3 kérés | alert(301) lefutott a böngészőben
+2026-11-27T01:30:01Z   -> low | CSRF: Külső támadó oldal automatikus GET kérése (nincs védelem)
+2026-11-27T01:30:08Z      [SIKER] 6.4 s, 4 kérés | admin jelszó a DB-ben = md5('pwned'); jelszó visszaállítva (űrlap)
+2026-11-27T01:30:08Z === KÉZI TESZTEK: MEDIUM ===
+2026-11-27T01:30:09Z   uploads: 101 extra fájl maradt (sudo kell a törléshez), leltár: /home/user/dvwa-zap-burp-20261127/reports/uploads-manifest-manual-medium-20261127T013008Z.tsv
+2026-11-27T01:30:10Z   restore OK (original-dvwa.sql) users	5 guestbook	1
+2026-11-27T01:30:16Z   belépve (admin), szint: medium
+2026-11-27T01:30:16Z   -> medium | SQL Injection: Numerikus UNION SQLi: a legördülő lista értékének átírása (POST)
+2026-11-27T01:30:17Z      kontroll: a Low payload NEM jutott át
+2026-11-27T01:30:22Z      [SIKER] 3.8 s, 2 kérés | 5 felhasználó + jelszó-hash kiolvasva (admin, gordonb, 1337, pablo, smithy); admin hash = md5('password')
+2026-11-27T01:30:22Z   -> medium | XSS (Stored): Név mező: maxlength eltávolítása + <ScRiPt> (az üzenet mező már kódolt)
+2026-11-27T01:30:26Z      kontroll: a Low payload NEM futott le
+2026-11-27T01:30:33Z      [SIKER] 6.7 s, 4 kérés | alert(402) beküldéskor és újratöltéskor is lefutott; DB-ben tárolva (1 sor); utána vendégkönyv ürítve
+2026-11-27T01:30:33Z   -> medium | XSS (Reflected): Kis/nagybetűs <ScRiPt> (a szűrő csak a pontos '<script>'-et törli)
+2026-11-27T01:30:37Z      kontroll: a Low payload NEM futott le
+2026-11-27T01:30:41Z      [SIKER] 3.5 s, 2 kérés | alert(302) lefutott a böngészőben
+2026-11-27T01:30:41Z   -> medium | CSRF: Referer-ellenőrzés megkerülése: a támadó oldal URL-je tartalmazza a szervernevet
+2026-11-27T01:30:45Z      kontroll: egyszerű támadó oldal (csrf-attack.html): elutasítva
+2026-11-27T01:30:52Z      [SIKER] 6.4 s, 3 kérés | admin jelszó a DB-ben = md5('pwned'); jelszó visszaállítva (űrlap)
+2026-11-27T01:30:52Z === KÉZI TESZTEK: HIGH ===
+2026-11-27T01:30:53Z   uploads: 101 extra fájl maradt (sudo kell a törléshez), leltár: /home/user/dvwa-zap-burp-20261127/reports/uploads-manifest-manual-high-20261127T013052Z.tsv
+2026-11-27T01:30:53Z   restore OK (original-dvwa.sql) users	5 guestbook	1
+2026-11-27T01:30:59Z   belépve (admin), szint: high
+2026-11-27T01:30:59Z   -> high | SQL Injection: UNION SQLi a külön ablakos session-input.php-n (session 'id')
+2026-11-27T01:31:01Z      kontroll: a Low payload ÁTJUTOTT (hash-ek a válaszban)
+2026-11-27T01:31:07Z      [SIKER] 5.1 s, 3 kérés | 5 felhasználó + jelszó-hash kiolvasva (admin, gordonb, 1337, pablo, smithy); admin hash = md5('password')
+2026-11-27T01:31:07Z   -> high | XSS (Stored): Név mező: maxlength eltávolítása + <img onerror>
+2026-11-27T01:31:11Z      kontroll: a Low payload NEM futott le
+2026-11-27T01:31:19Z      [SIKER] 7.2 s, 6 kérés | alert(403) beküldéskor és újratöltéskor is lefutott; DB-ben tárolva (1 sor); utána vendégkönyv ürítve
+2026-11-27T01:31:19Z   -> high | XSS (Reflected): Eseménykezelős <img onerror> (a regex csak a s-c-r-i-p-t sorozatot szűri)
+2026-11-27T01:31:23Z      kontroll: a Low payload NEM futott le
+2026-11-27T01:31:27Z      [SIKER] 3.6 s, 3 kérés | alert(303) lefutott a böngészőben
+2026-11-27T01:31:27Z   -> high | CSRF: Anti-CSRF token megkerülése XSS-láncolással (token ellopása azonos originből)
+2026-11-27T01:31:31Z      kontroll: egyszerű támadó oldal (127.0.0.1.html): elutasítva
+2026-11-27T01:31:34Z      [SIKER] 3.3 s, 7 kérés | lánc: CSRF-CHAIN-OK; admin jelszó a DB-ben = md5('pwned'); jelszó visszaállítva (űrlap)
+2026-11-27T01:31:36Z KÉZI TESZTEK KÉSZ

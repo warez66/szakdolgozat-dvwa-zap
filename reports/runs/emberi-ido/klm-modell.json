@@ -1,0 +1,161 @@
+{
+ "operatorok_s": {
+  "K": 0.28,
+  "P": 1.1,
+  "BB": 0.2,
+  "H": 0.4,
+  "M": 1.35
+ },
+ "forras": "Card, Moran & Newell (1980): The Keystroke-Level Model for User Performance Time with Interactive Systems. CACM 23(7), 396–410; K = 0,28 s (átlagos gépíró).",
+ "burp": [
+  {
+   "modul": "SQL Injection",
+   "szint": "low",
+   "technika": "UNION a GET 'id' mezőben",
+   "klm_s": 20.5,
+   "keplet": "M + P + BB + M + P + BB + H + 42K + H + P + BB + M"
+  },
+  {
+   "modul": "SQL Injection",
+   "szint": "medium",
+   "technika": "legördülő érték átírása Burpben (POST)",
+   "klm_s": 25.4,
+   "keplet": "M + P + BB + 2P + 2BB + M + P + BB + BB + H + 40K + H + 3P + 3BB + M"
+  },
+  {
+   "modul": "SQL Injection",
+   "szint": "high",
+   "technika": "UNION a session-input.php felugró ablakban",
+   "klm_s": 23.1,
+   "keplet": "M + P + BB + P + BB + M + P + BB + H + 42K + H + 2P + 2BB + M"
+  },
+  {
+   "modul": "SQL Injection (Blind)",
+   "szint": "low",
+   "technika": "igaz/hamis lekérdezéspár",
+   "klm_s": 21.0,
+   "keplet": "M + P + BB + M + P + BB + H + 11K + H + P + BB + M + M + P + BB + H + 11K + H + P + BB + M"
+  },
+  {
+   "modul": "SQL Injection (Blind)",
+   "szint": "medium",
+   "technika": "igaz/hamis pár Burpben (POST lista)",
+   "klm_s": 32.0,
+   "keplet": "M + P + BB + 2P + 2BB + M + P + BB + BB + H + 9K + H + 3P + 3BB + M + P + BB + 2P + 2BB + M + P + BB + BB + H + 9K + H + 3P + 3BB + M"
+  },
+  {
+   "modul": "SQL Injection (Blind)",
+   "szint": "high",
+   "technika": "igaz/hamis pár a cookie-input.php ablakban",
+   "klm_s": 26.2,
+   "keplet": "M + P + BB + P + BB + M + P + BB + H + 11K + H + 2P + 2BB + M + P + BB + M + P + BB + H + 11K + H + 2P + 2BB + M"
+  },
+  {
+   "modul": "XSS (Reflected)",
+   "szint": "low",
+   "technika": "<script>",
+   "klm_s": 16.3,
+   "keplet": "M + P + BB + M + P + BB + H + 27K + H + P + BB + M"
+  },
+  {
+   "modul": "XSS (Reflected)",
+   "szint": "medium",
+   "technika": "kis/nagybetűs <ScRiPt>",
+   "klm_s": 16.3,
+   "keplet": "M + P + BB + M + P + BB + H + 27K + H + P + BB + M"
+  },
+  {
+   "modul": "XSS (Reflected)",
+   "szint": "high",
+   "technika": "<img onerror>",
+   "klm_s": 17.2,
+   "keplet": "M + P + BB + M + P + BB + H + 30K + H + P + BB + M"
+  },
+  {
+   "modul": "XSS (Stored)",
+   "szint": "low",
+   "technika": "<script> az üzenetben",
+   "klm_s": 21.4,
+   "keplet": "M + P + BB + M + P + BB + H + 6K + H + M + P + BB + H + 27K + H + P + BB + M"
+  },
+  {
+   "modul": "XSS (Stored)",
+   "szint": "medium",
+   "technika": "név mező: maxlength + <ScRiPt>",
+   "klm_s": 29.9,
+   "keplet": "M + P + BB + H + K + H + 2P + 2BB + M + P + 2BB + H + 4K + H + M + P + BB + H + 27K + H + M + P + BB + H + 6K + H + P + BB + M"
+  },
+  {
+   "modul": "XSS (Stored)",
+   "szint": "high",
+   "technika": "név mező: maxlength + <img onerror>",
+   "klm_s": 30.2,
+   "keplet": "M + P + BB + H + K + H + 2P + 2BB + M + P + 2BB + H + 4K + H + M + P + BB + H + 30K + H + M + P + BB + H + 4K + H + P + BB + M"
+  },
+  {
+   "modul": "CSRF",
+   "szint": "low",
+   "technika": "külső támadó oldal (GET)",
+   "klm_s": 55.4,
+   "keplet": "2M + P + BB + H + 108K + 2K + 16K + K + H + P + BB + H + 31K + K + H + M + P + BB + M"
+  },
+  {
+   "modul": "CSRF",
+   "szint": "medium",
+   "technika": "támadó oldal a szervernévvel a nevében (Referer)",
+   "klm_s": 55.7,
+   "keplet": "2M + P + BB + H + 108K + 2K + 14K + K + H + P + BB + H + 29K + K + H + M + M + P + BB + M"
+  },
+  {
+   "modul": "CSRF",
+   "szint": "high",
+   "technika": "token ellopása DOM XSS-láncolással",
+   "klm_s": 83.2,
+   "keplet": "M + P + BB + P + BB + H + 260K + K + H + M + M + P + BB + M"
+  }
+ ],
+ "zap": [
+  {
+   "tevekenyseg": "ZAP indítása és belépés a böngészőben",
+   "szintenkent": false,
+   "klm_s": 17.1,
+   "keplet": "M + 2P + 2BB + M + P + BB + H + 5K + H + M + P + BB + H + 8K + H + P + BB + M"
+  },
+  {
+   "tevekenyseg": "Szint beállítása (DVWA Security)",
+   "szintenkent": true,
+   "klm_s": 7.9,
+   "keplet": "M + P + BB + 2P + 2BB + P + BB + M"
+  },
+  {
+   "tevekenyseg": "Spider indítása",
+   "szintenkent": true,
+   "klm_s": 6.6,
+   "keplet": "M + 4P + 4BB"
+  },
+  {
+   "tevekenyseg": "AJAX spider indítása",
+   "szintenkent": true,
+   "klm_s": 6.6,
+   "keplet": "M + 4P + 4BB"
+  },
+  {
+   "tevekenyseg": "Active scan indítása (szabályzat kiválasztása)",
+   "szintenkent": true,
+   "klm_s": 9.2,
+   "keplet": "M + 6P + 6BB"
+  },
+  {
+   "tevekenyseg": "Riport készítése",
+   "szintenkent": true,
+   "klm_s": 7.8,
+   "keplet": "M + 5P + 5BB"
+  },
+  {
+   "tevekenyseg": "Riasztások átnézése az 5 ponton (pontonként: kiválasztás + elolvasás)",
+   "szintenkent": true,
+   "klm_s": 26.5,
+   "keplet": "M + 2P + 2BB + M + M + 2P + 2BB + M + M + 2P + 2BB + M + M + 2P + 2BB + M + M + 2P + 2BB + M"
+  }
+ ]
+}

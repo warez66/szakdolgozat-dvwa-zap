@@ -1,0 +1,2191 @@
+# DVWA ZAP riport - high
+
+ZAP by [Checkmarx](https://checkmarx.com/).
+
+
+## Summary of Alerts
+
+| Risk Level | Number of Alerts |
+| --- | --- |
+| Magas | 3 |
+| Közepes | 12 |
+| Alacsony | 8 |
+| Tájékoztató | 8 |
+
+
+
+
+## Insights
+
+| Level | Oka | Site | Leírás | Statistic |
+| --- | --- | --- | --- | --- |
+| Alacsony | Warning |  | ZAP errors logged - see the zap.log file for details | 5    |
+| Alacsony | Warning |  | ZAP warnings logged - see the zap.log file for details | 21    |
+| Infó | Tájékoztató | http://127.0.0.1 | Percentage of responses with status code 2xx | 75 % |
+| Infó | Tájékoztató | http://127.0.0.1 | Percentage of responses with status code 3xx | 13 % |
+| Infó | Exceeded Low | http://127.0.0.1 | Percentage of responses with status code 4xx | 7 % |
+| Infó | Tájékoztató | http://127.0.0.1 | Percentage of responses with status code 5xx | 2 % |
+| Infó | Tájékoztató | http://127.0.0.1 | Percentage of endpoints with content type application/json | 1 % |
+| Infó | Tájékoztató | http://127.0.0.1 | Percentage of endpoints with content type application/pdf | 1 % |
+| Infó | Tájékoztató | http://127.0.0.1 | Percentage of endpoints with content type application/vnd.apple.installer+xml | 1 % |
+| Infó | Tájékoztató | http://127.0.0.1 | Percentage of endpoints with content type application/yaml | 2 % |
+| Infó | Tájékoztató | http://127.0.0.1 | Percentage of endpoints with content type image/png | 6 % |
+| Infó | Tájékoztató | http://127.0.0.1 | Percentage of endpoints with content type image/vnd.microsoft.icon | 1 % |
+| Infó | Tájékoztató | http://127.0.0.1 | Percentage of endpoints with content type text/css | 4 % |
+| Infó | Tájékoztató | http://127.0.0.1 | Percentage of endpoints with content type text/html | 64 % |
+| Infó | Tájékoztató | http://127.0.0.1 | Percentage of endpoints with content type text/javascript | 5 % |
+| Infó | Tájékoztató | http://127.0.0.1 | Percentage of endpoints with content type text/markdown | 14 % |
+| Infó | Tájékoztató | http://127.0.0.1 | Percentage of endpoints with method GET | 86 % |
+| Infó | Tájékoztató | http://127.0.0.1 | Percentage of endpoints with method POST | 13 % |
+| Infó | Tájékoztató | http://127.0.0.1 | Count of total endpoints | 99    |
+| Infó | Tájékoztató | https://127.0.0.1 | Percentage of endpoints with method GET | 100 % |
+| Infó | Tájékoztató | https://127.0.0.1 | Count of total endpoints | 1    |
+
+
+
+
+
+
+
+## Riasztások
+
+| Név | Risk Level | Number of Instances |
+| --- | --- | --- |
+| Apache HTTP Server Version with Known Vulnerabilities | Magas | 1 |
+| Cross Site Scripting (Reflected) | Magas | 4 |
+| External Redirect | Magas | 1 |
+| Absence of Anti-CSRF Tokens | Közepes | Systemic |
+| Application Error Disclosure | Közepes | 16 |
+| CSP: Failure to Define Directive with No Fallback | Közepes | 2 |
+| CSP: Wildcard Directive | Közepes | 2 |
+| CSP: style-src unsafe-inline | Közepes | 2 |
+| Content Security Policy (CSP) Header Not Set | Közepes | Systemic |
+| Cross-Domain Misconfiguration | Közepes | 1 |
+| HTTP Only Site | Közepes | 1 |
+| Missing Anti-clickjacking Header | Közepes | Systemic |
+| Parameter Tampering | Közepes | 8 |
+| Puffer túlcsordulás | Közepes | 2 |
+| XSLT Injection | Közepes | 1 |
+| Big Redirect Detected (Potential Sensitive Information Leak) | Alacsony | 4 |
+| Cookie No HttpOnly Flag | Alacsony | Systemic |
+| Cookie without SameSite Attribute | Alacsony | Systemic |
+| In Page Banner Information Leak | Alacsony | Systemic |
+| Information Disclosure - Debug Error Messages | Alacsony | 16 |
+| Server Leaks Version Information via "Server" HTTP Response Header Field | Alacsony | Systemic |
+| Timestamp Disclosure - Unix | Alacsony | 2 |
+| X-Content-Type-Options Header Missing | Alacsony | Systemic |
+| Authentication Request Identified | Tájékoztató | 1 |
+| Cookie Poisoning | Tájékoztató | 1 |
+| GET for POST | Tájékoztató | 6 |
+| Information Disclosure - Sensitive Information in URL | Tájékoztató | 3 |
+| Modern Web Application | Tájékoztató | Systemic |
+| Session Management Response Identified | Tájékoztató | 4 |
+| User Agent Fuzzer | Tájékoztató | Systemic |
+| User Controllable HTML Element Attribute (Potential XSS) | Tájékoztató | 10 |
+
+
+
+
+## Alert Detail
+
+
+
+### [ Apache HTTP Server Version with Known Vulnerabilities ](https://www.zaproxy.org/docs/alerts/20020/)
+
+
+
+##### Magas (Alacsony)
+
+### Leírás
+
+The server disclosed the version of a server side technology it is running via an HTTP response header, and that version is affected by known vulnerabilities. The version, header and vulnerabilities, listed by severity, are given in the other info. See the references for the details of each.
+Note that some distributions backport security fixes without changing the version number, so check whether the fixes have actually been applied before reporting these as confirmed.
+
+* URL: http://127.0.0.1/DVWA/dvwa/css/login.css
+  * Node Name: `http://127.0.0.1/DVWA/dvwa/css/login.css`
+  * Metódus: `GET`
+  * Parameter: ``
+  * Támadás: ``
+  * Evidence: `Apache/2.4.69`
+  * Other Info: `The server disclosed that it is running Apache HTTP Server version 2.4.69 via the "Server" HTTP response header.
+
+The version is followed by "Debian", so this is probably a distribution package. Distributions usually backport security fixes without changing the version, so some or all of the vulnerabilities listed may already be fixed.
+
+3 known vulnerabilities: 1 critical, 1 high, 0 medium, 1 low.
+
+Critical: CVE-2026-119618
+
+High: CVE-2026-106023
+
+Low: CVE-2026-109163`
+
+
+Instances: 1
+
+### Solution
+
+Upgrade Apache HTTP Server to a supported version which includes fixes for the listed vulnerabilities. Also configure the server not to disclose its version, e.g. by setting "ServerTokens Prod" and "ServerSignature Off".
+
+### Reference
+
+
+* [ https://httpd.apache.org/security/vulnerabilities_24.html ](https://httpd.apache.org/security/vulnerabilities_24.html)
+* [ https://httpd.apache.org/security/ ](https://httpd.apache.org/security/)
+* [ https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/apache-known-vulnerabilities/#cve-2026-119618 ](https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/apache-known-vulnerabilities/#cve-2026-119618)
+* [ https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/apache-known-vulnerabilities/#cve-2026-106023 ](https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/apache-known-vulnerabilities/#cve-2026-106023)
+* [ https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/apache-known-vulnerabilities/#cve-2026-109163 ](https://www.zaproxy.org/docs/desktop/addons/passive-scan-rules/apache-known-vulnerabilities/#cve-2026-109163)
+
+
+#### CWE Id: [ 1395 ](https://cwe.mitre.org/data/definitions/1395.html)
+
+
+#### WASC Id: 13
+
+#### Source ID: 3
+
+### [ Cross Site Scripting (Reflected) ](https://www.zaproxy.org/docs/alerts/40012/)
+
+
+
+##### Magas (Közepes)
+
+### Leírás
+
+Cross-site Scripting (XSS) is an attack technique that involves echoing attacker-supplied code into a user's browser instance. A browser instance can be a standard web browser client, or a browser object embedded in a software product such as the browser within WinAmp, an RSS reader, or an email client. The code itself is usually written in HTML/JavaScript, but may also extend to VBScript, ActiveX, Java, Flash, or any other browser-supported technology.
+When an attacker gets a user's browser to execute his/her code, the code will run within the security context (or zone) of the hosting web site. With this level of privilege, the code has the ability to read, modify and transmit any sensitive data accessible by the browser. A Cross-site Scripted user could have his/her account hijacked (cookie theft), their browser redirected to another location, or possibly shown fraudulent content delivered by the web site they are visiting. Cross-site Scripting attacks essentially compromise the trust relationship between a user and the web site. Applications utilizing browser object instances which load content from the file system may execute code under the local machine zone allowing for system compromise.
+
+There are three types of Cross-site Scripting attacks: non-persistent, persistent and DOM-based.
+Non-persistent attacks and DOM-based attacks require a user to either visit a specially crafted link laced with malicious code, or visit a malicious web page containing a web form, which when posted to the vulnerable site, will mount the attack. Using a malicious form will oftentimes take place when the vulnerable resource only accepts HTTP POST requests. In such a case, the form can be submitted automatically, without the victim's knowledge (e.g. by using JavaScript). Upon clicking on the malicious link or submitting the malicious form, the XSS payload will get echoed back and will get interpreted by the user's browser and execute. Another technique to send almost arbitrary requests (GET and POST) is by using an embedded client, such as Adobe Flash.
+Persistent attacks occur when the malicious code is submitted to a web site where it's stored for a period of time. Examples of an attacker's favorite targets often include message board posts, web mail messages, and web chat software. The unsuspecting user is not required to interact with any additional site/link (e.g. an attacker site or a malicious link sent via email), just simply view the web page containing the code.
+
+* URL: http://127.0.0.1/DVWA/vulnerabilities/view_source.php%3Fid=%253C%252Fh2%253E%253CscrIpt%253Ealert%25281%2529%253B%253C%252FscRipt%253E%253Ch2%253E&security=high
+  * Node Name: `http://127.0.0.1/DVWA/vulnerabilities/view_source.php (id,security)`
+  * Metódus: `GET`
+  * Parameter: `id`
+  * Támadás: `</h2><scrIpt>alert(1);</scRipt><h2>`
+  * Evidence: `</h2><scrIpt>alert(1);</scRipt><h2>`
+  * Other Info: ``
+* URL: http://127.0.0.1/DVWA/vulnerabilities/view_source.php%3Fid=xss_d&security=%253C%252Fh2%253E%253CscrIpt%253Ealert%25281%2529%253B%253C%252FscRipt%253E%253Ch2%253E
+  * Node Name: `http://127.0.0.1/DVWA/vulnerabilities/view_source.php (id,security)`
+  * Metódus: `GET`
+  * Parameter: `security`
+  * Támadás: `</h2><scrIpt>alert(1);</scRipt><h2>`
+  * Evidence: `</h2><scrIpt>alert(1);</scRipt><h2>`
+  * Other Info: ``
+* URL: http://127.0.0.1/DVWA/vulnerabilities/xss_r/%3Fname=%253C%252Fpre%253E%253Cimg+src%253Dx+onerror%253Dprompt%2528%2529%253E%253Cpre%253E
+  * Node Name: `http://127.0.0.1/DVWA/vulnerabilities/xss_r/ (name)`
+  * Metódus: `GET`
+  * Parameter: `name`
+  * Támadás: `</pre><img src=x onerror=prompt()><pre>`
+  * Evidence: `</pre><img src=x onerror=prompt()><pre>`
+  * Other Info: ``
+* URL: http://127.0.0.1/DVWA/vulnerabilities/xss_s/
+  * Node Name: `http://127.0.0.1/DVWA/vulnerabilities/xss_s/ ()(btnSign,mtxMessage,txtName)`
+  * Metódus: `POST`
+  * Parameter: `txtName`
+  * Támadás: `</div><img src=x onerror=prompt()><div>`
+  * Evidence: `</div><img src=x onerror=prompt()><div>`
+  * Other Info: ``
+
+
+Instances: 4
+
+### Solution
+
+Phase: Architecture and Design
+Use a vetted library or framework that does not allow this weakness to occur or provides constructs that make this weakness easier to avoid.
+Examples of libraries and frameworks that make it easier to generate properly encoded output include Microsoft's Anti-XSS library, the OWASP ESAPI Encoding module, and Apache Wicket.
+
+Phases: Implementation; Architecture and Design
+Understand the context in which your data will be used and the encoding that will be expected. This is especially important when transmitting data between different components, or when generating outputs that can contain multiple encodings at the same time, such as web pages or multi-part mail messages. Study all expected communication protocols and data representations to determine the required encoding strategies.
+For any data that will be output to another web page, especially any data that was received from external inputs, use the appropriate encoding on all non-alphanumeric characters.
+Consult the XSS Prevention Cheat Sheet for more details on the types of encoding and escaping that are needed.
+
+Phase: Architecture and Design
+For any security checks that are performed on the client side, ensure that these checks are duplicated on the server side, in order to avoid CWE-602. Attackers can bypass the client-side checks by modifying values after the checks have been performed, or by changing the client to remove the client-side checks entirely. Then, these modified values would be submitted to the server.
+
+If available, use structured mechanisms that automatically enforce the separation between data and code. These mechanisms may be able to provide the relevant quoting, encoding, and validation automatically, instead of relying on the developer to provide this capability at every point where output is generated.
+
+Phase: Implementation
+For every web page that is generated, use and specify a character encoding such as ISO-8859-1 or UTF-8. When an encoding is not specified, the web browser may choose a different encoding by guessing which encoding is actually being used by the web page. This can cause the web browser to treat certain sequences as special, opening up the client to subtle XSS attacks. See CWE-116 for more mitigations related to encoding/escaping.
+
+To help mitigate XSS attacks against the user's session cookie, set the session cookie to be HttpOnly. In browsers that support the HttpOnly feature (such as more recent versions of Internet Explorer and Firefox), this attribute can prevent the user's session cookie from being accessible to malicious client-side scripts that use document.cookie. This is not a complete solution, since HttpOnly is not supported by all browsers. More importantly, XMLHTTPRequest and other powerful browser technologies provide read access to HTTP headers, including the Set-Cookie header in which the HttpOnly flag is set.
+
+Assume all input is malicious. Use an "accept known good" input validation strategy, i.e., use an allow list of acceptable inputs that strictly conform to specifications. Reject any input that does not strictly conform to specifications, or transform it into something that does. Do not rely exclusively on looking for malicious or malformed inputs (i.e., do not rely on a deny list). However, deny lists can be useful for detecting potential attacks or determining which inputs are so malformed that they should be rejected outright.
+
+When performing input validation, consider all potentially relevant properties, including length, type of input, the full range of acceptable values, missing or extra inputs, syntax, consistency across related fields, and conformance to business rules. As an example of business rule logic, "boat" may be syntactically valid because it only contains alphanumeric characters, but it is not valid if you are expecting colors such as "red" or "blue."
+
+Ensure that you perform input validation at well-defined interfaces within the application. This will help protect the application even if a component is reused or moved elsewhere.
+	
+
+### Reference
+
+
+* [ https://owasp.org/www-community/attacks/xss/ ](https://owasp.org/www-community/attacks/xss/)
+* [ https://cwe.mitre.org/data/definitions/79.html ](https://cwe.mitre.org/data/definitions/79.html)
+
+
+#### CWE Id: [ 79 ](https://cwe.mitre.org/data/definitions/79.html)
+
+
+#### WASC Id: 8
+
+#### Source ID: 1
+
+### [ External Redirect ](https://www.zaproxy.org/docs/alerts/20019/)
+
+
+
+##### Magas (Közepes)
+
+### Leírás
+
+URL redirectors represent common functionality employed by web sites to forward an incoming request to an alternate resource. This can be done for a variety of reasons and is often done to allow resources to be moved within the directory structure and to avoid breaking functionality for users that request the resource at its previous location. URL redirectors may also be used to implement load balancing, leveraging abbreviated URLs or recording outgoing links. It is this last implementation which is often used in phishing attacks as described in the example below. URL redirectors do not necessarily represent a direct security vulnerability but can be abused by attackers trying to social engineer victims into believing that they are navigating to a site other than the true destination.
+
+* URL: http://127.0.0.1/DVWA/vulnerabilities/open_redirect/source/high.php%3Fredirect=https%253A%252F%252F3805397899207097268.owasp.org%252F%253Finfo.php%253Fid%253D2
+  * Node Name: `http://127.0.0.1/DVWA/vulnerabilities/open_redirect/source/high.php (redirect)`
+  * Metódus: `GET`
+  * Parameter: `redirect`
+  * Támadás: `https://3805397899207097268.owasp.org/?info.php?id=2`
+  * Evidence: `https://3805397899207097268.owasp.org/?@@@original@@@`
+  * Other Info: `The response contains a redirect in its Location header which allows an external Url to be set.`
+
+
+Instances: 1
+
+### Solution
+
+Assume all input is malicious. Use an "accept known good" input validation strategy, i.e., use an allow list of acceptable inputs that strictly conform to specifications. Reject any input that does not strictly conform to specifications, or transform it into something that does. Do not rely exclusively on looking for malicious or malformed inputs (i.e., do not rely on a deny list). However, deny lists can be useful for detecting potential attacks or determining which inputs are so malformed that they should be rejected outright.
+
+When performing input validation, consider all potentially relevant properties, including length, type of input, the full range of acceptable values, missing or extra inputs, syntax, consistency across related fields, and conformance to business rules. As an example of business rule logic, "boat" may be syntactically valid because it only contains alphanumeric characters, but it is not valid if you are expecting colors such as "red" or "blue."
+
+Use an allow list of approved URLs or domains to be used for redirection.
+
+Use an intermediate disclaimer page that provides the user with a clear warning that they are leaving your site. Implement a long timeout before the redirect occurs, or force the user to click on the link. Be careful to avoid XSS problems when generating the disclaimer page.
+
+When the set of acceptable objects, such as filenames or URLs, is limited or known, create a mapping from a set of fixed input values (such as numeric IDs) to the actual filenames or URLs, and reject all other inputs.
+
+For example, ID 1 could map to "/login.asp" and ID 2 could map to "https://www.example.com/". Features such as the ESAPI AccessReferenceMap provide this capability.
+
+Understand all the potential areas where untrusted inputs can enter your software: parameters or arguments, cookies, anything read from the network, environment variables, reverse DNS lookups, query results, request headers, URL components, e-mail, files, databases, and any external systems that provide data to the application. Remember that such inputs may be obtained indirectly through API calls.
+
+Many open redirect problems occur because the programmer assumed that certain inputs could not be modified, such as cookies and hidden form fields.
+
+### Reference
+
+
+* [ https://cheatsheetseries.owasp.org/cheatsheets/Unvalidated_Redirects_and_Forwards_Cheat_Sheet.html ](https://cheatsheetseries.owasp.org/cheatsheets/Unvalidated_Redirects_and_Forwards_Cheat_Sheet.html)
+* [ https://cwe.mitre.org/data/definitions/601.html ](https://cwe.mitre.org/data/definitions/601.html)
+
+
+#### CWE Id: [ 601 ](https://cwe.mitre.org/data/definitions/601.html)
+
+
+#### WASC Id: 38
+
+#### Source ID: 1
+
+### [ Absence of Anti-CSRF Tokens ](https://www.zaproxy.org/docs/alerts/10202/)
+
+
+
+##### Közepes (Alacsony)
+
+### Leírás
+
+No Anti-CSRF tokens were found in a HTML submission form.
+A cross-site request forgery is an attack that involves forcing a victim to send an HTTP request to a target destination without their knowledge or intent in order to perform an action as the victim. The underlying cause is application functionality using predictable URL/form actions in a repeatable way. The nature of the attack is that CSRF exploits the trust that a web site has for a user. By contrast, cross-site scripting (XSS) exploits the trust that a user has for a web site. Like XSS, CSRF attacks are not necessarily cross-site, but they can be. Cross-site request forgery is also known as CSRF, XSRF, one-click attack, session riding, confused deputy, and sea surf.
+
+CSRF attacks are effective in a number of situations, including:
+    * The victim has an active session on the target site.
+    * The victim is authenticated via HTTP auth on the target site.
+    * The victim is on the same local network as the target site.
+
+CSRF has primarily been used to perform an action against a target site using the victim's privileges, but recent techniques have been discovered to disclose information by gaining access to the response. The risk of information disclosure is dramatically increased when the target site is vulnerable to XSS, because XSS can be used as a platform for CSRF, allowing the attack to operate within the bounds of the same-origin policy.
+
+* URL: http://127.0.0.1/DVWA/vulnerabilities/csp/
+  * Node Name: `http://127.0.0.1/DVWA/vulnerabilities/csp/`
+  * Metódus: `GET`
+  * Parameter: ``
+  * Támadás: ``
+  * Evidence: `<form name="csp" method="POST">`
+  * Other Info: `No known Anti-CSRF token [anticsrf, CSRFToken, __RequestVerificationToken, csrfmiddlewaretoken, authenticity_token, OWASP_CSRFTOKEN, anoncsrf, csrf_token, _csrf, _csrfSecret, __csrf_magic, CSRF, _token, _csrf_token, _csrfToken, user_token] was found in the following HTML form: [Form 1: "solve" ].`
+* URL: http://127.0.0.1/DVWA/vulnerabilities/exec/
+  * Node Name: `http://127.0.0.1/DVWA/vulnerabilities/exec/`
+  * Metódus: `GET`
+  * Parameter: ``
+  * Támadás: ``
+  * Evidence: `<form name="ping" action="#" method="post">`
+  * Other Info: `No known Anti-CSRF token [anticsrf, CSRFToken, __RequestVerificationToken, csrfmiddlewaretoken, authenticity_token, OWASP_CSRFTOKEN, anoncsrf, csrf_token, _csrf, _csrfSecret, __csrf_magic, CSRF, _token, _csrf_token, _csrfToken, user_token] was found in the following HTML form: [Form 1: "ip" "Submit" ].`
+* URL: http://127.0.0.1/DVWA/vulnerabilities/upload/
+  * Node Name: `http://127.0.0.1/DVWA/vulnerabilities/upload/`
+  * Metódus: `GET`
+  * Parameter: ``
+  * Támadás: ``
+  * Evidence: `<form enctype="multipart/form-data" action="#" method="POST">`
+  * Other Info: `No known Anti-CSRF token [anticsrf, CSRFToken, __RequestVerificationToken, csrfmiddlewaretoken, authenticity_token, OWASP_CSRFTOKEN, anoncsrf, csrf_token, _csrf, _csrfSecret, __csrf_magic, CSRF, _token, _csrf_token, _csrfToken, user_token] was found in the following HTML form: [Form 1: "MAX_FILE_SIZE" "Upload" "uploaded" ].`
+* URL: http://127.0.0.1/DVWA/vulnerabilities/weak_id/
+  * Node Name: `http://127.0.0.1/DVWA/vulnerabilities/weak_id/`
+  * Metódus: `GET`
+  * Parameter: ``
+  * Támadás: ``
+  * Evidence: `<form method="post">`
+  * Other Info: `No known Anti-CSRF token [anticsrf, CSRFToken, __RequestVerificationToken, csrfmiddlewaretoken, authenticity_token, OWASP_CSRFTOKEN, anoncsrf, csrf_token, _csrf, _csrfSecret, __csrf_magic, CSRF, _token, _csrf_token, _csrfToken, user_token] was found in the following HTML form: [Form 1: "" ].`
+* URL: http://127.0.0.1/DVWA/vulnerabilities/xss_s/
+  * Node Name: `http://127.0.0.1/DVWA/vulnerabilities/xss_s/`
+  * Metódus: `GET`
+  * Parameter: ``
+  * Támadás: ``
+  * Evidence: `<form method="post" name="guestform" ">`
+  * Other Info: `No known Anti-CSRF token [anticsrf, CSRFToken, __RequestVerificationToken, csrfmiddlewaretoken, authenticity_token, OWASP_CSRFTOKEN, anoncsrf, csrf_token, _csrf, _csrfSecret, __csrf_magic, CSRF, _token, _csrf_token, _csrfToken, user_token] was found in the following HTML form: [Form 1: "btnClear" "btnSign" "txtName" ].`
+
+Instances: Systemic
+
+
+### Solution
+
+Phase: Architecture and Design
+Use a vetted library or framework that does not allow this weakness to occur or provides constructs that make this weakness easier to avoid.
+For example, use anti-CSRF packages such as the OWASP CSRFGuard.
+
+Phase: Implementation
+Ensure that your application is free of cross-site scripting issues, because most CSRF defenses can be bypassed using attacker-controlled script.
+
+Phase: Architecture and Design
+Generate a unique nonce for each form, place the nonce into the form, and verify the nonce upon receipt of the form. Be sure that the nonce is not predictable (CWE-330).
+Note that this can be bypassed using XSS.
+
+Identify especially dangerous operations. When the user performs a dangerous operation, send a separate confirmation request to ensure that the user intended to perform that operation.
+Note that this can be bypassed using XSS.
+
+Use the ESAPI Session Management control.
+This control includes a component for CSRF.
+
+Do not use the GET method for any request that triggers a state change.
+
+Phase: Implementation
+Check the HTTP Referer header to see if the request originated from an expected page. This could break legitimate functionality, because users or proxies may have disabled sending the Referer for privacy reasons.
+
+### Reference
+
+
+* [ https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html ](https://cheatsheetseries.owasp.org/cheatsheets/Cross-Site_Request_Forgery_Prevention_Cheat_Sheet.html)
+* [ https://cwe.mitre.org/data/definitions/352.html ](https://cwe.mitre.org/data/definitions/352.html)
+
+
+#### CWE Id: [ 352 ](https://cwe.mitre.org/data/definitions/352.html)
+
+
+#### WASC Id: 9
+
+#### Source ID: 3
+
+### [ Application Error Disclosure ](https://www.zaproxy.org/docs/alerts/90022/)
+
+
+
+##### Közepes (Közepes)
+
+### Leírás
+
+This page contains an error/warning message that may disclose sensitive information like the location of the file that produced the unhandled exception. This information can be used to launch further attacks against the web application. The alert could be a false positive if the error message is found inside a documentation page.
+
+* URL: http://127.0.0.1/DVWA/README.ar.md
+  * Node Name: `http://127.0.0.1/DVWA/README.ar.md`
+  * Metódus: `GET`
+  * Parameter: ``
+  * Támadás: ``
+  * Evidence: `Can't connect to local`
+  * Other Info: ``
+* URL: http://127.0.0.1/DVWA/README.es.md
+  * Node Name: `http://127.0.0.1/DVWA/README.es.md`
+  * Metódus: `GET`
+  * Parameter: ``
+  * Támadás: ``
+  * Evidence: `Can't connect to local`
+  * Other Info: ``
+* URL: http://127.0.0.1/DVWA/README.fa.md
+  * Node Name: `http://127.0.0.1/DVWA/README.fa.md`
+  * Metódus: `GET`
+  * Parameter: ``
+  * Támadás: ``
+  * Evidence: `Can't connect to local`
+  * Other Info: ``
+* URL: http://127.0.0.1/DVWA/README.fr.md
+  * Node Name: `http://127.0.0.1/DVWA/README.fr.md`
+  * Metódus: `GET`
+  * Parameter: ``
+  * Támadás: ``
+  * Evidence: `Can't connect to local`
+  * Other Info: ``
+* URL: http://127.0.0.1/DVWA/README.id.md
+  * Node Name: `http://127.0.0.1/DVWA/README.id.md`
+  * Metódus: `GET`
+  * Parameter: ``
+  * Támadás: ``
+  * Evidence: `Can't connect to local`
+  * Other Info: ``
+* URL: http://127.0.0.1/DVWA/README.it.md
+  * Node Name: `http://127.0.0.1/DVWA/README.it.md`
+  * Metódus: `GET`
+  * Parameter: ``
+  * Támadás: ``
+  * Evidence: `Can't connect to local`
+  * Other Info: ``
+* URL: http://127.0.0.1/DVWA/README.pl.md
+  * Node Name: `http://127.0.0.1/DVWA/README.pl.md`
+  * Metódus: `GET`
+  * Parameter: ``
+  * Támadás: ``
+  * Evidence: `Can't connect to local`
+  * Other Info: ``
+* URL: http://127.0.0.1/DVWA/README.pt.md
+  * Node Name: `http://127.0.0.1/DVWA/README.pt.md`
+  * Metódus: `GET`
+  * Parameter: ``
+  * Támadás: ``
+  * Evidence: `Can't connect to local`
+  * Other Info: ``
+* URL: http://127.0.0.1/DVWA/README.ru.md
+  * Node Name: `http://127.0.0.1/DVWA/README.ru.md`
+  * Metódus: `GET`
+  * Parameter: ``
+  * Támadás: ``
+  * Evidence: `Can't connect to local`
+  * Other Info: ``
+* URL: http://127.0.0.1/DVWA/README.tr.md
+  * Node Name: `http://127.0.0.1/DVWA/README.tr.md`
+  * Metódus: `GET`
+  * Parameter: ``
+  * Támadás: ``
+  * Evidence: `Can't connect to local`
+  * Other Info: ``
+* URL: http://127.0.0.1/DVWA/README.uk.md
+  * Node Name: `http://127.0.0.1/DVWA/README.uk.md`
+  * Metódus: `GET`
+  * Parameter: ``
+  * Támadás: ``
+  * Evidence: `Can't connect to local`
+  * Other Info: ``
+* URL: http://127.0.0.1/DVWA/README.vi.md
+  * Node Name: `http://127.0.0.1/DVWA/README.vi.md`
+  * Metódus: `GET`
+  * Parameter: ``
+  * Támadás: ``
+  * Evidence: `Can't connect to local`
+  * Other Info: ``
+* URL: http://127.0.0.1/DVWA/README.zh.md
+  * Node Name: `http://127.0.0.1/DVWA/README.zh.md`
+  * Metódus: `GET`
+  * Parameter: ``
+  * Támadás: ``
+  * Evidence: `Can't connect to local`
+  * Other Info: ``
+* URL: http://127.0.0.1/DVWA/instructions.php
+  * Node Name: `http://127.0.0.1/DVWA/instructions.php`
+  * Metódus: `GET`
+  * Parameter: ``
+  * Támadás: ``
+  * Evidence: `Can't connect to local`
+  * Other Info: ``
+* URL: http://127.0.0.1/DVWA/instructions.php%3Fdoc=readme
+  * Node Name: `http://127.0.0.1/DVWA/instructions.php (doc)`
+  * Metódus: `GET`
+  * Parameter: ``
+  * Támadás: ``
+  * Evidence: `Can't connect to local`
+  * Other Info: ``
+* URL: http://127.0.0.1/DVWA/vulnerabilities/upload/
+  * Node Name: `http://127.0.0.1/DVWA/vulnerabilities/upload/ ()(MAX_FILE_SIZE,Upload,uploaded)`
+  * Metódus: `POST`
+  * Parameter: ``
+  * Támadás: ``
+  * Evidence: `<b>Warning</b>:  Undefined array key "uploaded" in <b>/var/www/html/DVWA/vulnerabilities/upload/source/high.php</b> on line <b>6</b><br />`
+  * Other Info: ``
+
+
+Instances: 16
+
+### Solution
+
+Review the source code of this page. Implement custom error pages. Consider implementing a mechanism to provide a unique error reference/identifier to the client (browser) while logging the details on the server side and not exposing them to the user.
+
+### Reference
+
+
+
+#### CWE Id: [ 550 ](https://cwe.mitre.org/data/definitions/550.html)
+
+
+#### WASC Id: 13
+
+#### Source ID: 3
+
+### [ CSP: Failure to Define Directive with No Fallback ](https://www.zaproxy.org/docs/alerts/10055/)
+
+
+
+##### Közepes (Magas)
+
+### Leírás
+
+The Content Security Policy fails to define one of the directives that has no fallback. Missing/excluding them is the same as allowing anything.
+
+* URL: http://127.0.0.1/DVWA/vulnerabilities/csp/
+  * Node Name: `http://127.0.0.1/DVWA/vulnerabilities/csp/`
+  * Metódus: `GET`
+  * Parameter: `Content-Security-Policy`
+  * Támadás: ``
+  * Evidence: `script-src 'self';`
+  * Other Info: `The directive(s): frame-ancestors, form-action, base-uri is/are among the directives that do not fallback to default-src.`
+* URL: http://127.0.0.1/DVWA/vulnerabilities/csp/
+  * Node Name: `http://127.0.0.1/DVWA/vulnerabilities/csp/`
+  * Metódus: `POST`
+  * Parameter: `Content-Security-Policy`
+  * Támadás: ``
+  * Evidence: `script-src 'self';`
+  * Other Info: `The directive(s): frame-ancestors, form-action, base-uri is/are among the directives that do not fallback to default-src.`
+
+
+Instances: 2
+
+### Solution
+
+Ensure that your web server, application server, load balancer, etc. is properly configured to set the Content-Security-Policy header.
+
+### Reference
+
+
+* [ https://www.w3.org/TR/CSP/ ](https://www.w3.org/TR/CSP/)
+* [ https://caniuse.com/#search=content+security+policy ](https://caniuse.com/#search=content+security+policy)
+* [ https://content-security-policy.com/ ](https://content-security-policy.com/)
+* [ https://github.com/HtmlUnit/htmlunit-csp ](https://github.com/HtmlUnit/htmlunit-csp)
+* [ https://web.dev/articles/csp#resource-options ](https://web.dev/articles/csp#resource-options)
+
+
+#### CWE Id: [ 693 ](https://cwe.mitre.org/data/definitions/693.html)
+
+
+#### WASC Id: 15
+
+#### Source ID: 3
+
+### [ CSP: Wildcard Directive ](https://www.zaproxy.org/docs/alerts/10055/)
+
+
+
+##### Közepes (Magas)
+
+### Leírás
+
+Content Security Policy (CSP) is an added layer of security that helps to detect and mitigate certain types of attacks. Including (but not limited to) Cross Site Scripting (XSS), and data injection attacks. These attacks are used for everything from data theft to site defacement or distribution of malware. CSP provides a set of standard HTTP headers that allow website owners to declare approved sources of content that browsers should be allowed to load on that page — covered types are JavaScript, CSS, HTML frames, fonts, images and embeddable objects such as Java applets, ActiveX, audio and video files.
+
+* URL: http://127.0.0.1/DVWA/vulnerabilities/csp/
+  * Node Name: `http://127.0.0.1/DVWA/vulnerabilities/csp/`
+  * Metódus: `GET`
+  * Parameter: `Content-Security-Policy`
+  * Támadás: ``
+  * Evidence: `script-src 'self';`
+  * Other Info: `The following directives either allow wildcard sources (or ancestors), are not defined, or are overly broadly defined:
+style-src, img-src, connect-src, frame-src, font-src, media-src, object-src, manifest-src`
+* URL: http://127.0.0.1/DVWA/vulnerabilities/csp/
+  * Node Name: `http://127.0.0.1/DVWA/vulnerabilities/csp/`
+  * Metódus: `POST`
+  * Parameter: `Content-Security-Policy`
+  * Támadás: ``
+  * Evidence: `script-src 'self';`
+  * Other Info: `The following directives either allow wildcard sources (or ancestors), are not defined, or are overly broadly defined:
+style-src, img-src, connect-src, frame-src, font-src, media-src, object-src, manifest-src`
+
+
+Instances: 2
+
+### Solution
+
+Ensure that your web server, application server, load balancer, etc. is properly configured to set the Content-Security-Policy header.
+
+### Reference
+
+
+* [ https://www.w3.org/TR/CSP/ ](https://www.w3.org/TR/CSP/)
+* [ https://caniuse.com/#search=content+security+policy ](https://caniuse.com/#search=content+security+policy)
+* [ https://content-security-policy.com/ ](https://content-security-policy.com/)
+* [ https://github.com/HtmlUnit/htmlunit-csp ](https://github.com/HtmlUnit/htmlunit-csp)
+* [ https://web.dev/articles/csp#resource-options ](https://web.dev/articles/csp#resource-options)
+
+
+#### CWE Id: [ 693 ](https://cwe.mitre.org/data/definitions/693.html)
+
+
+#### WASC Id: 15
+
+#### Source ID: 3
+
+### [ CSP: style-src unsafe-inline ](https://www.zaproxy.org/docs/alerts/10055/)
+
+
+
+##### Közepes (Magas)
+
+### Leírás
+
+Content Security Policy (CSP) is an added layer of security that helps to detect and mitigate certain types of attacks. Including (but not limited to) Cross Site Scripting (XSS), and data injection attacks. These attacks are used for everything from data theft to site defacement or distribution of malware. CSP provides a set of standard HTTP headers that allow website owners to declare approved sources of content that browsers should be allowed to load on that page — covered types are JavaScript, CSS, HTML frames, fonts, images and embeddable objects such as Java applets, ActiveX, audio and video files.
+
+* URL: http://127.0.0.1/DVWA/vulnerabilities/csp/
+  * Node Name: `http://127.0.0.1/DVWA/vulnerabilities/csp/`
+  * Metódus: `GET`
+  * Parameter: `Content-Security-Policy`
+  * Támadás: ``
+  * Evidence: `script-src 'self';`
+  * Other Info: `style-src includes unsafe-inline.`
+* URL: http://127.0.0.1/DVWA/vulnerabilities/csp/
+  * Node Name: `http://127.0.0.1/DVWA/vulnerabilities/csp/`
+  * Metódus: `POST`
+  * Parameter: `Content-Security-Policy`
+  * Támadás: ``
+  * Evidence: `script-src 'self';`
+  * Other Info: `style-src includes unsafe-inline.`
+
+
+Instances: 2
+
+### Solution
+
+Ensure that your web server, application server, load balancer, etc. is properly configured to set the Content-Security-Policy header.
+
+### Reference
+
+
+* [ https://www.w3.org/TR/CSP/ ](https://www.w3.org/TR/CSP/)
+* [ https://caniuse.com/#search=content+security+policy ](https://caniuse.com/#search=content+security+policy)
+* [ https://content-security-policy.com/ ](https://content-security-policy.com/)
+* [ https://github.com/HtmlUnit/htmlunit-csp ](https://github.com/HtmlUnit/htmlunit-csp)
+* [ https://web.dev/articles/csp#resource-options ](https://web.dev/articles/csp#resource-options)
+
+
+#### CWE Id: [ 693 ](https://cwe.mitre.org/data/definitions/693.html)
+
+
+#### WASC Id: 15
+
+#### Source ID: 3
+
+### [ Content Security Policy (CSP) Header Not Set ](https://www.zaproxy.org/docs/alerts/10038/)
+
+
+
+##### Közepes (Magas)
+
+### Leírás
+
+Content Security Policy (CSP) is an added layer of security that helps to detect and mitigate certain types of attacks, including Cross Site Scripting (XSS) and data injection attacks. These attacks are used for everything from data theft to site defacement or distribution of malware. CSP provides a set of standard HTTP headers that allow website owners to declare approved sources of content that browsers should be allowed to load on that page — covered types are JavaScript, CSS, HTML frames, fonts, images and embeddable objects such as Java applets, ActiveX, audio and video files.
+
+* URL: http://127.0.0.1/DVWA/index.php
+  * Node Name: `http://127.0.0.1/DVWA/index.php`
+  * Metódus: `GET`
+  * Parameter: ``
+  * Támadás: ``
+  * Evidence: ``
+  * Other Info: ``
+* URL: http://127.0.0.1/DVWA/login.php
+  * Node Name: `http://127.0.0.1/DVWA/login.php`
+  * Metódus: `GET`
+  * Parameter: ``
+  * Támadás: ``
+  * Evidence: ``
+  * Other Info: ``
+* URL: http://127.0.0.1/DVWA/security.php
+  * Node Name: `http://127.0.0.1/DVWA/security.php`
+  * Metódus: `GET`
+  * Parameter: ``
+  * Támadás: ``
+  * Evidence: ``
+  * Other Info: ``
+
+Instances: Systemic
+
+
+### Solution
+
+Ensure that your web server, application server, load balancer, etc. is configured to set the Content-Security-Policy header.
+
+### Reference
+
+
+* [ https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CSP ](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CSP)
+* [ https://cheatsheetseries.owasp.org/cheatsheets/Content_Security_Policy_Cheat_Sheet.html ](https://cheatsheetseries.owasp.org/cheatsheets/Content_Security_Policy_Cheat_Sheet.html)
+* [ https://www.w3.org/TR/CSP/ ](https://www.w3.org/TR/CSP/)
+* [ https://w3c.github.io/webappsec-csp/ ](https://w3c.github.io/webappsec-csp/)
+* [ https://web.dev/articles/csp ](https://web.dev/articles/csp)
+* [ https://caniuse.com/#feat=contentsecuritypolicy ](https://caniuse.com/#feat=contentsecuritypolicy)
+* [ https://content-security-policy.com/ ](https://content-security-policy.com/)
+
+
+#### CWE Id: [ 693 ](https://cwe.mitre.org/data/definitions/693.html)
+
+
+#### WASC Id: 15
+
+#### Source ID: 3
+
+### [ Cross-Domain Misconfiguration ](https://www.zaproxy.org/docs/alerts/10098/)
+
+
+
+##### Közepes (Közepes)
+
+### Leírás
+
+Web browser data loading may be possible, due to a Cross Origin Resource Sharing (CORS) misconfiguration on the web server.
+
+* URL: http://127.0.0.1/DVWA/vulnerabilities/api/v2/health/echo
+  * Node Name: `http://127.0.0.1/DVWA/vulnerabilities/api/v2/health/echo`
+  * Metódus: `GET`
+  * Parameter: ``
+  * Támadás: ``
+  * Evidence: `Access-Control-Allow-Origin: *`
+  * Other Info: `The CORS misconfiguration on the web server permits cross-domain read requests from arbitrary third party domains, using unauthenticated APIs on this domain. Web browser implementations do not permit arbitrary third parties to read the response from authenticated APIs, however. This reduces the risk somewhat. This misconfiguration could be used by an attacker to access data that is available in an unauthenticated manner, but which uses some other form of security, such as IP address white-listing.`
+
+
+Instances: 1
+
+### Solution
+
+Ensure that sensitive data is not available in an unauthenticated manner (using IP address white-listing, for instance).
+Configure the "Access-Control-Allow-Origin" HTTP header to a more restrictive set of domains, or remove all CORS headers entirely, to allow the web browser to enforce the Same Origin Policy (SOP) in a more restrictive manner.
+
+### Reference
+
+
+* [ https://vulncat.fortify.com/en/detail?category=HTML5&subcategory=Overly%20Permissive%20CORS%20Policy ](https://vulncat.fortify.com/en/detail?category=HTML5&subcategory=Overly%20Permissive%20CORS%20Policy)
+
+
+#### CWE Id: [ 264 ](https://cwe.mitre.org/data/definitions/264.html)
+
+
+#### WASC Id: 14
+
+#### Source ID: 3
+
+### [ HTTP Only Site ](https://www.zaproxy.org/docs/alerts/10106/)
+
+
+
+##### Közepes (Közepes)
+
+### Leírás
+
+The site is only served under HTTP and not HTTPS.
+
+* URL: http://127.0.0.1/DVWA/vulnerabilities/xss_s/
+  * Node Name: `https://127.0.0.1/DVWA/vulnerabilities/xss_s/`
+  * Metódus: `GET`
+  * Parameter: ``
+  * Támadás: ``
+  * Evidence: ``
+  * Other Info: `Failed to connect.
+ZAP attempted to connect via: https://127.0.0.1/DVWA/vulnerabilities/xss_s/`
+
+
+Instances: 1
+
+### Solution
+
+Configure your web or application server to use SSL (https).
+
+### Reference
+
+
+* [ https://cheatsheetseries.owasp.org/cheatsheets/Transport_Layer_Protection_Cheat_Sheet.html ](https://cheatsheetseries.owasp.org/cheatsheets/Transport_Layer_Protection_Cheat_Sheet.html)
+* [ https://letsencrypt.org/ ](https://letsencrypt.org/)
+
+
+#### CWE Id: [ 311 ](https://cwe.mitre.org/data/definitions/311.html)
+
+
+#### WASC Id: 4
+
+#### Source ID: 1
+
+### [ Missing Anti-clickjacking Header ](https://www.zaproxy.org/docs/alerts/10020/)
+
+
+
+##### Közepes (Közepes)
+
+### Leírás
+
+The response does not protect against 'ClickJacking' attacks. It should include either Content-Security-Policy with 'frame-ancestors' directive or X-Frame-Options.
+
+* URL: http://127.0.0.1/DVWA/index.php
+  * Node Name: `http://127.0.0.1/DVWA/index.php`
+  * Metódus: `GET`
+  * Parameter: `x-frame-options`
+  * Támadás: ``
+  * Evidence: ``
+  * Other Info: ``
+* URL: http://127.0.0.1/DVWA/login.php
+  * Node Name: `http://127.0.0.1/DVWA/login.php`
+  * Metódus: `GET`
+  * Parameter: `x-frame-options`
+  * Támadás: ``
+  * Evidence: ``
+  * Other Info: ``
+* URL: http://127.0.0.1/DVWA/security.php
+  * Node Name: `http://127.0.0.1/DVWA/security.php`
+  * Metódus: `GET`
+  * Parameter: `x-frame-options`
+  * Támadás: ``
+  * Evidence: ``
+  * Other Info: ``
+
+Instances: Systemic
+
+
+### Solution
+
+Modern Web browsers support the Content-Security-Policy and X-Frame-Options HTTP headers. Ensure one of them is set on all web pages returned by your site/app.
+If you expect the page to be framed only by pages on your server (e.g. it's part of a FRAMESET) then you'll want to use SAMEORIGIN, otherwise if you never expect the page to be framed, you should use DENY. Alternatively consider implementing Content Security Policy's "frame-ancestors" directive.
+
+### Reference
+
+
+* [ https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/X-Frame-Options ](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/X-Frame-Options)
+
+
+#### CWE Id: [ 1021 ](https://cwe.mitre.org/data/definitions/1021.html)
+
+
+#### WASC Id: 15
+
+#### Source ID: 3
+
+### [ Parameter Tampering ](https://www.zaproxy.org/docs/alerts/40008/)
+
+
+
+##### Közepes (Alacsony)
+
+### Leírás
+
+Parameter manipulation caused an error page or Java stack trace to be displayed. This indicated lack of exception handling and potential areas for further exploit.
+
+* URL: http://127.0.0.1/DVWA/vulnerabilities/fi/%3F=
+  * Node Name: `http://127.0.0.1/DVWA/vulnerabilities/fi/`
+  * Metódus: `GET`
+  * Parameter: `page`
+  * Támadás: ``
+  * Evidence: ` on line <b>`
+  * Other Info: ``
+* URL: http://127.0.0.1/DVWA/vulnerabilities/view_help.php%3Fid=&security=high&locale=en
+  * Node Name: `http://127.0.0.1/DVWA/vulnerabilities/view_help.php (id,locale,security)`
+  * Metódus: `GET`
+  * Parameter: `id`
+  * Támadás: ``
+  * Evidence: ` on line <b>`
+  * Other Info: ``
+* URL: http://127.0.0.1/DVWA/vulnerabilities/view_help.php%3Fid=xss_d&security=high&locale=
+  * Node Name: `http://127.0.0.1/DVWA/vulnerabilities/view_help.php (id,locale,security)`
+  * Metódus: `GET`
+  * Parameter: `locale`
+  * Támadás: ``
+  * Evidence: ` on line <b>`
+  * Other Info: ``
+* URL: http://127.0.0.1/DVWA/vulnerabilities/view_source.php%3Fid=%2500&security=high
+  * Node Name: `http://127.0.0.1/DVWA/vulnerabilities/view_source.php (id,security)`
+  * Metódus: `GET`
+  * Parameter: `id`
+  * Támadás: ` `
+  * Evidence: ` on line <b>`
+  * Other Info: ``
+* URL: http://127.0.0.1/DVWA/vulnerabilities/view_source.php%3Fid=xss_d&security=%2500
+  * Node Name: `http://127.0.0.1/DVWA/vulnerabilities/view_source.php (id,security)`
+  * Metódus: `GET`
+  * Parameter: `security`
+  * Támadás: ` `
+  * Evidence: ` on line <b>`
+  * Other Info: ``
+* URL: http://127.0.0.1/DVWA/vulnerabilities/exec/
+  * Node Name: `http://127.0.0.1/DVWA/vulnerabilities/exec/ ()(Submit)`
+  * Metódus: `POST`
+  * Parameter: `ip`
+  * Támadás: ``
+  * Evidence: ` on line <b>`
+  * Other Info: ``
+* URL: http://127.0.0.1/DVWA/vulnerabilities/xss_s/
+  * Node Name: `http://127.0.0.1/DVWA/vulnerabilities/xss_s/ ()(btnSign,mtxMessage)`
+  * Metódus: `POST`
+  * Parameter: `txtName`
+  * Támadás: ``
+  * Evidence: ` on line <b>`
+  * Other Info: ``
+* URL: http://127.0.0.1/DVWA/vulnerabilities/xss_s/
+  * Node Name: `http://127.0.0.1/DVWA/vulnerabilities/xss_s/ ()(btnSign,txtName)`
+  * Metódus: `POST`
+  * Parameter: `mtxMessage`
+  * Támadás: ``
+  * Evidence: ` on line <b>`
+  * Other Info: ``
+
+
+Instances: 8
+
+### Solution
+
+Identify the cause of the error and fix it. Do not trust client side input and enforce a tight check in the server side. Besides, catch the exception properly. Use a generic 500 error page for internal server error.
+
+### Reference
+
+
+
+#### CWE Id: [ 472 ](https://cwe.mitre.org/data/definitions/472.html)
+
+
+#### WASC Id: 20
+
+#### Source ID: 1
+
+### [ Puffer túlcsordulás ](https://www.zaproxy.org/docs/alerts/30001/)
+
+
+
+##### Közepes (Közepes)
+
+### Leírás
+
+Buffer overflow errors are characterized by the overwriting of memory spaces of the background web process, which should have never been modified intentionally or unintentionally. Overwriting values of the IP (Instruction Pointer), BP (Base Pointer) and other registers causes exceptions, segmentation faults, and other process errors to occur. Usually these errors end execution of the application in an unexpected way.
+
+* URL: http://127.0.0.1/DVWA/vulnerabilities/open_redirect/source/high.php%3Fredirect=info.php%3Fid=2
+  * Node Name: `http://127.0.0.1/DVWA/vulnerabilities/open_redirect/source/high.php (redirect)`
+  * Metódus: `GET`
+  * Parameter: `redirect`
+  * Támadás: `cAImDPOWDAHyldWJujUeZhtNmTonUjIidGsZkdGUiYpBONtUyCcVdlbLOdrZlKwKTRjnPyXnqeJDIeERZWmVKGXPRidnNcJsbckjkMvOEsfERHmOfNNoOlwUZBcAvCMkPodVxCBpStWUDCKSwJEAiwXwVqgbRSiKtEETxthYVRiZMdXEqnySFqUUYvZdGAlGVurpgevhvPRyobouWTwVWDWfPvJsbKHxXqfevJnvcdmXpmZgnjvpbsCtJrQrXlnhHeGnBOSnDtGaspflwwoNYUXtWgyuNUedsnihTKuEvnLGRyKqpopkvpBvwnNuWvXBtODsfLJBQFdwoIDTpavyVWymIhpkJqaxjwqQyHUKEhjdThHSMuEKAtkhRINNpnCQWmPlWLYbQqFjsySsgakZGqTTeIyrtDmtTCgqNXvwURWQlORlTyKSVCYddKWBuqtKaqflIVaURrFkpFyCAgwlVnEmZSSmyCUgJtTOXRScJtKANcehAsifkLTgCvBEHocjgOqiNMnaEvkIfBkrsIwMnxewXtpJuBwYYsbrVwwBBCitWdMvKuctFAkklPaXTwlsTbMvyiDwEnsAmDBJprQGLmcYcwmOchUbgdcVRARPIcWwGPcQMaTpOcjinHquTrjQxbZLuRxuhTgIEZGeSsxrnKueGjTBEWHbnMfNgZSNUfnuStprGWmcQkyiUqjBhpCacRJyaeyeJTGaUqjrsnYdtWBQNSSiNvNvmFhqyUysRAoMoqaMPKPXnmfPBTyTbjHOdsLTtRHGmXqUXGPMlOECXgXyZsLIvpyQEytMOISTMeuxGhVgEqNAntJqgQlGZJrcuGcraDdNDXilFefHEYjqRQoSykoiDKwYLlcQyOrXDuHWNLGEfovxYAwPRygaNLBTkJJAxpmUieyajhRwgvNGRwrgiOfUGZYsZHcBpnMXRoSapUSUEoRZqRGyoqbTUGlsMwHDWmSlqjkZRusPagXdrDtLCDjUucXAWpmUMkZoPnowvplSJngposbaNhIREGFxQJmgIyKSKnIeRqfSmQBLkNqOCLlCOEQFWlGgwnVSaQhUPaQIpRFWTBGxjkGapQnTqiELxUybpbrfEuKaUeYDLRCLUvnMqGSdLeisGsgCFdjjAhoKTuscFkfDfkXaqxAcDISetvukrspcRGVlajiwjofNqgwGqXlcsIGdYuwfWUVCcLVhoYodAVCYcDQqVZPnbMvGGOhNtBDYducovRXMsXgtuJZAbDPnaAEYHLmgSnhIxqOlulQGnTdLOEvNQgyHRRRfKTJKOdoihgyotlxjLlXXNRhZNbduIVSVNfFylVvHILDOTTsXCbeyrkHqMVewUmLkkkBjOJSfSUcjESauAiQyaUPRqPTrRdjPMxhlrTZIHkVGuIClDgKaiUekwCCnQjRZDXAZSfVcSGHXmEeacpITbSxkBavGdFQJRpZIJjEgunPhWUGphNkWVRZvaIHLblmsVZTRkRWgrTGeoFyQvHvwaZhajAyVeFSnqKtaWvRuOGbQupKUwYjJmwjnCEqanrhIxQGBoKNqseyXvuGlKdNTeewIQNsSjiDWVFYnDnoFEpKvcjeTtqnnONWAJofKXUfGunwHqJleSXOjyPxeZWvLPEPpkudHknIihMriJwGmspwXXjwEUPFVSyuYpZrUoYayUEwdlrgnwiAlIVjpQxvcccLpXirJMTtuyAbcxtECyimoLjIkeRKAUPuYSaLoNcibcYNWbyuctEWopOynfDjXEwSwqPDOnUinBUUBcxFRXaIbKXJpQIVVJcyTCNlRprVRxEMyRAZmKoHlmyZBaiXVYIBjFnMLdrTDZlATsdPIpcPCPAiMKccjCOOGQIMKLbnDsfXyqTiojxNyGUtVadkpyAvptGeDCOUNRSTYRKgxukcLpJJGagvAVBsmYSDIbEQrdelFQykXrlhYBHFRqqgoStPynURdwiWFxaYnGydaFbRprqUtNJBFRZXDjgbfjWmxdvpmrSHGoOtmksmNnLqOXmLqXKKwFklTKKJARngVmAANTNPtDfMAjDaqImtrPYBPStsNRkrHjqjBurtoOWUbyniEqvgCNtlTeTCYlhKQqDvGkZMq`
+  * Evidence: `Connection: close`
+  * Other Info: `Potential Buffer Overflow. The script closed the connection and threw a 500 Internal Server Error.`
+* URL: http://127.0.0.1/DVWA/vulnerabilities/open_redirect/source/info.php%3Fid=2
+  * Node Name: `http://127.0.0.1/DVWA/vulnerabilities/open_redirect/source/info.php (id)`
+  * Metódus: `GET`
+  * Parameter: `id`
+  * Támadás: `mdNvaqgKveGvsxNCuoIDuIYGdPpHFNUpiwZoRhCeAwLHRaRHelnYowOGYksRFNyCArvCQswpETjHQWwNbRDmqARGeySwSrDwVFrKMpTXsTrareFxrkNhJeReadPMxPLbMnVByTiiMsVBZmULvJYRaWplniQdYEFvaYeuHftMwEowaVnfjZuiYglTLLBRDvEJVrsZUIVRjOfsjDOLxuVWemjxoTSOSWFqublHQdhLxKKdZTMrJQqPxXqgxuVEWAywCJRlfkhuSssHAHNSStPqDyttbVJpcOKvWQMhJCZHdkVeEjCkSeUGyEqfbFViANyPuNylUhUIFSHCuxvFkhBfVpgcwkCIJXSFNUIRrlBwsjTALoGEQHpeFnPAGPnjGYTSmmxETdRQIgCDbHVMVlpYuZtScVPkMPMsgaudaiemTPqLCOpTDtcMkaLDMBhZHFvKTOUPOKQrHjmIhZfLmQNVesoPrbGJlBwbYvKhigFKAHoViBkPtaVKsnOJwdgIYDBOgWUwQkLxfqHwfommTfMUmZsirRiOTwDxLGnCipXwbLOIhOFhBrbxuHCEGRHRkUfwnRmsWytlmnNXkVSufclCdXWeCVVhandjWLTxwAASWaGHtZHWEYooJvmppURZJhfDvnSnURseRjKrhaXdQdpTJKMaEEESegPsxThhEixIEvNLLZQjvXmdDxMBcVYrdkJCQnvDvYSFbapwUHxHLJHsyXsEAyCyEOfolRwSiXNKAiDyNMNPYlvdOVgBlrquJxEJIeyoMRoOaMApnMyZBqSknTtswbQIdKjenQJqRVMMFDEjnFmVUoiMFXPRjIBrOHqPmpLxVHZYkFQTrRORKcFEolrUBYbHwhXlWFGvsokrsFlLvuTicCTLMaHQleNuNOYKuNYobWgVfcwGvybhsRXHEsMwWXaohopctjlBsXWbrpoUXvEWEggdOJXKPcwrIrcIeijQgPyCucsEyCmqtJGtfUoMDoBPelIIDxaVkpTiEnXctGkQGZegHNdrAZgBBfaicXPOGqjrjifhOmAGOXUObsxYCbHvisfGsRmEWQcUBjZkXYAtRsVlQaepOjVRWjtHjErrVTfoHsIXFkGpZUcKdiucHRCcYOJcfOCdMJJyYSYDknyBLKRgAbMXXfqVuFPQrsmmFGsNdCuxkrmWRdegptUUAZnpcoBMmSxHcKEWFEZNjQmoQgHVmZALyNsxRhQFBFGTtRBRccSjgPYhtIMLRhUjiADTsCMjjvCaeqRAJPhRRNYhaqAJaCmNvjfXymYAGGoQIFhOyBNMVLqDvCYULaLITeCAMFOeWLRcagckuAUArvoPegcXVDqnqdfRLetGdcFRlDkjoADOfcocqpTXwIoXCVgZyNLPkLvpruYfupstLsdgeHOHEWPsLNBlrhfqWQoKpDBIBqRVpBRdCtfuKrQGYFZqYypKfyjJSdjvqBFNprLwGYEnGnCpUSoPiBNHBfJmkteXnlcntHtDCaasiSPahweXftXbqRKQaNCktWEmEgfJlFFLSlDodXxKrfdnNEiGPSDfQTmNdVvPsxAertPRZWBVTVOAsjBZdVaVEOJTxFkOPdvAEKsMVYaFsQDdTPZnucCMnjkYDLLGFRvCqdsfIDwicKEKRXoDaauXeeGNHjLKCYHowtAUHdsBrJSKOUdPMXQWMIWwmKcaGWLeTAMqDUBaLvDMdsycIRoISQFJmSoxygoJBdZWYtJvpJiGVIjdAciBXsftaFfYJDiVNYVAtXRqjRlAWHVgWLUtaIbGARNmYvOsqhhVNpwyWGbuCyKSJZfajcDaxooSBNatkVyjNssnuTBmrkroBHPuyXajJOmAEixPRrhhSapaZiGjUwCRlEjLOxxkmjiKheivSdTETTetFSEBBTsFFVXiNPlqyDMJlUEpKLPmRGLMqmQiOuSZxirgOgGWCjBkkMojJxGbDuWLgEqdeVlEaXOaVaiOuYLxDlRjiXIMZqsZdZhkiJbpMJxROwxlZluuiCQGOyTirMGUBqbUGHRKEUXZsGFgtxNMCYaZjHstiBkFgSnccjQNLgAGgdNAkXBcfRgmHstZMlYQQkbKrytQskDiRbHiOStUlaUs`
+  * Evidence: `Connection: close`
+  * Other Info: `Potential Buffer Overflow. The script closed the connection and threw a 500 Internal Server Error.`
+
+
+Instances: 2
+
+### Solution
+
+Rewrite the background program using proper return length checking. This will require a recompile of the background executable.
+
+### Reference
+
+
+* [ https://owasp.org/www-community/attacks/Buffer_overflow_attack ](https://owasp.org/www-community/attacks/Buffer_overflow_attack)
+
+
+#### CWE Id: [ 120 ](https://cwe.mitre.org/data/definitions/120.html)
+
+
+#### WASC Id: 7
+
+#### Source ID: 1
+
+### [ XSLT Injection ](https://www.zaproxy.org/docs/alerts/90017/)
+
+
+
+##### Közepes (Közepes)
+
+### Leírás
+
+Injection using XSL transformations may be possible, and may allow an attacker to read system information, read and write files, or execute arbitrary code.
+
+* URL: http://127.0.0.1/DVWA/instructions.php%3Fdoc=%253Cxsl%253Avalue-of+select%253D%2522document%2528%2527http%253A%252F%252F127.0.0.1%253A22%2527%2529%2522%252F%253E
+  * Node Name: `http://127.0.0.1/DVWA/instructions.php (doc)`
+  * Metódus: `GET`
+  * Parameter: `doc`
+  * Támadás: `<xsl:value-of select="document('http://127.0.0.1:22')"/>`
+  * Evidence: `Connection Refused`
+  * Other Info: `Port scanning may be possible.`
+
+
+Instances: 1
+
+### Solution
+
+Sanitize and analyze every user input coming from any client-side.
+
+### Reference
+
+
+* [ https://hacktricks.wiki/en/pentesting-web/xslt-server-side-injection-extensible-stylesheet-language-transformations.html ](https://hacktricks.wiki/en/pentesting-web/xslt-server-side-injection-extensible-stylesheet-language-transformations.html)
+
+
+#### CWE Id: [ 91 ](https://cwe.mitre.org/data/definitions/91.html)
+
+
+#### WASC Id: 23
+
+#### Source ID: 1
+
+### [ Big Redirect Detected (Potential Sensitive Information Leak) ](https://www.zaproxy.org/docs/alerts/10044/)
+
+
+
+##### Alacsony (Közepes)
+
+### Leírás
+
+The server has responded with a redirect that seems to provide a large response. This may indicate that although the server sent a redirect it also responded with body content (which may include sensitive details, PII, etc.).
+
+* URL: http://127.0.0.1/DVWA/dvwa
+  * Node Name: `http://127.0.0.1/DVWA/dvwa`
+  * Metódus: `GET`
+  * Parameter: ``
+  * Támadás: ``
+  * Evidence: ``
+  * Other Info: `Location header URI length: 27 [http://127.0.0.1/DVWA/dvwa/].
+Predicted response size: 327.
+Response Body Length: 350.`
+* URL: http://127.0.0.1/DVWA/dvwa/css
+  * Node Name: `http://127.0.0.1/DVWA/dvwa/css`
+  * Metódus: `GET`
+  * Parameter: ``
+  * Támadás: ``
+  * Evidence: ``
+  * Other Info: `Location header URI length: 31 [http://127.0.0.1/DVWA/dvwa/css/].
+Predicted response size: 331.
+Response Body Length: 354.`
+* URL: http://127.0.0.1/DVWA/dvwa/images
+  * Node Name: `http://127.0.0.1/DVWA/dvwa/images`
+  * Metódus: `GET`
+  * Parameter: ``
+  * Támadás: ``
+  * Evidence: ``
+  * Other Info: `Location header URI length: 34 [http://127.0.0.1/DVWA/dvwa/images/].
+Predicted response size: 334.
+Response Body Length: 357.`
+* URL: http://127.0.0.1/DVWA/dvwa/js
+  * Node Name: `http://127.0.0.1/DVWA/dvwa/js`
+  * Metódus: `GET`
+  * Parameter: ``
+  * Támadás: ``
+  * Evidence: ``
+  * Other Info: `Location header URI length: 30 [http://127.0.0.1/DVWA/dvwa/js/].
+Predicted response size: 330.
+Response Body Length: 353.`
+
+
+Instances: 4
+
+### Solution
+
+Ensure that no sensitive information is leaked via redirect responses. Redirect responses should have almost no content.
+
+### Reference
+
+
+
+#### CWE Id: [ 201 ](https://cwe.mitre.org/data/definitions/201.html)
+
+
+#### WASC Id: 13
+
+#### Source ID: 3
+
+### [ Cookie No HttpOnly Flag ](https://www.zaproxy.org/docs/alerts/10010/)
+
+
+
+##### Alacsony (Közepes)
+
+### Leírás
+
+A cookie has been set without the HttpOnly flag, which means that the cookie can be accessed by JavaScript. If a malicious script can be run on this page then the cookie will be accessible and can be transmitted to another site. If this is a session cookie then session hijacking may be possible.
+
+* URL: http://127.0.0.1/DVWA/login.php
+  * Node Name: `http://127.0.0.1/DVWA/login.php`
+  * Metódus: `GET`
+  * Parameter: `PHPSESSID`
+  * Támadás: ``
+  * Evidence: `Set-Cookie: PHPSESSID`
+  * Other Info: ``
+* URL: http://127.0.0.1/DVWA/login.php
+  * Node Name: `http://127.0.0.1/DVWA/login.php`
+  * Metódus: `GET`
+  * Parameter: `security`
+  * Támadás: ``
+  * Evidence: `Set-Cookie: security`
+  * Other Info: ``
+* URL: http://127.0.0.1/DVWA/login.php
+  * Node Name: `http://127.0.0.1/DVWA/login.php ()(Login,password,user_token,username)`
+  * Metódus: `POST`
+  * Parameter: `PHPSESSID`
+  * Támadás: ``
+  * Evidence: `Set-Cookie: PHPSESSID`
+  * Other Info: ``
+* URL: http://127.0.0.1/DVWA/security.php
+  * Node Name: `http://127.0.0.1/DVWA/security.php ()(seclev_submit,security,user_token)`
+  * Metódus: `POST`
+  * Parameter: `PHPSESSID`
+  * Támadás: ``
+  * Evidence: `Set-Cookie: PHPSESSID`
+  * Other Info: ``
+* URL: http://127.0.0.1/DVWA/security.php
+  * Node Name: `http://127.0.0.1/DVWA/security.php ()(seclev_submit,security,user_token)`
+  * Metódus: `POST`
+  * Parameter: `security`
+  * Támadás: ``
+  * Evidence: `Set-Cookie: security`
+  * Other Info: ``
+
+Instances: Systemic
+
+
+### Solution
+
+Ensure that the HttpOnly flag is set for all cookies.
+
+### Reference
+
+
+* [ https://owasp.org/www-community/HttpOnly ](https://owasp.org/www-community/HttpOnly)
+
+
+#### CWE Id: [ 1004 ](https://cwe.mitre.org/data/definitions/1004.html)
+
+
+#### WASC Id: 13
+
+#### Source ID: 3
+
+### [ Cookie without SameSite Attribute ](https://www.zaproxy.org/docs/alerts/10054/)
+
+
+
+##### Alacsony (Közepes)
+
+### Leírás
+
+A cookie has been set without the SameSite attribute, which means that the cookie can be sent as a result of a 'cross-site' request. The SameSite attribute is an effective counter measure to cross-site request forgery, cross-site script inclusion, and timing attacks.
+
+* URL: http://127.0.0.1/DVWA/login.php
+  * Node Name: `http://127.0.0.1/DVWA/login.php`
+  * Metódus: `GET`
+  * Parameter: `PHPSESSID`
+  * Támadás: ``
+  * Evidence: `Set-Cookie: PHPSESSID`
+  * Other Info: ``
+* URL: http://127.0.0.1/DVWA/login.php
+  * Node Name: `http://127.0.0.1/DVWA/login.php`
+  * Metódus: `GET`
+  * Parameter: `security`
+  * Támadás: ``
+  * Evidence: `Set-Cookie: security`
+  * Other Info: ``
+* URL: http://127.0.0.1/DVWA/login.php
+  * Node Name: `http://127.0.0.1/DVWA/login.php ()(Login,password,user_token,username)`
+  * Metódus: `POST`
+  * Parameter: `PHPSESSID`
+  * Támadás: ``
+  * Evidence: `Set-Cookie: PHPSESSID`
+  * Other Info: ``
+* URL: http://127.0.0.1/DVWA/security.php
+  * Node Name: `http://127.0.0.1/DVWA/security.php ()(seclev_submit,security,user_token)`
+  * Metódus: `POST`
+  * Parameter: `PHPSESSID`
+  * Támadás: ``
+  * Evidence: `Set-Cookie: PHPSESSID`
+  * Other Info: ``
+* URL: http://127.0.0.1/DVWA/security.php
+  * Node Name: `http://127.0.0.1/DVWA/security.php ()(seclev_submit,security,user_token)`
+  * Metódus: `POST`
+  * Parameter: `security`
+  * Támadás: ``
+  * Evidence: `Set-Cookie: security`
+  * Other Info: ``
+
+Instances: Systemic
+
+
+### Solution
+
+Ensure that the SameSite attribute is set to either 'lax' or ideally 'strict' for all cookies.
+
+### Reference
+
+
+* [ https://datatracker.ietf.org/doc/html/draft-ietf-httpbis-cookie-same-site ](https://datatracker.ietf.org/doc/html/draft-ietf-httpbis-cookie-same-site)
+
+
+#### CWE Id: [ 1275 ](https://cwe.mitre.org/data/definitions/1275.html)
+
+
+#### WASC Id: 13
+
+#### Source ID: 3
+
+### [ In Page Banner Information Leak ](https://www.zaproxy.org/docs/alerts/10009/)
+
+
+
+##### Alacsony (Magas)
+
+### Leírás
+
+The server returned a version banner string in the response content. Such information leaks may allow attackers to further target specific issues impacting the product and version in use.
+
+* URL: http://127.0.0.1/DVWA/DTD/xhtml1-transitional.dtd
+  * Node Name: `http://127.0.0.1/DVWA/DTD/xhtml1-transitional.dtd`
+  * Metódus: `GET`
+  * Parameter: ``
+  * Támadás: ``
+  * Evidence: `Apache/2.4.69`
+  * Other Info: `There is a chance that the highlight in the finding is on a value in the headers, versus the actual matched string in the response body.`
+* URL: http://127.0.0.1/DVWA/dvwa/
+  * Node Name: `http://127.0.0.1/DVWA/dvwa/`
+  * Metódus: `GET`
+  * Parameter: ``
+  * Támadás: ``
+  * Evidence: `Apache/2.4.69`
+  * Other Info: `There is a chance that the highlight in the finding is on a value in the headers, versus the actual matched string in the response body.`
+* URL: http://127.0.0.1/DVWA/dvwa/css/
+  * Node Name: `http://127.0.0.1/DVWA/dvwa/css/`
+  * Metódus: `GET`
+  * Parameter: ``
+  * Támadás: ``
+  * Evidence: `Apache/2.4.69`
+  * Other Info: `There is a chance that the highlight in the finding is on a value in the headers, versus the actual matched string in the response body.`
+* URL: http://127.0.0.1/DVWA/dvwa/images/
+  * Node Name: `http://127.0.0.1/DVWA/dvwa/images/`
+  * Metódus: `GET`
+  * Parameter: ``
+  * Támadás: ``
+  * Evidence: `Apache/2.4.69`
+  * Other Info: `There is a chance that the highlight in the finding is on a value in the headers, versus the actual matched string in the response body.`
+* URL: http://127.0.0.1/DVWA/dvwa/js/
+  * Node Name: `http://127.0.0.1/DVWA/dvwa/js/`
+  * Metódus: `GET`
+  * Parameter: ``
+  * Támadás: ``
+  * Evidence: `Apache/2.4.69`
+  * Other Info: `There is a chance that the highlight in the finding is on a value in the headers, versus the actual matched string in the response body.`
+
+Instances: Systemic
+
+
+### Solution
+
+Configure the server to prevent such information leaks. For example:
+Under Tomcat this is done via the "server" directive and implementation of custom error pages.
+Under Apache this is done via the "ServerSignature" and "ServerTokens" directives.
+
+### Reference
+
+
+* [ https://owasp.org/www-project-web-security-testing-guide/v41/4-Web_Application_Security_Testing/08-Testing_for_Error_Handling/ ](https://owasp.org/www-project-web-security-testing-guide/v41/4-Web_Application_Security_Testing/08-Testing_for_Error_Handling/)
+
+
+#### CWE Id: [ 497 ](https://cwe.mitre.org/data/definitions/497.html)
+
+
+#### WASC Id: 13
+
+#### Source ID: 3
+
+### [ Information Disclosure - Debug Error Messages ](https://www.zaproxy.org/docs/alerts/10023/)
+
+
+
+##### Alacsony (Közepes)
+
+### Leírás
+
+The response appeared to contain common error messages returned by platforms such as ASP.NET, and Web-servers such as IIS and Apache. You can configure the list of common debug messages.
+
+* URL: http://127.0.0.1/DVWA/README.ar.md
+  * Node Name: `http://127.0.0.1/DVWA/README.ar.md`
+  * Metódus: `GET`
+  * Parameter: ``
+  * Támadás: ``
+  * Evidence: `Access denied for user`
+  * Other Info: ``
+* URL: http://127.0.0.1/DVWA/README.es.md
+  * Node Name: `http://127.0.0.1/DVWA/README.es.md`
+  * Metódus: `GET`
+  * Parameter: ``
+  * Támadás: ``
+  * Evidence: `Access denied for user`
+  * Other Info: ``
+* URL: http://127.0.0.1/DVWA/README.fa.md
+  * Node Name: `http://127.0.0.1/DVWA/README.fa.md`
+  * Metódus: `GET`
+  * Parameter: ``
+  * Támadás: ``
+  * Evidence: `Access denied for user`
+  * Other Info: ``
+* URL: http://127.0.0.1/DVWA/README.fr.md
+  * Node Name: `http://127.0.0.1/DVWA/README.fr.md`
+  * Metódus: `GET`
+  * Parameter: ``
+  * Támadás: ``
+  * Evidence: `Access denied for user`
+  * Other Info: ``
+* URL: http://127.0.0.1/DVWA/README.id.md
+  * Node Name: `http://127.0.0.1/DVWA/README.id.md`
+  * Metódus: `GET`
+  * Parameter: ``
+  * Támadás: ``
+  * Evidence: `Access denied for user`
+  * Other Info: ``
+* URL: http://127.0.0.1/DVWA/README.it.md
+  * Node Name: `http://127.0.0.1/DVWA/README.it.md`
+  * Metódus: `GET`
+  * Parameter: ``
+  * Támadás: ``
+  * Evidence: `Access denied for user`
+  * Other Info: ``
+* URL: http://127.0.0.1/DVWA/README.ko.md
+  * Node Name: `http://127.0.0.1/DVWA/README.ko.md`
+  * Metódus: `GET`
+  * Parameter: ``
+  * Támadás: ``
+  * Evidence: `Access denied for user`
+  * Other Info: ``
+* URL: http://127.0.0.1/DVWA/README.pl.md
+  * Node Name: `http://127.0.0.1/DVWA/README.pl.md`
+  * Metódus: `GET`
+  * Parameter: ``
+  * Támadás: ``
+  * Evidence: `Access denied for user`
+  * Other Info: ``
+* URL: http://127.0.0.1/DVWA/README.pt.md
+  * Node Name: `http://127.0.0.1/DVWA/README.pt.md`
+  * Metódus: `GET`
+  * Parameter: ``
+  * Támadás: ``
+  * Evidence: `Access denied for user`
+  * Other Info: ``
+* URL: http://127.0.0.1/DVWA/README.ru.md
+  * Node Name: `http://127.0.0.1/DVWA/README.ru.md`
+  * Metódus: `GET`
+  * Parameter: ``
+  * Támadás: ``
+  * Evidence: `Access denied for user`
+  * Other Info: ``
+* URL: http://127.0.0.1/DVWA/README.tr.md
+  * Node Name: `http://127.0.0.1/DVWA/README.tr.md`
+  * Metódus: `GET`
+  * Parameter: ``
+  * Támadás: ``
+  * Evidence: `or user 'notdvwa'@'loc`
+  * Other Info: ``
+* URL: http://127.0.0.1/DVWA/README.uk.md
+  * Node Name: `http://127.0.0.1/DVWA/README.uk.md`
+  * Metódus: `GET`
+  * Parameter: ``
+  * Támadás: ``
+  * Evidence: `Access denied for user`
+  * Other Info: ``
+* URL: http://127.0.0.1/DVWA/README.vi.md
+  * Node Name: `http://127.0.0.1/DVWA/README.vi.md`
+  * Metódus: `GET`
+  * Parameter: ``
+  * Támadás: ``
+  * Evidence: `Access denied for user`
+  * Other Info: ``
+* URL: http://127.0.0.1/DVWA/README.zh.md
+  * Node Name: `http://127.0.0.1/DVWA/README.zh.md`
+  * Metódus: `GET`
+  * Parameter: ``
+  * Támadás: ``
+  * Evidence: `Access denied for user`
+  * Other Info: ``
+* URL: http://127.0.0.1/DVWA/instructions.php
+  * Node Name: `http://127.0.0.1/DVWA/instructions.php`
+  * Metódus: `GET`
+  * Parameter: ``
+  * Támadás: ``
+  * Evidence: `Access denied for user`
+  * Other Info: ``
+* URL: http://127.0.0.1/DVWA/instructions.php%3Fdoc=readme
+  * Node Name: `http://127.0.0.1/DVWA/instructions.php (doc)`
+  * Metódus: `GET`
+  * Parameter: ``
+  * Támadás: ``
+  * Evidence: `Access denied for user`
+  * Other Info: ``
+
+
+Instances: 16
+
+### Solution
+
+Disable debugging messages before pushing to production.
+
+### Reference
+
+
+
+#### CWE Id: [ 1295 ](https://cwe.mitre.org/data/definitions/1295.html)
+
+
+#### WASC Id: 13
+
+#### Source ID: 3
+
+### [ Server Leaks Version Information via "Server" HTTP Response Header Field ](https://www.zaproxy.org/docs/alerts/10036/)
+
+
+
+##### Alacsony (Magas)
+
+### Leírás
+
+The web/application server is leaking version information via the "Server" HTTP response header. Access to such information may facilitate attackers identifying other vulnerabilities your web/application server is subject to.
+
+* URL: http://127.0.0.1/DVWA/dvwa/css/login.css
+  * Node Name: `http://127.0.0.1/DVWA/dvwa/css/login.css`
+  * Metódus: `GET`
+  * Parameter: ``
+  * Támadás: ``
+  * Evidence: `Apache/2.4.69 (Debian)`
+  * Other Info: ``
+* URL: http://127.0.0.1/DVWA/dvwa/css/main.css
+  * Node Name: `http://127.0.0.1/DVWA/dvwa/css/main.css`
+  * Metódus: `GET`
+  * Parameter: ``
+  * Támadás: ``
+  * Evidence: `Apache/2.4.69 (Debian)`
+  * Other Info: ``
+* URL: http://127.0.0.1/DVWA/index.php
+  * Node Name: `http://127.0.0.1/DVWA/index.php`
+  * Metódus: `GET`
+  * Parameter: ``
+  * Támadás: ``
+  * Evidence: `Apache/2.4.69 (Debian)`
+  * Other Info: ``
+* URL: http://127.0.0.1/DVWA/login.php
+  * Node Name: `http://127.0.0.1/DVWA/login.php`
+  * Metódus: `GET`
+  * Parameter: ``
+  * Támadás: ``
+  * Evidence: `Apache/2.4.69 (Debian)`
+  * Other Info: ``
+* URL: http://127.0.0.1/DVWA/login.php
+  * Node Name: `http://127.0.0.1/DVWA/login.php ()(Login,password,user_token,username)`
+  * Metódus: `POST`
+  * Parameter: ``
+  * Támadás: ``
+  * Evidence: `Apache/2.4.69 (Debian)`
+  * Other Info: ``
+
+Instances: Systemic
+
+
+### Solution
+
+Ensure that your web server, application server, load balancer, etc. is configured to suppress the "Server" header or provide generic details.
+
+### Reference
+
+
+* [ https://httpd.apache.org/docs/current/mod/core.html#servertokens ](https://httpd.apache.org/docs/current/mod/core.html#servertokens)
+* [ https://learn.microsoft.com/en-us/previous-versions/msp-n-p/ff648552(v=pandp.10) ](https://learn.microsoft.com/en-us/previous-versions/msp-n-p/ff648552(v=pandp.10))
+* [ https://www.troyhunt.com/shhh-dont-let-your-response-headers/ ](https://www.troyhunt.com/shhh-dont-let-your-response-headers/)
+
+
+#### CWE Id: [ 497 ](https://cwe.mitre.org/data/definitions/497.html)
+
+
+#### WASC Id: 13
+
+#### Source ID: 3
+
+### [ Timestamp Disclosure - Unix ](https://www.zaproxy.org/docs/alerts/10096/)
+
+
+
+##### Alacsony (Alacsony)
+
+### Leírás
+
+A timestamp was disclosed by the application/web server. - Unix
+
+* URL: http://127.0.0.1/DVWA/phpinfo.php
+  * Node Name: `http://127.0.0.1/DVWA/phpinfo.php`
+  * Metódus: `GET`
+  * Parameter: ``
+  * Támadás: ``
+  * Evidence: `1795744504`
+  * Other Info: `1795744504, which evaluates to: 2026-11-27 02:55:04.`
+* URL: http://127.0.0.1/DVWA/vulnerabilities/javascript/source/high.js
+  * Node Name: `http://127.0.0.1/DVWA/vulnerabilities/javascript/source/high.js`
+  * Metódus: `GET`
+  * Parameter: ``
+  * Támadás: ``
+  * Evidence: `1521486534`
+  * Other Info: `1521486534, which evaluates to: 2018-03-19 20:08:54.`
+
+
+Instances: 2
+
+### Solution
+
+Manually confirm that the timestamp data is not sensitive, and that the data cannot be aggregated to disclose exploitable patterns.
+
+### Reference
+
+
+* [ https://cwe.mitre.org/data/definitions/200.html ](https://cwe.mitre.org/data/definitions/200.html)
+
+
+#### CWE Id: [ 497 ](https://cwe.mitre.org/data/definitions/497.html)
+
+
+#### WASC Id: 13
+
+#### Source ID: 3
+
+### [ X-Content-Type-Options Header Missing ](https://www.zaproxy.org/docs/alerts/10021/)
+
+
+
+##### Alacsony (Közepes)
+
+### Leírás
+
+The Anti-MIME-Sniffing header X-Content-Type-Options was not set to 'nosniff'. This allows older versions of Internet Explorer and Chrome to perform MIME-sniffing on the response body, potentially causing the response body to be interpreted and displayed as a content type other than the declared content type. Current (early 2014) and legacy versions of Firefox will use the declared content type (if one is set), rather than performing MIME-sniffing.
+
+* URL: http://127.0.0.1/DVWA/dvwa/css/login.css
+  * Node Name: `http://127.0.0.1/DVWA/dvwa/css/login.css`
+  * Metódus: `GET`
+  * Parameter: `x-content-type-options`
+  * Támadás: ``
+  * Evidence: ``
+  * Other Info: `This issue still applies to error type pages (401, 403, 500, etc.) as those pages are often still affected by injection issues, in which case there is still concern for browsers sniffing pages away from their actual content type.
+At "High" threshold this scan rule will not alert on client or server error responses.`
+* URL: http://127.0.0.1/DVWA/dvwa/css/main.css
+  * Node Name: `http://127.0.0.1/DVWA/dvwa/css/main.css`
+  * Metódus: `GET`
+  * Parameter: `x-content-type-options`
+  * Támadás: ``
+  * Evidence: ``
+  * Other Info: `This issue still applies to error type pages (401, 403, 500, etc.) as those pages are often still affected by injection issues, in which case there is still concern for browsers sniffing pages away from their actual content type.
+At "High" threshold this scan rule will not alert on client or server error responses.`
+* URL: http://127.0.0.1/DVWA/dvwa/js/add_event_listeners.js
+  * Node Name: `http://127.0.0.1/DVWA/dvwa/js/add_event_listeners.js`
+  * Metódus: `GET`
+  * Parameter: `x-content-type-options`
+  * Támadás: ``
+  * Evidence: ``
+  * Other Info: `This issue still applies to error type pages (401, 403, 500, etc.) as those pages are often still affected by injection issues, in which case there is still concern for browsers sniffing pages away from their actual content type.
+At "High" threshold this scan rule will not alert on client or server error responses.`
+* URL: http://127.0.0.1/DVWA/index.php
+  * Node Name: `http://127.0.0.1/DVWA/index.php`
+  * Metódus: `GET`
+  * Parameter: `x-content-type-options`
+  * Támadás: ``
+  * Evidence: ``
+  * Other Info: `This issue still applies to error type pages (401, 403, 500, etc.) as those pages are often still affected by injection issues, in which case there is still concern for browsers sniffing pages away from their actual content type.
+At "High" threshold this scan rule will not alert on client or server error responses.`
+* URL: http://127.0.0.1/DVWA/login.php
+  * Node Name: `http://127.0.0.1/DVWA/login.php`
+  * Metódus: `GET`
+  * Parameter: `x-content-type-options`
+  * Támadás: ``
+  * Evidence: ``
+  * Other Info: `This issue still applies to error type pages (401, 403, 500, etc.) as those pages are often still affected by injection issues, in which case there is still concern for browsers sniffing pages away from their actual content type.
+At "High" threshold this scan rule will not alert on client or server error responses.`
+
+Instances: Systemic
+
+
+### Solution
+
+Ensure that the application/web server sets the Content-Type header appropriately, and that it sets the X-Content-Type-Options header to 'nosniff' for all web pages.
+If possible, ensure that the end user uses a standards-compliant and modern web browser that does not perform MIME-sniffing at all, or that can be directed by the web application/web server to not perform MIME-sniffing.
+
+### Reference
+
+
+* [ https://learn.microsoft.com/en-us/previous-versions/windows/internet-explorer/ie-developer/compatibility/gg622941(v=vs.85) ](https://learn.microsoft.com/en-us/previous-versions/windows/internet-explorer/ie-developer/compatibility/gg622941(v=vs.85))
+* [ https://owasp.org/www-community/Security_Headers ](https://owasp.org/www-community/Security_Headers)
+
+
+#### CWE Id: [ 693 ](https://cwe.mitre.org/data/definitions/693.html)
+
+
+#### WASC Id: 15
+
+#### Source ID: 3
+
+### [ Authentication Request Identified ](https://www.zaproxy.org/docs/alerts/10111/)
+
+
+
+##### Tájékoztató (Magas)
+
+### Leírás
+
+The given request has been identified as an authentication request. The 'Other Info' field contains a set of key=value lines which identify any relevant fields. If the request is in a context which has an Authentication Method set to "Auto-Detect" then this rule will change the authentication to match the request identified.
+
+* URL: http://127.0.0.1/DVWA/login.php
+  * Node Name: `http://127.0.0.1/DVWA/login.php ()(Login,password,user_token,username)`
+  * Metódus: `POST`
+  * Parameter: `Login`
+  * Támadás: ``
+  * Evidence: `password`
+  * Other Info: `userParam=Login
+userValue=Login
+passwordParam=password
+referer=http://127.0.0.1/DVWA/login.php
+csrfToken=user_token`
+
+
+Instances: 1
+
+### Solution
+
+This is an informational alert rather than a vulnerability and so there is nothing to fix.
+
+### Reference
+
+
+* [ https://www.zaproxy.org/docs/desktop/addons/authentication-helper/auth-req-id/ ](https://www.zaproxy.org/docs/desktop/addons/authentication-helper/auth-req-id/)
+
+
+
+#### Source ID: 3
+
+### [ Cookie Poisoning ](https://www.zaproxy.org/docs/alerts/10029/)
+
+
+
+##### Tájékoztató (Alacsony)
+
+### Leírás
+
+This check looks at user-supplied input in query string parameters and POST data to identify where cookie parameters might be controlled. This is called a cookie poisoning attack, and becomes exploitable when an attacker can manipulate the cookie in various ways. In some cases this will not be exploitable, however, allowing URL parameters to set cookie values is generally considered a bug.
+
+* URL: http://127.0.0.1/DVWA/security.php
+  * Node Name: `http://127.0.0.1/DVWA/security.php ()(seclev_submit,security,user_token)`
+  * Metódus: `POST`
+  * Parameter: `security`
+  * Támadás: ``
+  * Evidence: ``
+  * Other Info: `An attacker may be able to poison cookie values through POST parameters. To test if this is a more serious issue, you should try resending that request as a GET, with the POST parameter included as a query string parameter. For example: https://nottrusted.com/page?value=maliciousInput.
+
+This was identified at:
+
+http://127.0.0.1/DVWA/security.php
+
+User-input was found in the following cookie:
+security=high; path=/
+
+The user input was:
+security=high`
+
+
+Instances: 1
+
+### Solution
+
+Do not allow user input to control cookie names and values. If some query string parameters must be set in cookie values, be sure to filter out semicolon's that can serve as name/value pair delimiters.
+
+### Reference
+
+
+* [ https://en.wikipedia.org/wiki/HTTP_cookie ](https://en.wikipedia.org/wiki/HTTP_cookie)
+* [ https://cwe.mitre.org/data/definitions/565.html ](https://cwe.mitre.org/data/definitions/565.html)
+
+
+#### CWE Id: [ 565 ](https://cwe.mitre.org/data/definitions/565.html)
+
+
+#### WASC Id: 20
+
+#### Source ID: 3
+
+### [ GET for POST ](https://www.zaproxy.org/docs/alerts/10058/)
+
+
+
+##### Tájékoztató (Magas)
+
+### Leírás
+
+A request that was originally observed as a POST was also accepted as a GET. This issue does not represent a security weakness unto itself, however, it may facilitate simplification of other attacks. For example if the original POST is subject to Cross-Site Scripting (XSS), then this finding may indicate that a simplified (GET based) XSS may also be possible.
+
+* URL: http://127.0.0.1/DVWA/vulnerabilities/csp/
+  * Node Name: `http://127.0.0.1/DVWA/vulnerabilities/csp/`
+  * Metódus: `GET`
+  * Parameter: ``
+  * Támadás: ``
+  * Evidence: `GET http://127.0.0.1/DVWA/vulnerabilities/csp/ HTTP/1.1`
+  * Other Info: ``
+* URL: http://127.0.0.1/DVWA/vulnerabilities/exec/
+  * Node Name: `http://127.0.0.1/DVWA/vulnerabilities/exec/ (Submit,ip)`
+  * Metódus: `GET`
+  * Parameter: ``
+  * Támadás: ``
+  * Evidence: `GET http://127.0.0.1/DVWA/vulnerabilities/exec/?Submit=Submit&ip=ZAP HTTP/1.1`
+  * Other Info: ``
+* URL: http://127.0.0.1/DVWA/vulnerabilities/javascript/
+  * Node Name: `http://127.0.0.1/DVWA/vulnerabilities/javascript/ (phrase,send,token)`
+  * Metódus: `GET`
+  * Parameter: ``
+  * Támadás: ``
+  * Evidence: `GET http://127.0.0.1/DVWA/vulnerabilities/javascript/?phrase=ChangeMe&send=Submit&token= HTTP/1.1`
+  * Other Info: ``
+* URL: http://127.0.0.1/DVWA/vulnerabilities/weak_id/
+  * Node Name: `http://127.0.0.1/DVWA/vulnerabilities/weak_id/`
+  * Metódus: `GET`
+  * Parameter: ``
+  * Támadás: ``
+  * Evidence: `GET http://127.0.0.1/DVWA/vulnerabilities/weak_id/ HTTP/1.1`
+  * Other Info: ``
+* URL: http://127.0.0.1/DVWA/vulnerabilities/xss_s/
+  * Node Name: `http://127.0.0.1/DVWA/vulnerabilities/xss_s/ (btnClear,mtxMessage,txtName)`
+  * Metódus: `GET`
+  * Parameter: ``
+  * Támadás: ``
+  * Evidence: `GET http://127.0.0.1/DVWA/vulnerabilities/xss_s/?btnClear=Clear%20Guestbook&mtxMessage=&txtName=ZAP HTTP/1.1`
+  * Other Info: ``
+* URL: http://127.0.0.1/DVWA/vulnerabilities/xss_s/
+  * Node Name: `http://127.0.0.1/DVWA/vulnerabilities/xss_s/ (btnSign,mtxMessage,txtName)`
+  * Metódus: `GET`
+  * Parameter: ``
+  * Támadás: ``
+  * Evidence: `GET http://127.0.0.1/DVWA/vulnerabilities/xss_s/?btnSign=Sign%20Guestbook&mtxMessage=&txtName=ZAP HTTP/1.1`
+  * Other Info: ``
+
+
+Instances: 6
+
+### Solution
+
+Ensure that only POST is accepted where POST is expected.
+
+### Reference
+
+
+
+#### CWE Id: [ 16 ](https://cwe.mitre.org/data/definitions/16.html)
+
+
+#### WASC Id: 20
+
+#### Source ID: 1
+
+### [ Information Disclosure - Sensitive Information in URL ](https://www.zaproxy.org/docs/alerts/10024/)
+
+
+
+##### Tájékoztató (Közepes)
+
+### Leírás
+
+The request appeared to contain sensitive information leaked in the URL. This can violate PCI and most organizational compliance policies. You can configure the list of strings for this check to add or remove values specific to your environment.
+
+* URL: http://127.0.0.1/DVWA/vulnerabilities/cryptography/%3Ftoken=%257B%2522token%2522%253A%2522PhQwGVA3q%252BT2mT%252BL3Pe5Vg%253D%253D%2522%252C%2522iv%2522%253A%2522MTIzNDU2NzgxMjM0NTY3OA%253D%253D%2522%257D
+  * Node Name: `http://127.0.0.1/DVWA/vulnerabilities/cryptography/ (token)`
+  * Metódus: `GET`
+  * Parameter: `token`
+  * Támadás: ``
+  * Evidence: `token`
+  * Other Info: `The URL contains potentially sensitive information. The following string was found via the pattern: token
+token`
+* URL: http://127.0.0.1/DVWA/vulnerabilities/csrf/%3FZapGuardNoChange=Change&password_conf=ZAP&password_new=ZAP
+  * Node Name: `http://127.0.0.1/DVWA/vulnerabilities/csrf/ (ZapGuardNoChange,password_conf,password_new)`
+  * Metódus: `GET`
+  * Parameter: `password_conf`
+  * Támadás: ``
+  * Evidence: `password_conf`
+  * Other Info: `The URL contains potentially sensitive information. The following string was found via the pattern: pass
+password_conf`
+* URL: http://127.0.0.1/DVWA/vulnerabilities/csrf/%3FZapGuardNoChange=Change&password_conf=ZAP&password_new=ZAP
+  * Node Name: `http://127.0.0.1/DVWA/vulnerabilities/csrf/ (ZapGuardNoChange,password_conf,password_new)`
+  * Metódus: `GET`
+  * Parameter: `password_new`
+  * Támadás: ``
+  * Evidence: `password_new`
+  * Other Info: `The URL contains potentially sensitive information. The following string was found via the pattern: pass
+password_new`
+
+
+Instances: 3
+
+### Solution
+
+Do not pass sensitive information in URIs.
+
+### Reference
+
+
+
+#### CWE Id: [ 598 ](https://cwe.mitre.org/data/definitions/598.html)
+
+
+#### WASC Id: 13
+
+#### Source ID: 3
+
+### [ Modern Web Application ](https://www.zaproxy.org/docs/alerts/10109/)
+
+
+
+##### Tájékoztató (Közepes)
+
+### Leírás
+
+The application appears to be a modern web application. If you need to explore it automatically then the Client Spider may well be more effective than the standard one.
+
+* URL: http://127.0.0.1/DVWA/index.php
+  * Node Name: `http://127.0.0.1/DVWA/index.php`
+  * Metódus: `GET`
+  * Parameter: ``
+  * Támadás: ``
+  * Evidence: `<a href="#" onclick="javascript:toggleTheme();" class="theme-icon" title="Toggle theme between light and dark.">
+                    <img src="dvwa/images/theme-light-dark.png" alt="Damn Vulnerable Web Application" />
+                </a>`
+  * Other Info: `Links have been found that do not have traditional href attributes, which is an indication that this is a modern web application.`
+* URL: http://127.0.0.1/DVWA/security.php
+  * Node Name: `http://127.0.0.1/DVWA/security.php`
+  * Metódus: `GET`
+  * Parameter: ``
+  * Támadás: ``
+  * Evidence: `<a href="#" onclick="javascript:toggleTheme();" class="theme-icon" title="Toggle theme between light and dark.">
+                    <img src="dvwa/images/theme-light-dark.png" alt="Damn Vulnerable Web Application" />
+                </a>`
+  * Other Info: `Links have been found that do not have traditional href attributes, which is an indication that this is a modern web application.`
+
+Instances: Systemic
+
+
+### Solution
+
+This is an informational alert and so no changes are required.
+
+### Reference
+
+
+
+
+#### Source ID: 3
+
+### [ Session Management Response Identified ](https://www.zaproxy.org/docs/alerts/10112/)
+
+
+
+##### Tájékoztató (Közepes)
+
+### Leírás
+
+The given response has been identified as containing a session management token. The 'Other Info' field contains a set of header tokens that can be used in the Header Based Session Management Method. If the request is in a context which has a Session Management Method set to "Auto-Detect" then this rule will change the session management to use the tokens identified.
+
+* URL: http://127.0.0.1/DVWA/login.php
+  * Node Name: `http://127.0.0.1/DVWA/login.php`
+  * Metódus: `GET`
+  * Parameter: `PHPSESSID`
+  * Támadás: ``
+  * Evidence: `PHPSESSID`
+  * Other Info: `cookie:PHPSESSID`
+* URL: http://127.0.0.1/DVWA/login.php
+  * Node Name: `http://127.0.0.1/DVWA/login.php ()(Login,password,user_token,username)`
+  * Metódus: `POST`
+  * Parameter: `PHPSESSID`
+  * Támadás: ``
+  * Evidence: `PHPSESSID`
+  * Other Info: `cookie:PHPSESSID`
+* URL: http://127.0.0.1/DVWA/security.php
+  * Node Name: `http://127.0.0.1/DVWA/security.php ()(seclev_submit,security,user_token)`
+  * Metódus: `POST`
+  * Parameter: `PHPSESSID`
+  * Támadás: ``
+  * Evidence: `PHPSESSID`
+  * Other Info: `cookie:PHPSESSID`
+* URL: http://127.0.0.1/DVWA/vulnerabilities/weak_id/
+  * Node Name: `http://127.0.0.1/DVWA/vulnerabilities/weak_id/`
+  * Metódus: `POST`
+  * Parameter: `dvwaSession`
+  * Támadás: ``
+  * Evidence: `dvwaSession`
+  * Other Info: `cookie:dvwaSession`
+
+
+Instances: 4
+
+### Solution
+
+This is an informational alert rather than a vulnerability and so there is nothing to fix.
+
+### Reference
+
+
+* [ https://www.zaproxy.org/docs/desktop/addons/authentication-helper/session-mgmt-id/ ](https://www.zaproxy.org/docs/desktop/addons/authentication-helper/session-mgmt-id/)
+
+
+
+#### Source ID: 3
+
+### [ User Agent Fuzzer ](https://www.zaproxy.org/docs/alerts/10104/)
+
+
+
+##### Tájékoztató (Közepes)
+
+### Leírás
+
+Check for differences in response based on fuzzed User Agent (eg. mobile sites, access as a Search Engine Crawler). Compares the response statuscode and the hashcode of the response body with the original response.
+
+* URL: http://127.0.0.1/DVWA/vulnerabilities/xss_s/
+  * Node Name: `http://127.0.0.1/DVWA/vulnerabilities/xss_s/`
+  * Metódus: `GET`
+  * Parameter: `Header User-Agent`
+  * Támadás: `Mozilla/4.0 (compatible; MSIE 6.0; Windows NT 5.1)`
+  * Evidence: ``
+  * Other Info: ``
+* URL: http://127.0.0.1/DVWA/vulnerabilities/xss_s/
+  * Node Name: `http://127.0.0.1/DVWA/vulnerabilities/xss_s/`
+  * Metódus: `GET`
+  * Parameter: `Header User-Agent`
+  * Támadás: `Mozilla/4.0 (compatible; MSIE 7.0; Windows NT 6.0)`
+  * Evidence: ``
+  * Other Info: ``
+* URL: http://127.0.0.1/DVWA/vulnerabilities/xss_s/
+  * Node Name: `http://127.0.0.1/DVWA/vulnerabilities/xss_s/`
+  * Metódus: `GET`
+  * Parameter: `Header User-Agent`
+  * Támadás: `Mozilla/4.0 (compatible; MSIE 8.0; Windows NT 6.1)`
+  * Evidence: ``
+  * Other Info: ``
+
+Instances: Systemic
+
+
+### Solution
+
+
+
+### Reference
+
+
+* [ https://owasp.org/wstg ](https://owasp.org/wstg)
+
+
+
+#### Source ID: 1
+
+### [ User Controllable HTML Element Attribute (Potential XSS) ](https://www.zaproxy.org/docs/alerts/10031/)
+
+
+
+##### Tájékoztató (Alacsony)
+
+### Leírás
+
+This check looks at user-supplied input in query string parameters and POST data to identify where certain HTML attribute values might be controlled. This provides hot-spot detection for XSS (cross-site scripting) that will require further review by a security analyst to determine exploitability.
+
+* URL: http://127.0.0.1/DVWA/instructions.php%3Fdoc=readme
+  * Node Name: `http://127.0.0.1/DVWA/instructions.php (doc)`
+  * Metódus: `GET`
+  * Parameter: `doc`
+  * Támadás: ``
+  * Evidence: ``
+  * Other Info: `User-controlled HTML attribute values were found. Try injecting special characters to see if XSS might be possible. The page at the following URL:
+
+http://127.0.0.1/DVWA/instructions.php?doc=readme
+
+appears to include user input in:
+a(n) [a] tag [href] attribute
+
+The user input found was:
+doc=readme
+
+The user-controlled value was:
+readme.ar.md`
+* URL: http://127.0.0.1/DVWA/vulnerabilities/csrf/%3FZapGuardNoChange=Change&password_conf=ZAP&password_new=ZAP
+  * Node Name: `http://127.0.0.1/DVWA/vulnerabilities/csrf/ (ZapGuardNoChange,password_conf,password_new)`
+  * Metódus: `GET`
+  * Parameter: `ZapGuardNoChange`
+  * Támadás: ``
+  * Evidence: ``
+  * Other Info: `User-controlled HTML attribute values were found. Try injecting special characters to see if XSS might be possible. The page at the following URL:
+
+http://127.0.0.1/DVWA/vulnerabilities/csrf/?ZapGuardNoChange=Change&password_conf=ZAP&password_new=ZAP
+
+appears to include user input in:
+a(n) [input] tag [value] attribute
+
+The user input found was:
+ZapGuardNoChange=Change
+
+The user-controlled value was:
+change`
+* URL: http://127.0.0.1/DVWA/vulnerabilities/view_help.php%3Fid=fi&security=high&locale=en
+  * Node Name: `http://127.0.0.1/DVWA/vulnerabilities/view_help.php (id,locale,security)`
+  * Metódus: `GET`
+  * Parameter: `locale`
+  * Támadás: ``
+  * Evidence: ``
+  * Other Info: `User-controlled HTML attribute values were found. Try injecting special characters to see if XSS might be possible. The page at the following URL:
+
+http://127.0.0.1/DVWA/vulnerabilities/view_help.php?id=fi&security=high&locale=en
+
+appears to include user input in:
+a(n) [html] tag [lang] attribute
+
+The user input found was:
+locale=en
+
+The user-controlled value was:
+en-gb`
+* URL: http://127.0.0.1/DVWA/vulnerabilities/exec/
+  * Node Name: `http://127.0.0.1/DVWA/vulnerabilities/exec/ ()(Submit,ip)`
+  * Metódus: `POST`
+  * Parameter: `Submit`
+  * Támadás: ``
+  * Evidence: ``
+  * Other Info: `User-controlled HTML attribute values were found. Try injecting special characters to see if XSS might be possible. The page at the following URL:
+
+http://127.0.0.1/DVWA/vulnerabilities/exec/
+
+appears to include user input in:
+a(n) [input] tag [type] attribute
+
+The user input found was:
+Submit=Submit
+
+The user-controlled value was:
+submit`
+* URL: http://127.0.0.1/DVWA/vulnerabilities/javascript/
+  * Node Name: `http://127.0.0.1/DVWA/vulnerabilities/javascript/ ()(phrase,send,token)`
+  * Metódus: `POST`
+  * Parameter: `phrase`
+  * Támadás: ``
+  * Evidence: ``
+  * Other Info: `User-controlled HTML attribute values were found. Try injecting special characters to see if XSS might be possible. The page at the following URL:
+
+http://127.0.0.1/DVWA/vulnerabilities/javascript/
+
+appears to include user input in:
+a(n) [input] tag [value] attribute
+
+The user input found was:
+phrase=ChangeMe
+
+The user-controlled value was:
+changeme`
+* URL: http://127.0.0.1/DVWA/vulnerabilities/javascript/
+  * Node Name: `http://127.0.0.1/DVWA/vulnerabilities/javascript/ ()(phrase,send,token)`
+  * Metódus: `POST`
+  * Parameter: `send`
+  * Támadás: ``
+  * Evidence: ``
+  * Other Info: `User-controlled HTML attribute values were found. Try injecting special characters to see if XSS might be possible. The page at the following URL:
+
+http://127.0.0.1/DVWA/vulnerabilities/javascript/
+
+appears to include user input in:
+a(n) [input] tag [type] attribute
+
+The user input found was:
+send=Submit
+
+The user-controlled value was:
+submit`
+* URL: http://127.0.0.1/DVWA/vulnerabilities/upload/
+  * Node Name: `http://127.0.0.1/DVWA/vulnerabilities/upload/ ()(MAX_FILE_SIZE,Upload,uploaded)`
+  * Metódus: `POST`
+  * Parameter: `MAX_FILE_SIZE`
+  * Támadás: ``
+  * Evidence: ``
+  * Other Info: `User-controlled HTML attribute values were found. Try injecting special characters to see if XSS might be possible. The page at the following URL:
+
+http://127.0.0.1/DVWA/vulnerabilities/upload/
+
+appears to include user input in:
+a(n) [input] tag [value] attribute
+
+The user input found was:
+MAX_FILE_SIZE=100000
+
+The user-controlled value was:
+100000`
+* URL: http://127.0.0.1/DVWA/vulnerabilities/upload/
+  * Node Name: `http://127.0.0.1/DVWA/vulnerabilities/upload/ ()(MAX_FILE_SIZE,Upload,uploaded)`
+  * Metódus: `POST`
+  * Parameter: `Upload`
+  * Támadás: ``
+  * Evidence: ``
+  * Other Info: `User-controlled HTML attribute values were found. Try injecting special characters to see if XSS might be possible. The page at the following URL:
+
+http://127.0.0.1/DVWA/vulnerabilities/upload/
+
+appears to include user input in:
+a(n) [input] tag [name] attribute
+
+The user input found was:
+Upload=Upload
+
+The user-controlled value was:
+uploaded`
+* URL: http://127.0.0.1/DVWA/vulnerabilities/xss_s/
+  * Node Name: `http://127.0.0.1/DVWA/vulnerabilities/xss_s/ ()(btnClear,mtxMessage,txtName)`
+  * Metódus: `POST`
+  * Parameter: `btnClear`
+  * Támadás: ``
+  * Evidence: ``
+  * Other Info: `User-controlled HTML attribute values were found. Try injecting special characters to see if XSS might be possible. The page at the following URL:
+
+http://127.0.0.1/DVWA/vulnerabilities/xss_s/
+
+appears to include user input in:
+a(n) [input] tag [value] attribute
+
+The user input found was:
+btnClear=Clear Guestbook
+
+The user-controlled value was:
+clear guestbook`
+* URL: http://127.0.0.1/DVWA/vulnerabilities/xss_s/
+  * Node Name: `http://127.0.0.1/DVWA/vulnerabilities/xss_s/ ()(btnSign,mtxMessage,txtName)`
+  * Metódus: `POST`
+  * Parameter: `btnSign`
+  * Támadás: ``
+  * Evidence: ``
+  * Other Info: `User-controlled HTML attribute values were found. Try injecting special characters to see if XSS might be possible. The page at the following URL:
+
+http://127.0.0.1/DVWA/vulnerabilities/xss_s/
+
+appears to include user input in:
+a(n) [input] tag [value] attribute
+
+The user input found was:
+btnSign=Sign Guestbook
+
+The user-controlled value was:
+sign guestbook`
+
+
+Instances: 10
+
+### Solution
+
+Validate all input and sanitize output it before writing to any HTML attributes.
+
+### Reference
+
+
+* [ https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html ](https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html)
+
+
+#### CWE Id: [ 20 ](https://cwe.mitre.org/data/definitions/20.html)
+
+
+#### WASC Id: 20
+
+#### Source ID: 3
+
+

@@ -1,0 +1,164 @@
+[
+ {
+  "run": 1,
+  "level": "low",
+  "threshold": "DEFAULT",
+  "alerted": false,
+  "instances": 0,
+  "form_has_user_token": false,
+  "utc": "2026-11-27T02:31:10+00:00"
+ },
+ {
+  "run": 1,
+  "level": "low",
+  "threshold": "LOW",
+  "alerted": true,
+  "instances": 1,
+  "form_has_user_token": false,
+  "utc": "2026-11-27T02:31:11+00:00"
+ },
+ {
+  "run": 1,
+  "level": "medium",
+  "threshold": "DEFAULT",
+  "alerted": false,
+  "instances": 0,
+  "form_has_user_token": false,
+  "utc": "2026-11-27T02:31:28+00:00"
+ },
+ {
+  "run": 1,
+  "level": "medium",
+  "threshold": "LOW",
+  "alerted": true,
+  "instances": 1,
+  "form_has_user_token": false,
+  "utc": "2026-11-27T02:31:29+00:00"
+ },
+ {
+  "run": 1,
+  "level": "high",
+  "threshold": "DEFAULT",
+  "alerted": false,
+  "instances": 0,
+  "form_has_user_token": true,
+  "utc": "2026-11-27T02:31:56+00:00"
+ },
+ {
+  "run": 1,
+  "level": "high",
+  "threshold": "LOW",
+  "alerted": false,
+  "instances": 0,
+  "form_has_user_token": true,
+  "utc": "2026-11-27T02:31:57+00:00"
+ },
+ {
+  "run": 2,
+  "level": "low",
+  "threshold": "DEFAULT",
+  "alerted": false,
+  "instances": 0,
+  "form_has_user_token": false,
+  "utc": "2026-11-27T02:32:23+00:00"
+ },
+ {
+  "run": 2,
+  "level": "low",
+  "threshold": "LOW",
+  "alerted": true,
+  "instances": 1,
+  "form_has_user_token": false,
+  "utc": "2026-11-27T02:32:24+00:00"
+ },
+ {
+  "run": 2,
+  "level": "medium",
+  "threshold": "DEFAULT",
+  "alerted": false,
+  "instances": 0,
+  "form_has_user_token": false,
+  "utc": "2026-11-27T02:32:51+00:00"
+ },
+ {
+  "run": 2,
+  "level": "medium",
+  "threshold": "LOW",
+  "alerted": true,
+  "instances": 1,
+  "form_has_user_token": false,
+  "utc": "2026-11-27T02:32:52+00:00"
+ },
+ {
+  "run": 2,
+  "level": "high",
+  "threshold": "DEFAULT",
+  "alerted": false,
+  "instances": 0,
+  "form_has_user_token": true,
+  "utc": "2026-11-27T02:33:19+00:00"
+ },
+ {
+  "run": 2,
+  "level": "high",
+  "threshold": "LOW",
+  "alerted": false,
+  "instances": 0,
+  "form_has_user_token": true,
+  "utc": "2026-11-27T02:33:20+00:00"
+ },
+ {
+  "run": 3,
+  "level": "low",
+  "threshold": "DEFAULT",
+  "alerted": false,
+  "instances": 0,
+  "form_has_user_token": false,
+  "utc": "2026-11-27T02:33:46+00:00"
+ },
+ {
+  "run": 3,
+  "level": "low",
+  "threshold": "LOW",
+  "alerted": true,
+  "instances": 1,
+  "form_has_user_token": false,
+  "utc": "2026-11-27T02:33:47+00:00"
+ },
+ {
+  "run": 3,
+  "level": "medium",
+  "threshold": "DEFAULT",
+  "alerted": false,
+  "instances": 0,
+  "form_has_user_token": false,
+  "utc": "2026-11-27T02:34:14+00:00"
+ },
+ {
+  "run": 3,
+  "level": "medium",
+  "threshold": "LOW",
+  "alerted": true,
+  "instances": 1,
+  "form_has_user_token": false,
+  "utc": "2026-11-27T02:34:15+00:00"
+ },
+ {
+  "run": 3,
+  "level": "high",
+  "threshold": "DEFAULT",
+  "alerted": false,
+  "instances": 0,
+  "form_has_user_token": true,
+  "utc": "2026-11-27T02:34:41+00:00"
+ },
+ {
+  "run": 3,
+  "level": "high",
+  "threshold": "LOW",
+  "alerted": false,
+  "instances": 0,
+  "form_has_user_token": true,
+  "utc": "2026-11-27T02:34:42+00:00"
+ }
+]

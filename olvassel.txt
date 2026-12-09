@@ -1,0 +1,103 @@
+OLVASSEL – A szakdolgozat elektronikus melléklete
+=================================================
+
+Téma: Automatizált (OWASP ZAP) és manuális (Burp Suite) webalkalmazás-
+sérülékenységdetektálás összehasonlítása kontrollált DVWA környezetben.
+
+FONTOS: minden mérés kizárólag a helyi gépen (127.0.0.1, localhost) futó,
+szándékosan sebezhető DVWA ellen készült. A szkripteket más rendszer ellen
+futtatni tilos (Btk. 423. és 424. §).
+
+
+1. A mappák tartalma
+--------------------
+scripts/            a mérést vezérlő és a számokat előállító szkriptek
+                    run_rounds.sh       mérési körök: ZAP Low/Medium/High és szkriptes ismétlés
+                    zap_level.py        egy szint ZAP-vizsgálata (bejelentkezés, bejárás, aktív vizsgálat, riportok)
+                    wd.py               a látható belépést végző WebDriver-kliens
+                    manual_tests.py     a kézi technikák szkriptes ismétlése látható Firefoxban
+                    manual_blind.py     a Blind SQL Injection kézi technikájának ismétlése
+                    run_blind.sh        a Blind SQL Injection ismétlése három körben
+                    run_ujrafuttatas_szennyezett.sh  a run2 Medium futás megismétlése
+                    check_security_cookie.sh         a security süti ellenőrzése futásonként
+                    run_10202.sh, check_10202.py     a 10202-es CSRF-szabály két küszöbön
+                    db.sh, phase.sh     adatbázis-visszaállítás, időbélyeges naplózás
+                    precision_matrix.py a teljes DVWA (153 eset) cellái
+                    gt_atvetel.py       a viszonyítási alap döntéseinek átvétele a CSV-be
+                    emberi_ido.py       a saját Burp-teszt ideje és a becsült idő
+                    statisztika.py      a dolgozat számai a nyers adatokból (III–VI. táblázat, próbák)
+                    diagramok.py        a dolgozat 9. és 10. ábrája
+                    ellenoriz.py        újraszámolás és összevetés a dolgozat számaival
+zap-profile/        a ZAP beállításai (config.xml), a vizsgálati profilok, a bővítmények verziója
+backups/            a DVWA kiinduló adatbázisa és beállítása, ellenőrzőösszeggel
+environment/        a környezet rögzített verziói
+reports/            mérési eredmények, naplók, ZAP-riportok;
+                    MODSZERTAN.md (a módszertani napló), SZAMITASOK.md (hogyan számoltuk);
+                    dolgozat_szamai.csv (a dolgozat számai gépi listában)
+dolgozat/           a beadott szakdolgozat (PDF)
+
+
+2. Környezet (a mérés idején)
+-----------------------------
+- Oracle VirtualBox, 8 virtuális processzormag, 8 GB memória
+- Kali GNU/Linux Rolling 2025.2 (kernel 6.12.25)
+- DVWA, Git commit 502ac150ce37c20ca6e04cab7c5ca959f315f2d0
+- Apache 2.4.69, MariaDB 11.8.9, PHP 8.4.27
+- OWASP ZAP 2.17.0 (ascanrules 84, pscanrules 79), /usr/local/bin/zap.sh
+- Burp Suite Community Edition 2026.4.2 (a saját, kézi teszthez)
+- Firefox ESR 128.10.1, geckodriver 0.37.1
+- Python 3.13 (csomagok: requirements.txt)
+
+
+3. Gyors ellenőrzés: a dolgozat számainak újraszámolása
+-------------------------------------------------------
+    pip install -r requirements.txt
+    python3 scripts/ellenoriz.py
+
+Az ellenőrző szkript ideiglenes másolatban újraszámol mindent a tárolt adatokból,
+és kiírja, hogy a dolgozat számai (reports/dolgozat_szamai.csv) és a tárolt
+kimenetek egyeznek-e. A számolás szabályai: reports/SZAMITASOK.md.
+
+
+4. A mérés megismétlése
+-----------------------
+A mérés felülírja a reports/ tartalmát, ezért külön klónban érdemes futtatni.
+1. A DVWA-t a 502ac150 commitból a /var/www/html/DVWA alá kell telepíteni, a
+   backups/original-config.inc.php beállítással (adatbázis-felhasználó: dvwa).
+2. Az adatbázis betöltése: scripts/db.sh restore (ellenőrzőösszeggel).
+3. A zap-profile/config.xml-ben a ZAP_PROFIL_MAPPA helyére a klónozott
+   zap-profile mappa teljes útvonala kerül:
+       sed -i "s#ZAP_PROFIL_MAPPA#$PWD/zap-profile#g" zap-profile/config.xml
+4. A ZAP API-kulcsát a gyökérben egy zap-api-key.txt fájlba kell írni.
+   A kulcs titkos, ezért nem része a mellékletnek; a zap-profile/config.xml-ben
+   a helyén REDACTED-ZAP-API-KEY áll.
+5. Szükséges még: grafikus felület (DISPLAY=:0), Firefox ESR 128 és geckodriver
+   (a scripts/wd.py a GECKODRIVER környezeti változót is figyeli), xdotool, curl,
+   binutils, MariaDB-kliens.
+
+A szkriptek a saját helyükből állapítják meg a csomag gyökerét, útvonalat
+nem kell átírni.
+
+
+5. Futtatás
+-----------
+Egyszerre mindig csak egy feladat fusson.
+    scripts/run_rounds.sh 1 2 3            három teljes mérési kör (Low, Medium, High)
+    scripts/run_blind.sh                   a Blind SQL Injection ismétlése
+    scripts/run_10202.sh                   a 10202-es szabály két küszöbön
+    python3 scripts/precision_matrix.py    a teljes DVWA cellái
+    python3 scripts/emberi_ido.py          a saját Burp-teszt ideje és a becsült idő
+    python3 scripts/statisztika.py         a dolgozat számai
+    python3 scripts/diagramok.py           a 9. és a 10. ábra
+    python3 scripts/ellenoriz.py --uj-meres reports/runs/runN
+                                           egy új kör összevetése a rögzítettekkel
+
+A folyamat részletes leírása, a tervtől való eltérések és az, hogy újraméréskor
+mely értékek változnak és miért: reports/MODSZERTAN.md.
+
+
+6. Megjegyzés
+-------------
+A mérést vezérlő szkriptek mesterségesintelligencia-alapú programozási asszisztens
+(Anthropic Claude) segítségével készültek. Lásd a dolgozat 3.3 alfejezetét és a
+nyilatkozatot.

@@ -1,0 +1,4 @@
+# Python-csomagok a számító szkriptekhez (a mérés gépén: openpyxl 3.1.5, matplotlib 3.10.1, numpy 2.2.4)
+openpyxl>=3.1
+matplotlib>=3.8
+numpy>=1.26

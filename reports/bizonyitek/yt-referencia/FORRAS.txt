@@ -1,0 +1,10 @@
+Forrás: CryptoCat, „Damn Vulnerable Web Application (DVWA)” végigjátszás-sorozat, nyilvános YouTube-videók
+(publikálva 2021-02-27). A dolgozatban: CryptoCat (2021a–e).
+
+Tartalom: a DVWA_Serulekenysegek_Idotartamok-dvwa-yt.xlsx a sorozat fejezeteinek (chapter) kezdetét, végét és
+hosszát adja szintenként. Ez videóidő, nem saját mérés: a dolgozat ezt használja a szakértő idejeként
+(3.5, VI. táblázat, 10. ábra), a vizsgált öt modul Low, Medium és High szintjére (a sorozat 3., 7., 8., 11. és
+12. része: CSRF, SQL Injection, Blind SQL Injection, XSS Reflected, XSS Stored).
+
+Ellenőrzés: a 15 felhasznált értéket a videóoldalak fejezetjelölőiből újraszámoltuk, mind egyezik
+(yt-ellenorzes.json).

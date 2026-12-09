@@ -1,0 +1,5 @@
+Firefox ESR és geckodriver verziója a mérésben (dolgozat 3.2 és M1).
+Forrás: a ZAP saját naplója (zap-profile/zap.log, 2026-11-27), az AJAX spider által indított Firefox
+WebDriver-képességei. A sor változatlan, a végét (a további mezőket) elhagytuk.
+
+Capabilities {acceptInsecureCerts: true, browserName: firefox, browserVersion: 128.10.1, moz:accessibilityChecks: false, moz:buildID: 20250517152055, moz:geckodriverVersion: 0.37.1, moz:headless: false, moz:platformVersion: 6.12.25-amd64

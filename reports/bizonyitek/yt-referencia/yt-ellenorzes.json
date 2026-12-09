@@ -1,0 +1,201 @@
+{
+ "ellenorizve_utc": "2026-11-27T15:52:04Z",
+ "modszer": "a YouTube watch-oldal statikus HTML-je (ytInitialPlayerResponse.videoDetails + chapterRenderer), curl",
+ "videok": {
+  "5bj1pFmyyBA": {
+   "pont": "SQL Injection",
+   "url": "https://www.youtube.com/watch?v=5bj1pFmyyBA",
+   "cim": "7 - SQL Injection (low/med/high) - Damn Vulnerable Web Application (DVWA)",
+   "csatorna": "CryptoCat",
+   "publikalva": "2021-02-27T07:52:25-08:00",
+   "hossz_mp": 1402,
+   "fejezetek": {
+    "Start": {
+     "kezdes_mp": 0,
+     "vege_mp": 42,
+     "hossz_mp": 42
+    },
+    "Low": {
+     "kezdes_mp": 42,
+     "vege_mp": 448,
+     "hossz_mp": 406
+    },
+    "Med": {
+     "kezdes_mp": 448,
+     "vege_mp": 817,
+     "hossz_mp": 369
+    },
+    "High": {
+     "kezdes_mp": 817,
+     "vege_mp": 930,
+     "hossz_mp": 113
+    },
+    "Impossible": {
+     "kezdes_mp": 930,
+     "vege_mp": 988,
+     "hossz_mp": 58
+    },
+    "Bonus (hashcracking)": {
+     "kezdes_mp": 988,
+     "vege_mp": 1402,
+     "hossz_mp": 414
+    }
+   }
+  },
+  "uN8Tv1exPMk": {
+   "pont": "SQL Injection (Blind)",
+   "url": "https://www.youtube.com/watch?v=uN8Tv1exPMk",
+   "cim": "8 - Blind SQL Injection (low/med/high) - Damn Vulnerable Web Application (DVWA)",
+   "csatorna": "CryptoCat",
+   "publikalva": "2021-02-27T08:08:16-08:00",
+   "hossz_mp": 3007,
+   "fejezetek": {
+    "Start": {
+     "kezdes_mp": 0,
+     "vege_mp": 120,
+     "hossz_mp": 120
+    },
+    "Low": {
+     "kezdes_mp": 120,
+     "vege_mp": 337,
+     "hossz_mp": 217
+    },
+    "Med": {
+     "kezdes_mp": 337,
+     "vege_mp": 503,
+     "hossz_mp": 166
+    },
+    "High": {
+     "kezdes_mp": 503,
+     "vege_mp": 725,
+     "hossz_mp": 222
+    },
+    "Impossible": {
+     "kezdes_mp": 725,
+     "vege_mp": 843,
+     "hossz_mp": 118
+    },
+    "Bonus (brute forcing chars)": {
+     "kezdes_mp": 843,
+     "vege_mp": 1164,
+     "hossz_mp": 321
+    },
+    "Bonus (python script)": {
+     "kezdes_mp": 1164,
+     "vege_mp": 2298,
+     "hossz_mp": 1134
+    },
+    "Bonus (SQLMap)": {
+     "kezdes_mp": 2298,
+     "vege_mp": 3007,
+     "hossz_mp": 709
+    }
+   }
+  },
+  "qHHADT52L5s": {
+   "pont": "Reflektált XSS",
+   "url": "https://www.youtube.com/watch?v=qHHADT52L5s",
+   "cim": "11 - XSS (Reflected) (low/med/high) - Damn Vulnerable Web Application (DVWA)",
+   "csatorna": "CryptoCat",
+   "publikalva": "2021-02-27T08:31:23-08:00",
+   "hossz_mp": 1201,
+   "fejezetek": {
+    "Start": {
+     "kezdes_mp": 0,
+     "vege_mp": 272,
+     "hossz_mp": 272
+    },
+    "Low": {
+     "kezdes_mp": 272,
+     "vege_mp": 509,
+     "hossz_mp": 237
+    },
+    "Med": {
+     "kezdes_mp": 509,
+     "vege_mp": 879,
+     "hossz_mp": 370
+    },
+    "High": {
+     "kezdes_mp": 879,
+     "vege_mp": 1050,
+     "hossz_mp": 171
+    },
+    "Impossible": {
+     "kezdes_mp": 1050,
+     "vege_mp": 1201,
+     "hossz_mp": 151
+    }
+   }
+  },
+  "P1I9UGpGdrU": {
+   "pont": "Tárolt XSS",
+   "url": "https://www.youtube.com/watch?v=P1I9UGpGdrU",
+   "cim": "12 - XSS (Stored) (low/med/high) - Damn Vulnerable Web Application (DVWA)",
+   "csatorna": "CryptoCat",
+   "publikalva": "2021-02-27T08:39:12-08:00",
+   "hossz_mp": 1155,
+   "fejezetek": {
+    "Start": {
+     "kezdes_mp": 0,
+     "vege_mp": 135,
+     "hossz_mp": 135
+    },
+    "Low": {
+     "kezdes_mp": 135,
+     "vege_mp": 373,
+     "hossz_mp": 238
+    },
+    "Med": {
+     "kezdes_mp": 373,
+     "vege_mp": 717,
+     "hossz_mp": 344
+    },
+    "High": {
+     "kezdes_mp": 717,
+     "vege_mp": 1059,
+     "hossz_mp": 342
+    },
+    "Impossible": {
+     "kezdes_mp": 1059,
+     "vege_mp": 1155,
+     "hossz_mp": 96
+    }
+   }
+  },
+  "Nfb9E8MJv6k": {
+   "pont": "CSRF",
+   "url": "https://www.youtube.com/watch?v=Nfb9E8MJv6k",
+   "cim": "3 - Cross Site Request Forgery (CSRF) (low/med/high) - Damn Vulnerable Web Application (DVWA)",
+   "csatorna": "CryptoCat",
+   "publikalva": "2021-02-27T07:02:28-08:00",
+   "hossz_mp": 1430,
+   "fejezetek": {
+    "Start": {
+     "kezdes_mp": 0,
+     "vege_mp": 223,
+     "hossz_mp": 223
+    },
+    "Low": {
+     "kezdes_mp": 223,
+     "vege_mp": 400,
+     "hossz_mp": 177
+    },
+    "Med": {
+     "kezdes_mp": 400,
+     "vege_mp": 750,
+     "hossz_mp": 350
+    },
+    "High": {
+     "kezdes_mp": 750,
+     "vege_mp": 1270,
+     "hossz_mp": 520
+    },
+    "Impossible": {
+     "kezdes_mp": 1270,
+     "vege_mp": 1430,
+     "hossz_mp": 160
+    }
+   }
+  }
+ }
+}

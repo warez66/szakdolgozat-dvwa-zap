@@ -1,0 +1,162 @@
+kulcs;fejezet;dolgozat;forras;szkript
+4.1_keres;4.1;11 248–11 549;runs/run1-3/level-*/summary.json;statisztika.py
+4.1_ido_low;4.1;252;runs/run1-3/level-*/summary.json;statisztika.py
+4.1_ido_medium;4.1;401;runs/run1-3/level-*/summary.json;statisztika.py
+4.1_ido_high;4.1;65;runs/run1-3/level-*/summary.json;statisztika.py
+4.1_riasztas;4.1;848–881;runs/run1-3/level-*/alerts-raw.json;statisztika.py
+4.2_10202_low;4.2;22;runs/run1-3/level-*/alerts-raw.json;statisztika.py
+4.2_10202_medium;4.2;24;runs/run1-3/level-*/alerts-raw.json;statisztika.py
+4.2_10202_high;4.2;16;runs/run1-3/level-*/alerts-raw.json;statisztika.py
+III_SQL Injection_low;III. táblázat;TP (3/3);runs/run1-3/level-*/alerts-raw.json;statisztika.py
+III_SQL Injection_medium;III. táblázat;TP (3/3);runs/run1-3/level-*/alerts-raw.json;statisztika.py
+III_SQL Injection_high;III. táblázat;FN (0/3);runs/run1-3/level-*/alerts-raw.json;statisztika.py
+III_Blind SQL Injection_low;III. táblázat;TP (3/3);runs/run1-3/level-*/alerts-raw.json;statisztika.py
+III_Blind SQL Injection_medium;III. táblázat;TP (3/3);runs/run1-3/level-*/alerts-raw.json;statisztika.py
+III_Blind SQL Injection_high;III. táblázat;FN (0/3);runs/run1-3/level-*/alerts-raw.json;statisztika.py
+III_XSS (Reflected)_low;III. táblázat;TP (3/3);runs/run1-3/level-*/alerts-raw.json;statisztika.py
+III_XSS (Reflected)_medium;III. táblázat;TP (3/3);runs/run1-3/level-*/alerts-raw.json;statisztika.py
+III_XSS (Reflected)_high;III. táblázat;TP (3/3);runs/run1-3/level-*/alerts-raw.json;statisztika.py
+III_XSS (Stored)_low;III. táblázat;részleges (3/3);runs/run1-3/level-*/alerts-raw.json;statisztika.py
+III_XSS (Stored)_medium;III. táblázat;részleges (3/3);runs/run1-3/level-*/alerts-raw.json;statisztika.py
+III_XSS (Stored)_high;III. táblázat;részleges (2/3), TP (1/3);runs/run1-3/level-*/alerts-raw.json;statisztika.py
+III_CSRF_low;III. táblázat;FN (0/3);runs/run1-3/level-*/alerts-raw.json;statisztika.py
+III_CSRF_medium;III. táblázat;FN (0/3);runs/run1-3/level-*/alerts-raw.json;statisztika.py
+III_CSRF_high;III. táblázat;FN (0/3);runs/run1-3/level-*/alerts-raw.json;statisztika.py
+IV_pontossag_low;IV. táblázat;1,00;"III. táblázat; runs/run1-3/manual*/results.json";statisztika.py
+IV_recall_low;IV. táblázat;0,60;"III. táblázat; runs/run1-3/manual*/results.json";statisztika.py
+IV_ci_low;IV. táblázat;0,23–0,88;"III. táblázat; runs/run1-3/manual*/results.json";statisztika.py
+IV_recall_eng_low;IV. táblázat;0,80;"III. táblázat; runs/run1-3/manual*/results.json";statisztika.py
+IV_f1_low;IV. táblázat;0,75;"III. táblázat; runs/run1-3/manual*/results.json";statisztika.py
+IV_manualis_low;IV. táblázat;1,00;"III. táblázat; runs/run1-3/manual*/results.json";statisztika.py
+IV_egyuttes_low;IV. táblázat;1,00;"III. táblázat; runs/run1-3/manual*/results.json";statisztika.py
+IV_pontossag_medium;IV. táblázat;1,00;"III. táblázat; runs/run1-3/manual*/results.json";statisztika.py
+IV_recall_medium;IV. táblázat;0,60;"III. táblázat; runs/run1-3/manual*/results.json";statisztika.py
+IV_ci_medium;IV. táblázat;0,23–0,88;"III. táblázat; runs/run1-3/manual*/results.json";statisztika.py
+IV_recall_eng_medium;IV. táblázat;0,80;"III. táblázat; runs/run1-3/manual*/results.json";statisztika.py
+IV_f1_medium;IV. táblázat;0,75;"III. táblázat; runs/run1-3/manual*/results.json";statisztika.py
+IV_manualis_medium;IV. táblázat;1,00;"III. táblázat; runs/run1-3/manual*/results.json";statisztika.py
+IV_egyuttes_medium;IV. táblázat;1,00;"III. táblázat; runs/run1-3/manual*/results.json";statisztika.py
+IV_pontossag_high;IV. táblázat;1,00;"III. táblázat; runs/run1-3/manual*/results.json";statisztika.py
+IV_recall_high;IV. táblázat;0,20;"III. táblázat; runs/run1-3/manual*/results.json";statisztika.py
+IV_ci_high;IV. táblázat;0,04–0,62;"III. táblázat; runs/run1-3/manual*/results.json";statisztika.py
+IV_recall_eng_high;IV. táblázat;0,40;"III. táblázat; runs/run1-3/manual*/results.json";statisztika.py
+IV_f1_high;IV. táblázat;0,33;"III. táblázat; runs/run1-3/manual*/results.json";statisztika.py
+IV_manualis_high;IV. táblázat;1,00;"III. táblázat; runs/run1-3/manual*/results.json";statisztika.py
+IV_egyuttes_high;IV. táblázat;1,00;"III. táblázat; runs/run1-3/manual*/results.json";statisztika.py
+IV_pontossag_ossz;IV. táblázat;1,00;"III. táblázat; runs/run1-3/manual*/results.json";statisztika.py
+IV_recall_ossz;IV. táblázat;0,47;"III. táblázat; runs/run1-3/manual*/results.json";statisztika.py
+IV_ci_ossz;IV. táblázat;0,25–0,70;"III. táblázat; runs/run1-3/manual*/results.json";statisztika.py
+IV_recall_eng_ossz;IV. táblázat;0,67;"III. táblázat; runs/run1-3/manual*/results.json";statisztika.py
+IV_f1_ossz;IV. táblázat;0,64;"III. táblázat; runs/run1-3/manual*/results.json";statisztika.py
+IV_manualis_ossz;IV. táblázat;1,00;"III. táblázat; runs/run1-3/manual*/results.json";statisztika.py
+IV_egyuttes_ossz;IV. táblázat;1,00;"III. táblázat; runs/run1-3/manual*/results.json";statisztika.py
+ZAP_talalt_15;5.1, 7.1;7/15;runs/run1-3/level-*/alerts-raw.json;statisztika.py
+H1_xss_sqli;4.4, VIII. táblázat;7/12;runs/run1-3/level-*/alerts-raw.json;statisztika.py
+H1_xss_sqli_eng;4.4, VIII. táblázat;10/12;runs/run1-3/level-*/alerts-raw.json;statisztika.py
+H1_csrf;4.4, VIII. táblázat;0/3;runs/run1-3/level-*/alerts-raw.json;statisztika.py
+p_H1_szigoru;4.4, 5.1;0,20;III. táblázat;statisztika.py
+p_H1_engedekeny;4.4;0,02;III. táblázat;statisztika.py
+p_H2;4.4;0,52;III. táblázat;statisztika.py
+p_H4;4.5.2;0,07;III. táblázat;statisztika.py
+p_McNemar_15;4.4, 5.1, 7.1;0,008;III. táblázat;statisztika.py
+p_McNemar_low;4.4;0,50;III. táblázat;statisztika.py
+p_McNemar_medium;4.4;0,50;III. táblázat;statisztika.py
+p_McNemar_high;4.4;0,13;III. táblázat;statisztika.py
+ZAP_kihagyott;4.4, 6.;8;III. táblázat;statisztika.py
+V_sqli_cellak;V. táblázat;4/0/7/40;tables-runs/precision-B-matrix.csv (precision_matrix.py);statisztika.py
+V_sqli_pontossag;V. táblázat;1,00;tables-runs/precision-B-matrix.csv (precision_matrix.py);statisztika.py
+V_sqli_recall;V. táblázat;0,36;tables-runs/precision-B-matrix.csv (precision_matrix.py);statisztika.py
+V_sqli_f1;V. táblázat;0,53;tables-runs/precision-B-matrix.csv (precision_matrix.py);statisztika.py
+V_sqli_fpr;V. táblázat;0,00;tables-runs/precision-B-matrix.csv (precision_matrix.py);statisztika.py
+V_xss_cellak;V. táblázat;8/0/17/26;tables-runs/precision-B-matrix.csv (precision_matrix.py);statisztika.py
+V_xss_pontossag;V. táblázat;1,00;tables-runs/precision-B-matrix.csv (precision_matrix.py);statisztika.py
+V_xss_recall;V. táblázat;0,32;tables-runs/precision-B-matrix.csv (precision_matrix.py);statisztika.py
+V_xss_f1;V. táblázat;0,48;tables-runs/precision-B-matrix.csv (precision_matrix.py);statisztika.py
+V_xss_fpr;V. táblázat;0,00;tables-runs/precision-B-matrix.csv (precision_matrix.py);statisztika.py
+V_csrf_cellak;V. táblázat;6/19/6/20;tables-runs/precision-B-matrix.csv (precision_matrix.py);statisztika.py
+V_csrf_pontossag;V. táblázat;0,24;tables-runs/precision-B-matrix.csv (precision_matrix.py);statisztika.py
+V_csrf_recall;V. táblázat;0,50;tables-runs/precision-B-matrix.csv (precision_matrix.py);statisztika.py
+V_csrf_f1;V. táblázat;0,32;tables-runs/precision-B-matrix.csv (precision_matrix.py);statisztika.py
+V_csrf_fpr;V. táblázat;0,49;tables-runs/precision-B-matrix.csv (precision_matrix.py);statisztika.py
+V_low_cellak;V. táblázat;7/5/10/29;tables-runs/precision-B-matrix.csv (precision_matrix.py);statisztika.py
+V_low_pontossag;V. táblázat;0,58;tables-runs/precision-B-matrix.csv (precision_matrix.py);statisztika.py
+V_low_recall;V. táblázat;0,41;tables-runs/precision-B-matrix.csv (precision_matrix.py);statisztika.py
+V_low_f1;V. táblázat;0,48;tables-runs/precision-B-matrix.csv (precision_matrix.py);statisztika.py
+V_low_fpr;V. táblázat;0,15;tables-runs/precision-B-matrix.csv (precision_matrix.py);statisztika.py
+V_medium_cellak;V. táblázat;7/8/10/26;tables-runs/precision-B-matrix.csv (precision_matrix.py);statisztika.py
+V_medium_pontossag;V. táblázat;0,47;tables-runs/precision-B-matrix.csv (precision_matrix.py);statisztika.py
+V_medium_recall;V. táblázat;0,41;tables-runs/precision-B-matrix.csv (precision_matrix.py);statisztika.py
+V_medium_f1;V. táblázat;0,44;tables-runs/precision-B-matrix.csv (precision_matrix.py);statisztika.py
+V_medium_fpr;V. táblázat;0,24;tables-runs/precision-B-matrix.csv (precision_matrix.py);statisztika.py
+V_high_cellak;V. táblázat;4/6/10/31;tables-runs/precision-B-matrix.csv (precision_matrix.py);statisztika.py
+V_high_pontossag;V. táblázat;0,40;tables-runs/precision-B-matrix.csv (precision_matrix.py);statisztika.py
+V_high_recall;V. táblázat;0,29;tables-runs/precision-B-matrix.csv (precision_matrix.py);statisztika.py
+V_high_f1;V. táblázat;0,33;tables-runs/precision-B-matrix.csv (precision_matrix.py);statisztika.py
+V_high_fpr;V. táblázat;0,16;tables-runs/precision-B-matrix.csv (precision_matrix.py);statisztika.py
+V_ossz_cellak;V. táblázat;18/19/30/86;tables-runs/precision-B-matrix.csv (precision_matrix.py);statisztika.py
+V_ossz_pontossag;V. táblázat;0,49;tables-runs/precision-B-matrix.csv (precision_matrix.py);statisztika.py
+V_ossz_recall;V. táblázat;0,38;tables-runs/precision-B-matrix.csv (precision_matrix.py);statisztika.py
+V_ossz_f1;V. táblázat;0,42;tables-runs/precision-B-matrix.csv (precision_matrix.py);statisztika.py
+V_ossz_fpr;V. táblázat;0,18;tables-runs/precision-B-matrix.csv (precision_matrix.py);statisztika.py
+J_sqli;4.4, VIII. táblázat;0,36;tables-runs/precision-B-matrix.csv;statisztika.py
+J_xss;4.4, VIII. táblázat;0,32;tables-runs/precision-B-matrix.csv;statisztika.py
+J_csrf;4.4, VIII. táblázat;0,01;tables-runs/precision-B-matrix.csv;statisztika.py
+4.5.2_40019_medium;4.5.2;302;runs/run1-3/level-*/ascan-progress.json;statisztika.py
+4.5.2_40019_high;4.5.2;1,8;runs/run1-3/level-*/ascan-progress.json;statisztika.py
+4.5.3_10202_DEFAULT_low;4.5.3;0/3;runs/check-10202.json;check_10202.py, statisztika.py
+4.5.3_10202_DEFAULT_medium;4.5.3;0/3;runs/check-10202.json;check_10202.py, statisztika.py
+4.5.3_10202_DEFAULT_high;4.5.3;0/3;runs/check-10202.json;check_10202.py, statisztika.py
+4.5.3_10202_LOW_low;4.5.3;3/3;runs/check-10202.json;check_10202.py, statisztika.py
+4.5.3_10202_LOW_medium;4.5.3;3/3;runs/check-10202.json;check_10202.py, statisztika.py
+4.5.3_10202_LOW_high;4.5.3;0/3;runs/check-10202.json;check_10202.py, statisztika.py
+4.5.3_FP;4.2, 4.5.3;19;precision/GT_ellenorzes_VEGLEGES.xlsx;statisztika.py
+4.5.3_FP_csrf;4.2, 4.5.3;19;precision/GT_ellenorzes_VEGLEGES.xlsx;statisztika.py
+4.5.3_FN;4.5.3;30;precision/GT_ellenorzes_VEGLEGES.xlsx, precision/fn_okok.csv;statisztika.py
+4.5.3_FN_beállítás;4.5.3;5;precision/fn_okok.csv;statisztika.py
+4.5.3_FN_máshol jelent meg;4.5.3;13;precision/fn_okok.csv;statisztika.py
+4.5.3_FN_mérlegelést igényelt;4.5.3;3;precision/fn_okok.csv;statisztika.py
+4.5.3_FN_szokatlan bemenet;4.5.3;9;precision/fn_okok.csv;statisztika.py
+5.3_hatareset;5.3;22;precision/GT_ellenorzes_VEGLEGES.xlsx;statisztika.py
+5.3_pontossag;5.3;0,49–0,62;precision/GT_ellenorzes_VEGLEGES.xlsx;statisztika.py
+5.3_recall;5.3;0,37–0,45;precision/GT_ellenorzes_VEGLEGES.xlsx;statisztika.py
+VI_SQL Injection_low;VI. táblázat;406 | – | 20,5;"bizonyitek/yt-referencia/yt-ellenorzes.json; runs/emberi-ido/burp-meres.json, klm-modell.json";emberi_ido.py, statisztika.py
+VI_SQL Injection_medium;VI. táblázat;369 | 1194–2022 | 25,4;"bizonyitek/yt-referencia/yt-ellenorzes.json; runs/emberi-ido/burp-meres.json, klm-modell.json";emberi_ido.py, statisztika.py
+VI_SQL Injection_high;VI. táblázat;113 | – | 23,1;"bizonyitek/yt-referencia/yt-ellenorzes.json; runs/emberi-ido/burp-meres.json, klm-modell.json";emberi_ido.py, statisztika.py
+VI_Blind SQL Injection_low;VI. táblázat;217 | – | 21,0;"bizonyitek/yt-referencia/yt-ellenorzes.json; runs/emberi-ido/burp-meres.json, klm-modell.json";emberi_ido.py, statisztika.py
+VI_Blind SQL Injection_medium;VI. táblázat;166 | – | 32,0;"bizonyitek/yt-referencia/yt-ellenorzes.json; runs/emberi-ido/burp-meres.json, klm-modell.json";emberi_ido.py, statisztika.py
+VI_Blind SQL Injection_high;VI. táblázat;222 | – | 26,2;"bizonyitek/yt-referencia/yt-ellenorzes.json; runs/emberi-ido/burp-meres.json, klm-modell.json";emberi_ido.py, statisztika.py
+VI_XSS (Reflected)_low;VI. táblázat;237 | 54 | 16,3;"bizonyitek/yt-referencia/yt-ellenorzes.json; runs/emberi-ido/burp-meres.json, klm-modell.json";emberi_ido.py, statisztika.py
+VI_XSS (Reflected)_medium;VI. táblázat;370 | 12 | 16,3;"bizonyitek/yt-referencia/yt-ellenorzes.json; runs/emberi-ido/burp-meres.json, klm-modell.json";emberi_ido.py, statisztika.py
+VI_XSS (Reflected)_high;VI. táblázat;171 | – | 17,2;"bizonyitek/yt-referencia/yt-ellenorzes.json; runs/emberi-ido/burp-meres.json, klm-modell.json";emberi_ido.py, statisztika.py
+VI_XSS (Stored)_low;VI. táblázat;238 | 86 | 21,4;"bizonyitek/yt-referencia/yt-ellenorzes.json; runs/emberi-ido/burp-meres.json, klm-modell.json";emberi_ido.py, statisztika.py
+VI_XSS (Stored)_medium;VI. táblázat;344 | 371–686 | 29,9;"bizonyitek/yt-referencia/yt-ellenorzes.json; runs/emberi-ido/burp-meres.json, klm-modell.json";emberi_ido.py, statisztika.py
+VI_XSS (Stored)_high;VI. táblázat;342 | – | 30,2;"bizonyitek/yt-referencia/yt-ellenorzes.json; runs/emberi-ido/burp-meres.json, klm-modell.json";emberi_ido.py, statisztika.py
+VI_CSRF_low;VI. táblázat;177 | 152 | 55,4;"bizonyitek/yt-referencia/yt-ellenorzes.json; runs/emberi-ido/burp-meres.json, klm-modell.json";emberi_ido.py, statisztika.py
+VI_CSRF_medium;VI. táblázat;350 | 1094–1638 | 55,7;"bizonyitek/yt-referencia/yt-ellenorzes.json; runs/emberi-ido/burp-meres.json, klm-modell.json";emberi_ido.py, statisztika.py
+VI_CSRF_high;VI. táblázat;520 | – | 83,2;"bizonyitek/yt-referencia/yt-ellenorzes.json; runs/emberi-ido/burp-meres.json, klm-modell.json";emberi_ido.py, statisztika.py
+VI_szakerto_osszesen;VI. táblázat;1275 / 1599 / 1368;bizonyitek/yt-referencia/yt-ellenorzes.json;statisztika.py
+abra10_zap_low;10. ábra;504;runs/run1-3/level-*/summary.json;statisztika.py, diagramok.py
+abra10_zap_medium;10. ábra;654;runs/run1-3/level-*/summary.json;statisztika.py, diagramok.py
+abra10_zap_high;10. ábra;316;runs/run1-3/level-*/summary.json;statisztika.py, diagramok.py
+abra10_klm;10. ábra;134,6 / 159,3 / 179,9;runs/emberi-ido/klm-modell.json;statisztika.py, diagramok.py
+4.4_zap_perc;4.4;5,3–10,9;runs/run1-3/level-*/summary.json;statisztika.py
+7.1_zap_perc;7.1;5–11;runs/run1-3/level-*/summary.json;statisztika.py
+5.2_zap_osszes_perc;5.2;25;runs/run1-3/level-*/summary.json;statisztika.py
+4.4_klm_kor_perc;4.4;3,5;runs/emberi-ido/klm-modell.json;statisztika.py
+4.5.4_szakerto_perc;4.5.4;21–27;bizonyitek/yt-referencia/yt-ellenorzes.json;statisztika.py
+4.5.4_sajat_perc;4.5.4;49–78;runs/emberi-ido/burp-meres.json;statisztika.py
+4.5.4_arany;4.5.4;1,4–2,2;"runs/emberi-ido/burp-meres.json; yt-ellenorzes.json";statisztika.py
+4.5.4_sqli_medium_perc;4.5.4;20–34;runs/emberi-ido/burp-meres.json;statisztika.py
+4.5.4_csrf_medium_perc;4.5.4;18–27;runs/emberi-ido/burp-meres.json;statisztika.py
+4.5.4_probalkozas;4.5.4;12 / 19;runs/emberi-ido/burp-meres.json;emberi_ido.py
+4.5.4_ismetles_perc;4.5.4;2;runs/run1-3/manual/run.log;statisztika.py
+5.2_szakerto_perc;5.2, 6.;71;bizonyitek/yt-referencia/yt-ellenorzes.json;statisztika.py
+5.2_zap_ora;5.2;17;runs/run1-3/level-*/summary.json;statisztika.py
+5.2_szakerto_ora;5.2;13;bizonyitek/yt-referencia/yt-ellenorzes.json;statisztika.py
+6_kihagyott_perc;6.;38;"bizonyitek/yt-referencia/yt-ellenorzes.json; III. táblázat";statisztika.py
+3.5_burp_keres;3.5;225;bizonyitek/burp-history-20261122.xml;statisztika.py
+3.2_burp_verzio;3.2;2026.4.2;bizonyitek/burp-history-20261122.xml;statisztika.py
+3.8_szennyezett;3.8;676;runs/security-suti-ellenorzes.txt;check_security_cookie.sh, statisztika.py
+M1_keresok;M1;53;runs/run1-3/level-*/scan-policy-scanners.json;statisztika.py
+M1_kikapcsolt;M1;40026;runs/run1-3/level-*/scan-policy-scanners.json;statisztika.py
+M1_szal;M1;8;runs/run1-3/level-*/summary.json;statisztika.py

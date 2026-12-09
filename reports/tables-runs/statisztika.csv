@@ -1,0 +1,174 @@
+kulcs;érték;leírás
+4.1_keres;11 248–11 549;aktív szkennelés kérésszáma, a szintenkénti átlagok legkisebbike és legnagyobbika (summary.json ascan_requests)
+4.1_ido_low;252;aktív szkennelés ideje, Low, a körök átlaga, mp (summary.json durations_s.ascan)
+4.1_ido_medium;401;aktív szkennelés ideje, Medium, a körök átlaga, mp (summary.json durations_s.ascan)
+4.1_ido_high;65;aktív szkennelés ideje, High, a körök átlaga, mp (summary.json durations_s.ascan)
+4.1_riasztas;848–881;riasztások száma szintenként és körönként (alerts-raw.json elemszáma)
+4.2_10202_low;22;a 10202-es riasztás példányai, Low (minden körben)
+4.2_10202_medium;24;a 10202-es riasztás példányai, Medium (minden körben)
+4.2_10202_high;16;a 10202-es riasztás példányai, High (minden körben)
+4.5.2_40019_medium;302;a 40019-es szabály futásideje Medium szinten, a körök átlaga, mp (ascan-progress.json)
+4.5.2_40019_high;1,8;a 40019-es szabály futásideje High szinten, a körök átlaga, mp (ascan-progress.json)
+M1_keresok;53;a vizsgálati profil keresőinek száma (scan-policy-scanners.json, minden futásban azonos)
+M1_kikapcsolt;40026;a kikapcsolt kereső(k) azonosítója
+M1_szal;8;aktív szkennelés szál/host (summary.json)
+zap_gepido_low;506,0;ZAP gépidő, Low, a körök átlaga, mp (spider + AJAX spider + aktív szkennelés)
+abra10_zap_low;504;a 10. ábra ZAP-értéke, Low: körönként 0,1 percre kerekítve, átlagolva, mp
+zap_gepido_medium;655,3;ZAP gépidő, Medium, a körök átlaga, mp (spider + AJAX spider + aktív szkennelés)
+abra10_zap_medium;654;a 10. ábra ZAP-értéke, Medium: körönként 0,1 percre kerekítve, átlagolva, mp
+zap_gepido_high;318,7;ZAP gépidő, High, a körök átlaga, mp (spider + AJAX spider + aktív szkennelés)
+abra10_zap_high;316;a 10. ábra ZAP-értéke, High: körönként 0,1 percre kerekítve, átlagolva, mp
+4.4_zap_perc;5,3–10,9;a ZAP egy szintet ennyi perc alatt nézett át (pontos átlagokból)
+7.1_zap_perc;5–11;ugyanez egész percre
+5.2_zap_osszes_perc;25;a három szint ZAP-gépideje összesen, perc
+III_SQL Injection_low;TP (3/3);III. táblázat: SQL Injection, Low
+III_SQL Injection_medium;TP (3/3);III. táblázat: SQL Injection, Medium
+III_SQL Injection_high;FN (0/3);III. táblázat: SQL Injection, High
+III_Blind SQL Injection_low;TP (3/3);III. táblázat: Blind SQL Injection, Low
+III_Blind SQL Injection_medium;TP (3/3);III. táblázat: Blind SQL Injection, Medium
+III_Blind SQL Injection_high;FN (0/3);III. táblázat: Blind SQL Injection, High
+III_XSS (Reflected)_low;TP (3/3);III. táblázat: XSS (Reflected), Low
+III_XSS (Reflected)_medium;TP (3/3);III. táblázat: XSS (Reflected), Medium
+III_XSS (Reflected)_high;TP (3/3);III. táblázat: XSS (Reflected), High
+III_XSS (Stored)_low;részleges (3/3);III. táblázat: XSS (Stored), Low
+III_XSS (Stored)_medium;részleges (3/3);III. táblázat: XSS (Stored), Medium
+III_XSS (Stored)_high;részleges (2/3), TP (1/3);III. táblázat: XSS (Stored), High
+III_CSRF_low;FN (0/3);III. táblázat: CSRF, Low
+III_CSRF_medium;FN (0/3);III. táblázat: CSRF, Medium
+III_CSRF_high;FN (0/3);III. táblázat: CSRF, High
+IV_pontossag_low;1,00;IV. táblázat: ZAP pontosság, Low
+IV_recall_low;0,60;IV. táblázat: ZAP recall szigorúan, Low (3/5)
+IV_ci_low;0,23–0,88;IV. táblázat: Wilson 95% CI, Low
+IV_recall_eng_low;0,80;IV. táblázat: ZAP recall engedékenyen, Low (4/5)
+IV_f1_low;0,75;IV. táblázat: F1 (szigorú), Low
+IV_manualis_low;1,00;IV. táblázat: manuális igazolás, Low
+IV_egyuttes_low;1,00;IV. táblázat: együttes találati arány, Low
+IV_pontossag_medium;1,00;IV. táblázat: ZAP pontosság, Medium
+IV_recall_medium;0,60;IV. táblázat: ZAP recall szigorúan, Medium (3/5)
+IV_ci_medium;0,23–0,88;IV. táblázat: Wilson 95% CI, Medium
+IV_recall_eng_medium;0,80;IV. táblázat: ZAP recall engedékenyen, Medium (4/5)
+IV_f1_medium;0,75;IV. táblázat: F1 (szigorú), Medium
+IV_manualis_medium;1,00;IV. táblázat: manuális igazolás, Medium
+IV_egyuttes_medium;1,00;IV. táblázat: együttes találati arány, Medium
+IV_pontossag_high;1,00;IV. táblázat: ZAP pontosság, High
+IV_recall_high;0,20;IV. táblázat: ZAP recall szigorúan, High (1/5)
+IV_ci_high;0,04–0,62;IV. táblázat: Wilson 95% CI, High
+IV_recall_eng_high;0,40;IV. táblázat: ZAP recall engedékenyen, High (2/5)
+IV_f1_high;0,33;IV. táblázat: F1 (szigorú), High
+IV_manualis_high;1,00;IV. táblázat: manuális igazolás, High
+IV_egyuttes_high;1,00;IV. táblázat: együttes találati arány, High
+IV_pontossag_ossz;1,00;IV. táblázat: ZAP pontosság, Összesen
+IV_recall_ossz;0,47;IV. táblázat: ZAP recall szigorúan, Összesen (7/15)
+IV_ci_ossz;0,25–0,70;IV. táblázat: Wilson 95% CI, Összesen
+IV_recall_eng_ossz;0,67;IV. táblázat: ZAP recall engedékenyen, Összesen (10/15)
+IV_f1_ossz;0,64;IV. táblázat: F1 (szigorú), Összesen
+IV_manualis_ossz;1,00;IV. táblázat: manuális igazolás, Összesen
+IV_egyuttes_ossz;1,00;IV. táblázat: együttes találati arány, Összesen
+ZAP_talalt_15;7/15;a ZAP által (szigorúan) megtalált esetek száma a 15-ből
+H1_xss_sqli;7/12;H1: XSS és SQLi, szigorúan talált esetek
+H1_xss_sqli_eng;10/12;H1: XSS és SQLi, engedékenyen
+H1_csrf;0/3;H1: CSRF
+p_H1_szigoru;0,20;Fisher, kétoldali: 7/12 vs 0/3
+p_H1_engedekeny;0,02;Fisher, kétoldali: 10/12 vs 0/3
+p_H2;0,52;Fisher, kétoldali: Medium 3/5 vs High 1/5
+p_H4;0,07;Fisher, kétoldali: SQLi-modulok Low+Medium 4/4 vs High 0/2
+p_McNemar_15;0,008;McNemar, pontos binomiális: 8 eset csak a manuális vizsgálattal
+ZAP_kihagyott;8;a ZAP által kihagyott, manuálisan igazolt esetek száma
+p_McNemar_low;0,50;McNemar, Low: 2 eset csak manuálisan
+p_McNemar_medium;0,50;McNemar, Medium: 2 eset csak manuálisan
+p_McNemar_high;0,13;McNemar, High: 4 eset csak manuálisan
+V_sqli_cellak;4/0/7/40;V. táblázat: SQLi, TP/FP/FN/TN
+V_sqli_pontossag;1,00;V. táblázat: SQLi, pontosság
+V_sqli_recall;0,36;V. táblázat: SQLi, recall
+V_sqli_f1;0,53;V. táblázat: SQLi, F1
+V_sqli_fpr;0,00;V. táblázat: SQLi, FPR
+J_sqli;0,36;véletlenhez mért előny (Youden J), SQLi
+V_xss_cellak;8/0/17/26;V. táblázat: XSS, TP/FP/FN/TN
+V_xss_pontossag;1,00;V. táblázat: XSS, pontosság
+V_xss_recall;0,32;V. táblázat: XSS, recall
+V_xss_f1;0,48;V. táblázat: XSS, F1
+V_xss_fpr;0,00;V. táblázat: XSS, FPR
+J_xss;0,32;véletlenhez mért előny (Youden J), XSS
+V_csrf_cellak;6/19/6/20;V. táblázat: CSRF, TP/FP/FN/TN
+V_csrf_pontossag;0,24;V. táblázat: CSRF, pontosság
+V_csrf_recall;0,50;V. táblázat: CSRF, recall
+V_csrf_f1;0,32;V. táblázat: CSRF, F1
+V_csrf_fpr;0,49;V. táblázat: CSRF, FPR
+J_csrf;0,01;véletlenhez mért előny (Youden J), CSRF
+V_low_cellak;7/5/10/29;V. táblázat: Low, TP/FP/FN/TN
+V_low_pontossag;0,58;V. táblázat: Low, pontosság
+V_low_recall;0,41;V. táblázat: Low, recall
+V_low_f1;0,48;V. táblázat: Low, F1
+V_low_fpr;0,15;V. táblázat: Low, FPR
+J_low;0,26;véletlenhez mért előny (Youden J), Low
+V_medium_cellak;7/8/10/26;V. táblázat: Medium, TP/FP/FN/TN
+V_medium_pontossag;0,47;V. táblázat: Medium, pontosság
+V_medium_recall;0,41;V. táblázat: Medium, recall
+V_medium_f1;0,44;V. táblázat: Medium, F1
+V_medium_fpr;0,24;V. táblázat: Medium, FPR
+J_medium;0,18;véletlenhez mért előny (Youden J), Medium
+V_high_cellak;4/6/10/31;V. táblázat: High, TP/FP/FN/TN
+V_high_pontossag;0,40;V. táblázat: High, pontosság
+V_high_recall;0,29;V. táblázat: High, recall
+V_high_f1;0,33;V. táblázat: High, F1
+V_high_fpr;0,16;V. táblázat: High, FPR
+J_high;0,12;véletlenhez mért előny (Youden J), High
+V_ossz_cellak;18/19/30/86;V. táblázat: Összesen, TP/FP/FN/TN
+V_ossz_pontossag;0,49;V. táblázat: Összesen, pontosság
+V_ossz_recall;0,38;V. táblázat: Összesen, recall
+V_ossz_f1;0,42;V. táblázat: Összesen, F1
+V_ossz_fpr;0,18;V. táblázat: Összesen, FPR
+J_ossz;0,19;véletlenhez mért előny (Youden J), Összesen
+GT_esetek;153;a teljes DVWA esetei (17 modul × 3 hibatípus × 3 szint)
+GT_Y;48;sérülékeny esetek (GT = Y)
+GT_N;105;nem sérülékeny esetek (GT = N)
+GT_elfogadott;151;a munkafüzetben elfogadott javaslatok
+GT_modositott;2;a munkafüzetben módosított javaslatok
+5.3_hatareset;22;határesetek (a „Javasolt döntés indoka” Határeset-tel kezdődik): FP 5, TN 9, FN 8
+5.3_pontossag;0,49–0,62;pontosság, ha mind sérülékeny (0,62) vagy egyik sem (0,49)
+5.3_recall;0,37–0,45;recall, ha mind sérülékeny (0,37) vagy egyik sem (0,45)
+4.5.3_FP;19;téves riasztások a teljes DVWA-n
+4.5.3_FP_csrf;19;ebből CSRF-típusú (a 10202-es szabály jelzése)
+4.5.3_FN;30;kihagyások (FN) a teljes DVWA-n
+4.5.3_FN_beállítás;5;FN-csoport: beállítás (precision/fn_okok.csv)
+4.5.3_FN_máshol jelent meg;13;FN-csoport: máshol jelent meg (precision/fn_okok.csv)
+4.5.3_FN_mérlegelést igényelt;3;FN-csoport: mérlegelést igényelt (precision/fn_okok.csv)
+4.5.3_FN_szokatlan bemenet;9;FN-csoport: szokatlan bemenet (precision/fn_okok.csv)
+4.5.3_10202_DEFAULT_low;0/3;a 10202-es szabály jelzett, küszöb DEFAULT, Low
+4.5.3_10202_LOW_low;3/3;a 10202-es szabály jelzett, küszöb LOW, Low
+4.5.3_10202_DEFAULT_medium;0/3;a 10202-es szabály jelzett, küszöb DEFAULT, Medium
+4.5.3_10202_LOW_medium;3/3;a 10202-es szabály jelzett, küszöb LOW, Medium
+4.5.3_10202_DEFAULT_high;0/3;a 10202-es szabály jelzett, küszöb DEFAULT, High
+4.5.3_10202_LOW_high;0/3;a 10202-es szabály jelzett, küszöb LOW, High
+VI_SQL Injection_low;406 | – | 20,5;VI. táblázat: SQL Injection, Low (szakértő | saját | becsült)
+VI_SQL Injection_medium;369 | 1194–2022 | 25,4;VI. táblázat: SQL Injection, Medium (szakértő | saját | becsült)
+VI_SQL Injection_high;113 | – | 23,1;VI. táblázat: SQL Injection, High (szakértő | saját | becsült)
+VI_Blind SQL Injection_low;217 | – | 21,0;VI. táblázat: Blind SQL Injection, Low (szakértő | saját | becsült)
+VI_Blind SQL Injection_medium;166 | – | 32,0;VI. táblázat: Blind SQL Injection, Medium (szakértő | saját | becsült)
+VI_Blind SQL Injection_high;222 | – | 26,2;VI. táblázat: Blind SQL Injection, High (szakértő | saját | becsült)
+VI_XSS (Reflected)_low;237 | 54 | 16,3;VI. táblázat: XSS (Reflected), Low (szakértő | saját | becsült)
+VI_XSS (Reflected)_medium;370 | 12 | 16,3;VI. táblázat: XSS (Reflected), Medium (szakértő | saját | becsült)
+VI_XSS (Reflected)_high;171 | – | 17,2;VI. táblázat: XSS (Reflected), High (szakértő | saját | becsült)
+VI_XSS (Stored)_low;238 | 86 | 21,4;VI. táblázat: XSS (Stored), Low (szakértő | saját | becsült)
+VI_XSS (Stored)_medium;344 | 371–686 | 29,9;VI. táblázat: XSS (Stored), Medium (szakértő | saját | becsült)
+VI_XSS (Stored)_high;342 | – | 30,2;VI. táblázat: XSS (Stored), High (szakértő | saját | becsült)
+VI_CSRF_low;177 | 152 | 55,4;VI. táblázat: CSRF, Low (szakértő | saját | becsült)
+VI_CSRF_medium;350 | 1094–1638 | 55,7;VI. táblázat: CSRF, Medium (szakértő | saját | becsült)
+VI_CSRF_high;520 | – | 83,2;VI. táblázat: CSRF, High (szakértő | saját | becsült)
+VI_szakerto_osszesen;1275 / 1599 / 1368;VI. táblázat: a szakértő ideje szintenként összesen, mp
+abra10_klm;134,6 / 159,3 / 179,9;a 10. ábra becsült ideje szintenként (a VI. táblázat értékeinek összege), mp
+4.5.4_szakerto_perc;21–27;a szakértő ideje szintenként, perc
+4.5.4_sajat_perc;49–78;a saját teszt ideje a hét mért esetben, perc (5 és 10 perces szünethatár)
+4.5.4_arany;1,4–2,2;a saját teszt ideje a szakértőéhez képest ugyanabban a hét esetben
+4.5.4_sqli_medium_perc;20–34;SQLi Medium saját teszt, perc
+4.5.4_csrf_medium_perc;18–27;CSRF Medium saját teszt, perc
+4.5.4_probalkozas;12 / 19;próbálkozások száma: SQLi Medium / CSRF Medium (burp-meres.json probalkozas_db)
+4.5.4_ismetles_perc;2;a szkriptes ismétlés egy köre (12 eset), perc (117, 118, 118 mp)
+4.4_klm_kor_perc;3,5;egy kör (három szint) ZAP-kezelése a KLM szerint, perc (210,9 mp)
+5.2_szakerto_perc;71;a szakértő ideje a 15 esetre, perc
+5.2_zap_ora;17;a ZAP óránként megtalált hibái (7 találat / gépidő)
+5.2_szakerto_ora;13;a szakértő óránként kihasznált hibái (15 eset / idő)
+6_kihagyott_perc;38;a ZAP által kihagyott 8 eset szakértői ideje, perc (2306 mp)
+3.5_burp_keres;225;a Burp-napló kéréseinek száma
+3.2_burp_verzio;2026.4.2;a Burp Suite verziója a napló fejlécéből
+3.8_szennyezett;676;a kizárt Medium futás célmodulokra menő security=low kérései (check_security_cookie.sh)

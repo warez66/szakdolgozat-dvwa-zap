@@ -1,0 +1,31 @@
+modul;tipus;szint;csoport;indoklas
+/vulnerabilities/xss_d/;XSS;low;beállítás;a DOM-alapú XSS keresője (40026) ki volt kapcsolva (3.4)
+/vulnerabilities/xss_d/;XSS;medium;beállítás;a DOM-alapú XSS keresője (40026) ki volt kapcsolva (3.4)
+/vulnerabilities/xss_d/;XSS;high;beállítás;a DOM-alapú XSS keresője (40026) ki volt kapcsolva (3.4)
+/vulnerabilities/bac/;SQLi;low;beállítás;"a bemenet az X-Forwarded-For fejléc; a ZAP a fejléceket alapbeállításban nem támadja"
+/vulnerabilities/bac/;SQLi;medium;beállítás;"a bemenet az X-Forwarded-For fejléc; a ZAP a fejléceket alapbeállításban nem támadja"
+/vulnerabilities/csrf/;CSRF;low;máshol jelent meg;"a hamis kérés másik oldalról indul, a hatása (jelszócsere) nem a válaszban látszik; Low/Medium: GET-űrlap, High: user_token mező (VII. táblázat)"
+/vulnerabilities/csrf/;CSRF;medium;máshol jelent meg;"a hamis kérés másik oldalról indul, a hatása (jelszócsere) nem a válaszban látszik; Low/Medium: GET-űrlap, High: user_token mező (VII. táblázat)"
+/vulnerabilities/csrf/;CSRF;high;máshol jelent meg;"a hamis kérés másik oldalról indul, a hatása (jelszócsere) nem a válaszban látszik; Low/Medium: GET-űrlap, High: user_token mező (VII. táblázat)"
+/vulnerabilities/sqli/;SQLi;high;máshol jelent meg;a bemenet a session-input.php ablakban érkezik, a lekérdezés a fő oldalon fut
+/vulnerabilities/sqli_blind/;SQLi;high;máshol jelent meg;a bemenet a cookie-input.php által beállított sütiben érkezik
+/vulnerabilities/sqli/;XSS;low;máshol jelent meg;az id kiírása csak sort adó lekérdezésnél (Low, Medium), illetve a session-input.php ablakban (High) jelenik meg
+/vulnerabilities/sqli/;XSS;medium;máshol jelent meg;az id kiírása csak sort adó lekérdezésnél (Low, Medium), illetve a session-input.php ablakban (High) jelenik meg
+/vulnerabilities/sqli/;XSS;high;máshol jelent meg;az id kiírása csak sort adó lekérdezésnél (Low, Medium), illetve a session-input.php ablakban (High) jelenik meg
+/vulnerabilities/authbypass/;XSS;low;máshol jelent meg;a tárolt név a get_user_data.php válaszában jelenik meg
+/vulnerabilities/authbypass/;XSS;medium;máshol jelent meg;a tárolt név a get_user_data.php válaszában jelenik meg
+/vulnerabilities/authbypass/;XSS;high;máshol jelent meg;a tárolt név a get_user_data.php válaszában jelenik meg
+/vulnerabilities/bac/;XSS;low;máshol jelent meg;a kiírt adat egy másik modulból (authbypass) kerül az adatbázisba
+/vulnerabilities/bac/;XSS;medium;máshol jelent meg;a kiírt adat egy másik modulból (authbypass) kerül az adatbázisba
+/vulnerabilities/authbypass/;CSRF;low;mérlegelést igényelt;"token nélküli, állapotváltoztató JSON-kérés; hogy más oldalról elküldhető-e, mérlegelés kérdése (határeset)"
+/vulnerabilities/authbypass/;CSRF;medium;mérlegelést igényelt;"token nélküli, állapotváltoztató JSON-kérés; hogy más oldalról elküldhető-e, mérlegelés kérdése (határeset)"
+/vulnerabilities/authbypass/;CSRF;high;mérlegelést igényelt;"token nélküli, állapotváltoztató JSON-kérés; hogy más oldalról elküldhető-e, mérlegelés kérdése (határeset)"
+/vulnerabilities/upload/;XSS;low;szokatlan bemenet;a feltöltött fájl neve íródik ki kódolás nélkül
+/vulnerabilities/upload/;XSS;medium;szokatlan bemenet;a feltöltött fájl neve íródik ki kódolás nélkül
+/vulnerabilities/upload/;XSS;high;szokatlan bemenet;a feltöltött fájl neve íródik ki kódolás nélkül
+/vulnerabilities/api/;XSS;low;szokatlan bemenet;az URL-útvonal (REQUEST_URI, PHP_SELF) kerül kódolás nélkül az oldalra
+/vulnerabilities/api/;XSS;medium;szokatlan bemenet;az URL-útvonal (REQUEST_URI, PHP_SELF) kerül kódolás nélkül az oldalra
+/vulnerabilities/authbypass/;SQLi;low;szokatlan bemenet;a JSON-kérés mezői kerülnek az UPDATE-be
+/vulnerabilities/authbypass/;SQLi;medium;szokatlan bemenet;a JSON-kérés mezői kerülnek az UPDATE-be
+/vulnerabilities/authbypass/;SQLi;high;szokatlan bemenet;a JSON-kérés mezői kerülnek az UPDATE-be
+/vulnerabilities/csp/;XSS;high;szokatlan bemenet;az 'include' paraméter a jsonp.php callbackjén keresztül futtat JavaScriptet

@@ -1,0 +1,11 @@
+# A security-süti ellenőrzése (scripts/check_security_cookie.sh; a számolás szabálya: reports/SZAMITASOK.md).
+# Érvényes egy Medium/High futás, ha a vizsgált modulokra 0 kérés ment security=low sütivel.
+# A mérésben szereplő hat Medium és High futás (a run2-medium az ismételt futás):
+run1-medium       kérés-süti összesen   7737 | security=low    75 | ebből célmodulon     0 | tiszta
+run2-medium       kérés-süti összesen   8183 | security=low    29 | ebből célmodulon     0 | tiszta
+run3-medium       kérés-süti összesen  11237 | security=low    17 | ebből célmodulon     0 | tiszta
+run1-high         kérés-süti összesen   8258 | security=low     0 | ebből célmodulon     0 | tiszta
+run2-high         kérés-süti összesen   8842 | security=low    10 | ebből célmodulon     0 | tiszta
+run3-high         kérés-süti összesen   9769 | security=low     0 | ebből célmodulon     0 | tiszta
+# A 2. kör Medium első futása, amelyet ezért megismételtünk (dolgozat 3.8):
+run2-medium       kérés-süti összesen  11205 | security=low  1992 | ebből célmodulon   676 | SZENNYEZETT

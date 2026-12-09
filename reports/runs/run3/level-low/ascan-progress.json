@@ -1,0 +1,581 @@
+{
+ "scanProgress": [
+  "http://127.0.0.1",
+  {
+   "HostProcess": [
+    {
+     "Plugin": [
+      "Path Traversal",
+      "6",
+      "release",
+      "Complete",
+      "2742",
+      "632",
+      "1"
+     ]
+    },
+    {
+     "Plugin": [
+      "Remote File Inclusion",
+      "7",
+      "release",
+      "Complete",
+      "5117",
+      "411",
+      "1"
+     ]
+    },
+    {
+     "Plugin": [
+      "Source Code Disclosure - /WEB-INF Folder",
+      "10045",
+      "release",
+      "Complete",
+      "23",
+      "7",
+      "0"
+     ]
+    },
+    {
+     "Plugin": [
+      "Remote Code Execution - Shell Shock",
+      "10048",
+      "release",
+      "Complete",
+      "642",
+      "84",
+      "0"
+     ]
+    },
+    {
+     "Plugin": [
+      "Heartbleed OpenSSL Vulnerability",
+      "20015",
+      "release",
+      "Complete",
+      "6",
+      "0",
+      "0"
+     ]
+    },
+    {
+     "Plugin": [
+      "Source Code Disclosure - CVE-2012-1823",
+      "20017",
+      "release",
+      "Complete",
+      "1029",
+      "85",
+      "0"
+     ]
+    },
+    {
+     "Plugin": [
+      "Remote Code Execution - CVE-2012-1823",
+      "20018",
+      "release",
+      "Complete",
+      "1082",
+      "214",
+      "0"
+     ]
+    },
+    {
+     "Plugin": [
+      "External Redirect",
+      "20019",
+      "release",
+      "Complete",
+      "7885",
+      "371",
+      "1"
+     ]
+    },
+    {
+     "Plugin": [
+      "Server Side Include",
+      "40009",
+      "release",
+      "Complete",
+      "1022",
+      "168",
+      "0"
+     ]
+    },
+    {
+     "Plugin": [
+      "Cross Site Scripting (Reflected)",
+      "40012",
+      "release",
+      "Complete",
+      "1009",
+      "210",
+      "6"
+     ]
+    },
+    {
+     "Plugin": [
+      "Cross Site Scripting (Persistent) - Prime",
+      "40016",
+      "release",
+      "Complete",
+      "369",
+      "42",
+      "0"
+     ]
+    },
+    {
+     "Plugin": [
+      "Cross Site Scripting (Persistent) - Spider",
+      "40017",
+      "release",
+      "Complete",
+      "541",
+      "107",
+      "0"
+     ]
+    },
+    {
+     "Plugin": [
+      "Cross Site Scripting (Persistent)",
+      "40014",
+      "release",
+      "Complete",
+      "107",
+      "0",
+      "0"
+     ]
+    },
+    {
+     "Plugin": [
+      "SQL Injection",
+      "40018",
+      "release",
+      "Complete",
+      "4003",
+      "916",
+      "2"
+     ]
+    },
+    {
+     "Plugin": [
+      "SQL Injection - MySQL (Time Based)",
+      "40019",
+      "release",
+      "Complete",
+      "151767",
+      "364",
+      "0"
+     ]
+    },
+    {
+     "Plugin": [
+      "SQL Injection - Hypersonic SQL (Time Based)",
+      "40020",
+      "release",
+      "Complete",
+      "1803",
+      "420",
+      "0"
+     ]
+    },
+    {
+     "Plugin": [
+      "SQL Injection - Oracle (Time Based)",
+      "40021",
+      "release",
+      "Complete",
+      "1004",
+      "210",
+      "0"
+     ]
+    },
+    {
+     "Plugin": [
+      "SQL Injection - PostgreSQL (Time Based)",
+      "40022",
+      "release",
+      "Complete",
+      "1225",
+      "210",
+      "0"
+     ]
+    },
+    {
+     "Plugin": [
+      "SQL Injection - MsSQL (Time Based)",
+      "40027",
+      "release",
+      "Complete",
+      "1893",
+      "420",
+      "0"
+     ]
+    },
+    {
+     "Plugin": [
+      "Log4Shell",
+      "40043",
+      "release",
+      "Skipped, no Active Scan OAST service is selected.",
+      "2",
+      "0",
+      "0"
+     ]
+    },
+    {
+     "Plugin": [
+      "Spring4Shell",
+      "40045",
+      "release",
+      "Complete",
+      "1596",
+      "214",
+      "0"
+     ]
+    },
+    {
+     "Plugin": [
+      "Remote Code Execution (React2Shell)",
+      "40048",
+      "release",
+      "Complete",
+      "10",
+      "1",
+      "0"
+     ]
+    },
+    {
+     "Plugin": [
+      "Server Side Code Injection",
+      "90019",
+      "release",
+      "Complete",
+      "1429",
+      "336",
+      "0"
+     ]
+    },
+    {
+     "Plugin": [
+      "Remote OS Command Injection",
+      "90020",
+      "release",
+      "Complete",
+      "3376",
+      "781",
+      "1"
+     ]
+    },
+    {
+     "Plugin": [
+      "XPath Injection",
+      "90021",
+      "release",
+      "Complete",
+      "684",
+      "126",
+      "0"
+     ]
+    },
+    {
+     "Plugin": [
+      "XML External Entity Attack",
+      "90023",
+      "release",
+      "Complete",
+      "101",
+      "0",
+      "0"
+     ]
+    },
+    {
+     "Plugin": [
+      "Generic Padding Oracle",
+      "90024",
+      "release",
+      "Complete",
+      "132",
+      "0",
+      "0"
+     ]
+    },
+    {
+     "Plugin": [
+      "Cloud Metadata Potentially Exposed",
+      "90034",
+      "release",
+      "Complete",
+      "14",
+      "13",
+      "0"
+     ]
+    },
+    {
+     "Plugin": [
+      "Server Side Template Injection",
+      "90035",
+      "release",
+      "Complete",
+      "2656",
+      "588",
+      "0"
+     ]
+    },
+    {
+     "Plugin": [
+      "Server Side Template Injection (Blind)",
+      "90036",
+      "release",
+      "Complete",
+      "1940",
+      "504",
+      "0"
+     ]
+    },
+    {
+     "Plugin": [
+      "Remote OS Command Injection (Time Based)",
+      "90037",
+      "release",
+      "Complete",
+      "34591",
+      "609",
+      "7"
+     ]
+    },
+    {
+     "Plugin": [
+      "Directory Browsing",
+      "0",
+      "release",
+      "Complete",
+      "1022",
+      "107",
+      "0"
+     ]
+    },
+    {
+     "Plugin": [
+      "HTTP Only Site",
+      "10106",
+      "release",
+      "Complete",
+      "53",
+      "0",
+      "1"
+     ]
+    },
+    {
+     "Plugin": [
+      "Puffer túlcsordulás",
+      "30001",
+      "release",
+      "Complete",
+      "656",
+      "42",
+      "1"
+     ]
+    },
+    {
+     "Plugin": [
+      "Format String Error",
+      "30002",
+      "release",
+      "Complete",
+      "735",
+      "124",
+      "0"
+     ]
+    },
+    {
+     "Plugin": [
+      "CRLF Injection",
+      "40003",
+      "release",
+      "Complete",
+      "1284",
+      "294",
+      "0"
+     ]
+    },
+    {
+     "Plugin": [
+      "Parameter Tampering",
+      "40008",
+      "release",
+      "Complete",
+      "1235",
+      "217",
+      "10"
+     ]
+    },
+    {
+     "Plugin": [
+      "ELMAH Information Leak",
+      "40028",
+      "release",
+      "Complete",
+      "5",
+      "1",
+      "0"
+     ]
+    },
+    {
+     "Plugin": [
+      "Trace.axd Information Leak",
+      "40029",
+      "release",
+      "Complete",
+      "121",
+      "29",
+      "0"
+     ]
+    },
+    {
+     "Plugin": [
+      ".htaccess Information Leak",
+      "40032",
+      "release",
+      "Complete",
+      "159",
+      "29",
+      "0"
+     ]
+    },
+    {
+     "Plugin": [
+      ".env Information Leak",
+      "40034",
+      "release",
+      "Complete",
+      "120",
+      "29",
+      "0"
+     ]
+    },
+    {
+     "Plugin": [
+      "Spring Actuator Information Leak",
+      "40042",
+      "release",
+      "Complete",
+      "6",
+      "2",
+      "0"
+     ]
+    },
+    {
+     "Plugin": [
+      "Hidden File Finder",
+      "40035",
+      "release",
+      "Complete",
+      "75",
+      "52",
+      "0"
+     ]
+    },
+    {
+     "Plugin": [
+      "Exponential Entity Expansion (Billion Laughs Attack)",
+      "40044",
+      "release",
+      "Complete",
+      "121",
+      "0",
+      "0"
+     ]
+    },
+    {
+     "Plugin": [
+      "XSLT Injection",
+      "90017",
+      "release",
+      "Complete",
+      "1007",
+      "217",
+      "1"
+     ]
+    },
+    {
+     "Plugin": [
+      "HTTPS Content Available via HTTP",
+      "10047",
+      "release",
+      "Complete",
+      "212",
+      "0",
+      "0"
+     ]
+    },
+    {
+     "Plugin": [
+      "GET for POST",
+      "10058",
+      "release",
+      "Complete",
+      "307",
+      "9",
+      "5"
+     ]
+    },
+    {
+     "Plugin": [
+      "User Agent Fuzzer",
+      "10104",
+      "release",
+      "Complete",
+      "5309",
+      "1284",
+      "369"
+     ]
+    },
+    {
+     "Plugin": [
+      "Script Active Scan Rules",
+      "50000",
+      "release",
+      "Complete",
+      "2712",
+      "0",
+      "0"
+     ]
+    },
+    {
+     "Plugin": [
+      "SOAP Action Spoofing",
+      "90026",
+      "beta",
+      "Complete",
+      "165",
+      "0",
+      "0"
+     ]
+    },
+    {
+     "Plugin": [
+      "SOAP XML Injection",
+      "90029",
+      "beta",
+      "Complete",
+      "109",
+      "0",
+      "0"
+     ]
+    },
+    {
+     "Plugin": [
+      "Swagger UI Secret & Vulnerability Detector",
+      "100043",
+      "alpha",
+      "Complete",
+      "2379",
+      "19",
+      "0"
+     ]
+    }
+   ]
+  }
+ ]
+}

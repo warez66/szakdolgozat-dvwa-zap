@@ -1,0 +1,55 @@
+2026-11-27T01:00:52Z === LOW szint indul (2. kör) ===
+2026-11-27T01:00:53Z   DB visszaállítva: restore OK (original-dvwa.sql) users	5 guestbook	1
+2026-11-27T01:00:53Z   új ZAP munkamenet: /home/user/dvwa-zap-burp-20261127/reports/zap-session/dvwa-run2-low
+2026-11-27T01:00:54Z   terheléskorlát: active scan 8 szál/host, memóriaőr 1200 MiB
+2026-11-27T01:01:02Z   látható belépés kész (login.php, admin)
+2026-11-27T01:01:07Z   szint beállítva a böngészőben: security=low
+2026-11-27T01:01:08Z   ZAP HTTP munkamenet: Session 1 (jelöltek: ['Session 1'])
+2026-11-27T01:01:09Z   kontextus=DVWA id=2, user admin id=22 (Session 1), Manual Authentication, forced user BE
+2026-11-27T01:01:09Z   Replacer: security=low + CSRF-őr (initiator 2,3,10)
+2026-11-27T01:01:09Z   ellenőrzés: hitelesítve=True, szint=low -> True, sütik: ['PHPSESSID', 'security']
+2026-11-27T01:01:09Z   spider 0%
+2026-11-27T01:01:19Z   spider kész: 76 URL, 10 s
+2026-11-27T01:01:22Z   AJAX spider fut, eddig 0 találat
+2026-11-27T01:01:32Z   AJAX spider fut, eddig 0 találat
+2026-11-27T01:01:42Z   AJAX spider fut, eddig 15 találat
+2026-11-27T01:01:52Z   AJAX spider fut, eddig 21 találat
+2026-11-27T01:02:02Z   AJAX spider fut, eddig 27 találat
+2026-11-27T01:02:12Z   AJAX spider fut, eddig 33 találat
+2026-11-27T01:02:22Z   AJAX spider fut, eddig 39 találat
+2026-11-27T01:02:32Z   AJAX spider fut, eddig 43 találat
+2026-11-27T01:02:42Z   AJAX spider fut, eddig 49 találat
+2026-11-27T01:02:52Z   AJAX spider fut, eddig 56 találat
+2026-11-27T01:03:02Z   AJAX spider fut, eddig 64 találat
+2026-11-27T01:03:12Z   AJAX spider fut, eddig 70 találat
+2026-11-27T01:03:22Z   AJAX spider fut, eddig 73 találat
+2026-11-27T01:03:32Z   AJAX spider fut, eddig 81 találat
+2026-11-27T01:03:42Z   AJAX spider fut, eddig 84 találat
+2026-11-27T01:03:52Z   AJAX spider fut, eddig 93 találat
+2026-11-27T01:04:02Z   AJAX spider fut, eddig 99 találat
+2026-11-27T01:04:12Z   AJAX spider fut, eddig 102 találat
+2026-11-27T01:04:22Z   AJAX spider fut, eddig 109 találat
+2026-11-27T01:04:32Z   AJAX spider fut, eddig 116 találat
+2026-11-27T01:04:42Z   AJAX spider fut, eddig 124 találat
+2026-11-27T01:04:52Z   AJAX spider fut, eddig 128 találat
+2026-11-27T01:05:02Z   AJAX spider fut, eddig 134 találat
+2026-11-27T01:05:12Z   AJAX spider fut, eddig 141 találat
+2026-11-27T01:05:22Z   AJAX spider kész: 147 találat, 243 s
+2026-11-27T01:05:22Z   admin jelszó változatlan (crawl után): True
+2026-11-27T01:05:23Z   policy DVWA-thesis: eltérés a Default Policy-tól csak itt: ['40026']
+2026-11-27T01:05:23Z   scan policy: DVWA-thesis, 53 szabály, kikapcsolva: ['40026']
+2026-11-27T01:05:23Z   active scan 0%, riasztások: 458
+2026-11-27T01:05:34Z   active scan 12%, riasztások: 460
+2026-11-27T01:05:44Z   active scan 18%, riasztások: 465
+2026-11-27T01:05:54Z   active scan 27%, riasztások: 469
+2026-11-27T01:08:24Z   active scan 31%, riasztások: 469
+2026-11-27T01:08:34Z   active scan 46%, riasztások: 470
+2026-11-27T01:08:44Z   active scan 58%, riasztások: 470
+2026-11-27T01:09:14Z   active scan 59%, riasztások: 477
+2026-11-27T01:09:25Z   active scan 91%, riasztások: 557
+2026-11-27T01:09:35Z   active scan kész: 252 s
+2026-11-27T01:09:35Z   passzív szkenner sor: 5
+2026-11-27T01:09:45Z   admin jelszó változatlan (active scan után): True
+2026-11-27T01:09:46Z   ellenőrzés: hitelesítve=True, szint=low -> True, sütik: ['PHPSESSID', 'security']
+2026-11-27T01:10:13Z   összegzés: {"High": 20, "Low": 231, "Medium": 146, "Informational": 472}
+2026-11-27T01:10:13Z === LOW szint kész ===

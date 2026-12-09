@@ -1,0 +1,170 @@
+[
+ {
+  "modul": "SQL Injection",
+  "szint": "low",
+  "meres": "nincs adat"
+ },
+ {
+  "modul": "SQL Injection",
+  "szint": "medium",
+  "meres": "Burp-napló + képernyőkép (1 kör)",
+  "kezdet": "2026-11-22 00:13:31",
+  "siker": "2026-11-22 01:05:27",
+  "eltelt_s": 3116.0,
+  "aktiv_s": 2067.0,
+  "aktiv_kizarolagos_s": {
+   "5p": 1194.0,
+   "10p": 2022.0
+  },
+  "probalkozas_db": 12,
+  "siker_keres": "/DVWA/vulnerabilities/sqli/ id=1+or+1%3D1+UNION+SELECT+user%2C+password+FROM+users%23&Submit=Submit",
+  "bizonyitek_kep": [
+   "screenshots/dvwa-burp/sqli-med/Képkivágás3.PNG",
+   "screenshots/dvwa-burp/sqli-med/Képkivágás5.PNG"
+  ]
+ },
+ {
+  "modul": "SQL Injection",
+  "szint": "high",
+  "meres": "nincs adat"
+ },
+ {
+  "modul": "SQL Injection (Blind)",
+  "szint": "low",
+  "meres": "nincs adat"
+ },
+ {
+  "modul": "SQL Injection (Blind)",
+  "szint": "medium",
+  "meres": "nincs adat"
+ },
+ {
+  "modul": "SQL Injection (Blind)",
+  "szint": "high",
+  "meres": "nincs adat"
+ },
+ {
+  "modul": "XSS (Reflected)",
+  "szint": "low",
+  "meres": "Burp-napló + képernyőkép (1 kör)",
+  "kezdet": "2026-11-22 04:10:37",
+  "siker": "2026-11-22 04:11:31",
+  "eltelt_s": 54.0,
+  "aktiv_s": 54.0,
+  "aktiv_kizarolagos_s": {
+   "5p": 54.0,
+   "10p": 54.0
+  },
+  "probalkozas_db": 1,
+  "siker_keres": "/DVWA/vulnerabilities/xss_r/?name=%3Cimg+src%3Dx+onerror%3Dalert%281%29%3E",
+  "bizonyitek_kep": []
+ },
+ {
+  "modul": "XSS (Reflected)",
+  "szint": "medium",
+  "meres": "Burp-napló + képernyőkép (1 kör)",
+  "kezdet": "2026-11-22 04:12:33",
+  "siker": "2026-11-22 04:12:45",
+  "eltelt_s": 12.0,
+  "aktiv_s": 12.0,
+  "aktiv_kizarolagos_s": {
+   "5p": 12.0,
+   "10p": 12.0
+  },
+  "probalkozas_db": 1,
+  "siker_keres": "/DVWA/vulnerabilities/xss_r/?name=%3Cimg+src%3Dx+onerror%3Dalert%281%29%3E",
+  "bizonyitek_kep": [
+   "screenshots/dvwa-burp/xss-reflected-med/Képkivágás3.PNG"
+  ]
+ },
+ {
+  "modul": "XSS (Reflected)",
+  "szint": "high",
+  "meres": "nincs adat"
+ },
+ {
+  "modul": "XSS (Stored)",
+  "szint": "low",
+  "meres": "Burp-napló + képernyőkép (1 kör)",
+  "kezdet": "2026-11-22 03:45:21",
+  "siker": "2026-11-22 04:17:35",
+  "eltelt_s": 1934.0,
+  "aktiv_s": 407.0,
+  "aktiv_kizarolagos_s": {
+   "5p": 86.0,
+   "10p": 86.0
+  },
+  "probalkozas_db": 2,
+  "siker_keres": "/DVWA/vulnerabilities/xss_s/ txtName=abc&mtxMessage=%3Cscript%3Ealert%28%22You+have+been+hacked%22%29%3C%2Fscript%3E&btnSign=Sign+Guestbook",
+  "bizonyitek_kep": [
+   "screenshots/dvwa-burp/xss-stored-low/Képkivágás.PNG",
+   "screenshots/dvwa-burp/xss-stored-low/Képkivágás1.PNG"
+  ]
+ },
+ {
+  "modul": "XSS (Stored)",
+  "szint": "medium",
+  "meres": "Burp-napló + képernyőkép (1 kör)",
+  "kezdet": "2026-11-22 01:08:41",
+  "siker": "2026-11-22 04:34:53",
+  "eltelt_s": 12372.0,
+  "aktiv_s": 1862.0,
+  "aktiv_kizarolagos_s": {
+   "5p": 371.0,
+   "10p": 686.0
+  },
+  "probalkozas_db": 2,
+  "siker_keres": "/DVWA/vulnerabilities/xss_s/ txtName=%3Cimg+src%3Dx+onerror%3Dalert%281%29%3E&mtxMessage=abc&btnSign=Sign+Guestbook",
+  "bizonyitek_kep": [
+   "screenshots/dvwa-burp/xss-stored-med/Képkivágás.PNG",
+   "screenshots/dvwa-burp/xss-stored-med/Képkivágás1.PNG"
+  ]
+ },
+ {
+  "modul": "XSS (Stored)",
+  "szint": "high",
+  "meres": "nincs adat"
+ },
+ {
+  "modul": "CSRF",
+  "szint": "low",
+  "meres": "Burp-napló + képernyőkép (1 kör)",
+  "kezdet": "2026-11-22 01:12:58",
+  "siker": "2026-11-22 01:15:30",
+  "eltelt_s": 152.0,
+  "aktiv_s": 152.0,
+  "aktiv_kizarolagos_s": {
+   "5p": 152.0,
+   "10p": 152.0
+  },
+  "probalkozas_db": 2,
+  "siker_keres": "/DVWA/vulnerabilities/csrf/?password_new=password&password_conf=password&Change=Change",
+  "bizonyitek_kep": [
+   "screenshots/dvwa-burp/csrf-low/Képkivágás.PNG",
+   "screenshots/dvwa-burp/csrf-low/Képkivágás1.PNG",
+   "screenshots/dvwa-burp/csrf-low/Képkivágás2.PNG",
+   "screenshots/dvwa-burp/csrf-low/source-low.PNG"
+  ]
+ },
+ {
+  "modul": "CSRF",
+  "szint": "medium",
+  "meres": "Burp-napló + képernyőkép (1 kör)",
+  "kezdet": "2026-11-22 01:11:21",
+  "siker": "2026-11-22 04:12:31",
+  "eltelt_s": 10870.0,
+  "aktiv_s": 2550.0,
+  "aktiv_kizarolagos_s": {
+   "5p": 1094.0,
+   "10p": 1638.0
+  },
+  "probalkozas_db": 19,
+  "siker_keres": "/DVWA/vulnerabilities/csrf/?password_new=password&password_conf=password&Change=Change",
+  "bizonyitek_kep": []
+ },
+ {
+  "modul": "CSRF",
+  "szint": "high",
+  "meres": "nincs adat"
+ }
+]

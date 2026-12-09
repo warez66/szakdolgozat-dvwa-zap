@@ -1,0 +1,36 @@
+{
+ "level": "high",
+ "run": 1,
+ "vm": {
+  "vcpu": 8,
+  "mem_total_mib": 7946
+ },
+ "ascan_requests": 11238,
+ "spider_urls": 79,
+ "ajax_results": 141,
+ "durations_s": {
+  "spider": 10,
+  "ajax": 244,
+  "ascan": 61
+ },
+ "phase_epochs": {
+  "spider": 1795740679.4223075,
+  "ajax": 1795740689.4453337,
+  "ascan": 1795740933.378045,
+  "ascan_end": 1795740994.37917
+ },
+ "auth": "látható Firefox-belépés (login.php) + ZAP Manual Authentication, forced user",
+ "scan_policy": "DVWA-thesis",
+ "ascan_threads_per_host": 8,
+ "zap_cpu_limit": "nincs magkorlát (a VM 6 vCPU-ja elérhető), csökkentett prioritás (nice)",
+ "still_authenticated_after_ascan": true,
+ "admin_password_unchanged": true,
+ "alerts_by_risk": {
+  "High": 6,
+  "Low": 200,
+  "Medium": 138,
+  "Informational": 504
+ },
+ "messages": 11816,
+ "finished_utc": "2026-11-27T00:57:01Z"
+}
