@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """Emberi idő a kézi (Burp) teszthez és a ZAP kezeléséhez – két, egymástól elkülönített forrásból.
 
-2026-11-27, a hallgató döntése: stopperes mérésre nincs idő; az emberi időt a meglévő, időbélyeges
-bizonyítékokból kell számolni, ahol pedig nincs ilyen, modellel becsülni (lásd reports/MODSZERTAN.md).
+Külön stopperes mérés nem készült: az emberi időt a meglévő, időbélyeges bizonyítékokból számoljuk,
+ahol pedig nincs ilyen, modellel becsüljük (lásd reports/MODSZERTAN.md).
 
-1) MÉRT (bizonyítékból számolt): a hallgató saját kézi tesztje Burp Suite 2026.4.2-vel
+1) MÉRT (bizonyítékból számolt): a szerző saját kézi tesztje Burp Suite 2026.4.2-vel
    (reports/bizonyitek/burp-history-20261122.xml, 2026-11-22 00:13–04:37 CET) és a hozzá készült
    képernyőképek fájlideje (reports/bizonyitek/screenshots/dvwa-burp/, 2026-11-21/22).
    Pontonként (modul × szint):

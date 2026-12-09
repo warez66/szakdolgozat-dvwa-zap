@@ -153,59 +153,15 @@ Az újraszámolás (`scripts/ellenoriz.py`) a tárolt adatokból mindig ugyanazo
 | A 10202 példányai | 22 / 24 / 16 minden körben | passzív, a válaszokból számol |
 | Szkriptes ismétlés | minden körben 12/12 és 3/3 | rögzített lépések és payloadok |
 
-**Egy új kör összevetése a rögzítettekkel:** `python3 scripts/ellenoriz.py --uj-meres reports/runs/runN`.
+**Egy új kör összevetése a rögzítettekkel:** `python3 scripts/ellenoriz.py --uj-meres <az új kör mappája>`.
 
 **Nem ismételhető meg:** az egyszeri Burp-munkamenet ideje (egy tesztelő, egy kör).
 
 ## Reprodukálás
 
-### Újraszámolás a tárolt adatokból
-
-```bash
-pip install -r requirements.txt
-```
-
-```bash
-python3 scripts/ellenoriz.py
-```
-
-Az ellenőrző szkript ideiglenes másolatban futtatja a `precision_matrix.py`, `emberi_ido.py`, `statisztika.py`, `gt_atvetel.py` és `diagramok.py` szkriptet. A kimeneteket és a dolgozat számait (`reports/dolgozat_szamai.csv`) összeveti a tárolt értékekkel.
-
-### A mérés megismétlése
-
-Csak a helyi gépen futó DVWA ellen (3.9). A mérés felülírja a `reports/` tartalmát, ezért külön klónban érdemes futtatni.
-
-**A lépések:**
-1. Kali Linux (vagy Debian) Apache-csal, MariaDB-vel és PHP-val. Az `environment/` verziói az irányadók.
-2. DVWA a `502ac150` commitból a `/var/www/html/DVWA` alá, a `backups/original-config.inc.php` beállítással. Ez a `dvwa` adatbázis-felhasználót használja, `p@ssw0rd` jelszóval.
-3. Az adatbázis betöltése: `scripts/db.sh restore` (a `backups/original-dvwa.sql`-t az ellenőrzőösszeg után tölti be).
-4. ZAP 2.17.0 a `/usr/local/bin/zap.sh` útvonalon. A `zap-profile/config.xml`-ben a `ZAP_PROFIL_MAPPA` helyére a klónozott `zap-profile` mappa teljes útvonala kerül:
-
-   ```bash
-   sed -i "s#ZAP_PROFIL_MAPPA#$PWD/zap-profile#g" zap-profile/config.xml
-   ```
-
-5. Firefox ESR 128 és a hozzá illő geckodriver. A `scripts/wd.py` a `zap-profile/webdriver/linux/64/geckodriver`-t vagy a `GECKODRIVER` környezeti változóban megadott útvonalat használja.
-6. Saját ZAP API-kulcs a gyökérben, a `zap-api-key.txt` fájlban. Ez a fájl nincs a csomagban, és nem kerülhet bele.
-7. Grafikus felület (`DISPLAY=:0`), `xdotool`, `curl`, `binutils` (`strings`), MariaDB-kliens, Python 3 a `requirements.txt` csomagjaival.
-
-**A futtatás sorrendje:**
-
-```bash
-scripts/run_rounds.sh 1 2 3
-```
-
-```bash
-scripts/run_blind.sh
-```
-
-```bash
-scripts/run_10202.sh
-```
-
-```bash
-python3 scripts/precision_matrix.py && python3 scripts/emberi_ido.py && python3 scripts/statisztika.py && python3 scripts/diagramok.py
-```
+- **Újraszámolás a tárolt adatokból:** `python3 scripts/ellenoriz.py`. Ideiglenes másolatban újrafuttatja a számító szkripteket, és a dolgozat számait (`reports/dolgozat_szamai.csv`) összeveti az újraszámolt értékekkel.
+- **A mérés megismétlése:** a telepítés és a futtatás lépései az `olvassel.txt` 4. és 5. pontjában vannak. A mérés felülírja a `reports/` tartalmát, ezért külön példányban érdemes futtatni.
+- **Összevetés:** egy új kör a változatlan példányból vethető össze a rögzített körökkel: `python3 scripts/ellenoriz.py --uj-meres <az új kör mappája>`.
 
 ## Szkriptek és kimenetek
 

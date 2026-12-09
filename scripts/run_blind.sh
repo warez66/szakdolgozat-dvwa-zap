@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Blind SQLi szkriptelt visszajátszás 3 körben (2026-11-27, a hallgató kérése; lásd MODSZERTAN.md).
+# Blind SQLi szkriptelt visszajátszás 3 körben (2026-11-27; lásd reports/MODSZERTAN.md).
 # Friss ZAP a run_rounds.sh-val azonos indítóparanccsal -> manual_blind.py --run 1/2/3 -> ZAP le -> DB vissza.
 # Használat: setsid nohup scripts/run_blind.sh >/dev/null 2>&1 &
 set -u

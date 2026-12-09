@@ -118,7 +118,9 @@ def new_round(folder):
             print(f"  {S.LVL[lv]}: nincs summary.json, kihagyva")
             continue
         new = {"summary": json.load(open(f"{d}/summary.json")), "alerts": json.load(open(f"{d}/alerts-raw.json"))}
-        old = [S.level_data(r, lv) for r in S.runs()]
+        same = os.path.realpath(folder)
+        old = [S.level_data(r, lv) for r in S.runs()
+               if os.path.realpath(f"{S.R}/runs/run{r}") != same]   # a vizsgált kör nem lehet a saját viszonyítási alapja
         old = [o for o in old if o["summary"]]
         for label, f in (("aktív szkennelés kérés", lambda x: x["summary"]["ascan_requests"]),
                          ("aktív szkennelés mp", lambda x: x["summary"]["durations_s"]["ascan"]),

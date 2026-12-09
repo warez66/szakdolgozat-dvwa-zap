@@ -91,11 +91,13 @@ Run only one task at a time.
     python3 scripts/ellenoriz.py --uj-meres reports/runs/runN
                                            compare a new round with the recorded ones
 
-The detailed procedure, the deviations from the plan and which values change on a
-repeated measurement (and why) are described in reports/MODSZERTAN.md.
+The procedure, the deviations from the plan and which values change on a repeated
+measurement (and why) are described in reports/MODSZERTAN.md.
 
 
 6. Note
 -------
-The measurement scripts were written with the help of an AI programming assistant
+The design of the measurement, the configuration decisions, the manual Burp test, the
+ground-truth decisions and the interpretation of the results are the author's work. The
+measurement scripts were written with the help of an AI programming assistant
 (Anthropic Claude). See section 3.3 of the thesis and the declaration.

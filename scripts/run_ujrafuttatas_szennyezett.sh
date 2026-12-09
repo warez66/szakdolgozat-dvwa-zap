@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # A security-süti miatt szennyezett run2 Medium futás megismétlése változatlan beállítással
-# (2026-11-27, a hallgató döntése; lásd reports/MODSZERTAN.md). Egyszerre csak egy lépés fut.
+# (2026-11-27; lásd reports/MODSZERTAN.md). Egyszerre csak egy lépés fut.
 #   1) run2 Medium   2) DB-visszaállítás   3) süti-ellenőrzés
 # Használat: setsid nohup scripts/run_ujrafuttatas_szennyezett.sh >/dev/null 2>&1 &
 set -u

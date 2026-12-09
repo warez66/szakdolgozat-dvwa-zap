@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""A hallgató besorolásainak átvétele: reports/precision/GT_ellenorzes_VEGLEGES.xlsx -> reports/precision/gt_modul_tipus.csv.
+"""A besorolási döntések átvétele: reports/precision/GT_ellenorzes_VEGLEGES.xlsx -> reports/precision/gt_modul_tipus.csv.
 
 Az 'Ellenorzes' lap döntési oszlopai alapján (OWASP Risk Rating, MATRIX):
   DÖNTÉSED = Elfogadom (vagy I / igen) -> a javasolt valószínűség, hatás és súlyosság kerül be

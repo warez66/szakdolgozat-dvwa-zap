@@ -49,7 +49,7 @@ EXCLUDE = [
     r"http://127\.0\.0\.1/DVWA/(logout|setup|security|login)\.php.*",
     r"http://127\.0\.0\.1/DVWA/vulnerabilities/csrf/test_credentials\.php.*",
     r"http://127\.0\.0\.1/DVWA/vulnerabilities/captcha\b.*",
-    # 2026-11-27, a hallgató döntése (8 GB / 8 vCPU gép): a Brute Force modul kizárva. Medium szinten
+    # A Brute Force modul kizárva (8 GB / 8 vCPU gép, 2026-11-27). Medium szinten
     # minden rossz belépés 2 mp-et alszik a PHP munkamenet-zár alatt, ami a hitelesített szkenner
     # minden kérését feltartja; az 5 vizsgált modult nem érinti. Lásd reports/MODSZERTAN.md.
     r"http://127\.0\.0\.1/DVWA/vulnerabilities/brute\b.*",

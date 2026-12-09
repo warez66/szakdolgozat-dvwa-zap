@@ -92,12 +92,13 @@ Egyszerre mindig csak egy feladat fusson.
     python3 scripts/ellenoriz.py --uj-meres reports/runs/runN
                                            egy új kör összevetése a rögzítettekkel
 
-A folyamat részletes leírása, a tervtől való eltérések és az, hogy újraméréskor
-mely értékek változnak és miért: reports/MODSZERTAN.md.
+A folyamat leírása, a tervtől való eltérések és az, hogy újraméréskor mely
+értékek változnak és miért: reports/MODSZERTAN.md.
 
 
 6. Megjegyzés
 -------------
-A mérést vezérlő szkriptek mesterségesintelligencia-alapú programozási asszisztens
-(Anthropic Claude) segítségével készültek. Lásd a dolgozat 3.3 alfejezetét és a
-nyilatkozatot.
+A mérés tervezése, a beállítási döntések, a kézi Burp-teszt, a viszonyítási alap
+döntései és az eredmények értelmezése a szerző munkája. A mérést vezérlő
+szkriptek mesterségesintelligencia-alapú programozási asszisztens (Anthropic
+Claude) segítségével készültek. Lásd a dolgozat 3.3 alfejezetét és a nyilatkozatot.
